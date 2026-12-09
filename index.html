@@ -161,6 +161,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <select id="faculty" aria-label="Faculty"></select>
     <input id="search" type="search" placeholder="Search programmes, e.g. psychology" aria-label="Search programmes" autocomplete="off">
     <label class="toggle"><input type="checkbox" id="refs"> Show jobs from the original chart</label>
+    <label class="toggle" title="Fits the axes to the middle 94% of programmes on each axis, so the dense middle spreads out. Programmes outside that range are off the chart until you switch it off."><input type="checkbox" id="cluster"> <span id="clusterLabel">Zoom to the main cluster</span></label>
   </div>
 
   <div class="chart" id="chart" data-fig="1">
@@ -334,7 +335,20 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   document.getElementById("zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
   document.getElementById("zreset").onclick = () => svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity);
 
+  // The middle 94% of programmes on each axis: the view for "Zoom to the main cluster".
+  const CLUSTER = (() => {
+    const xs = P.map(p => p.x).sort(d3.ascending), ys = P.map(p => p.y).sort(d3.ascending);
+    const x = [d3.quantile(xs, 0.03) - 0.008, d3.quantile(xs, 0.97) + 0.008];
+    const y = [d3.quantile(ys, 0.03) * 0.98, d3.quantile(ys, 0.97) * 1.02];
+    const out = P.filter(p => p.x < x[0] || p.x > x[1] || p.y < y[0] || p.y > y[1]).length;
+    return { x, y, out };
+  })();
+  document.getElementById("clusterLabel").textContent = `Zoom to the main cluster (${CLUSTER.out} outliers go off the chart)`;
+  document.getElementById("cluster").addEventListener("change", e => { state.cluster = e.target.checked; layout(); });
+  if (new URLSearchParams(location.search).has("cluster")) { state.cluster = true; document.getElementById("cluster").checked = true; }
+
   function domains() {
+    if (state.cluster) return { x: CLUSTER.x, y: CLUSTER.y };
     if (state.refs) return { x: [-0.01, 0.53], y: [21000, 125000] };
     const xs = P.map(p => p.x), ys = P.map(p => p.y);
     return {
