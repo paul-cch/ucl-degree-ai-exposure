@@ -161,7 +161,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <select id="faculty" aria-label="Faculty"></select>
     <input id="search" type="search" placeholder="Search programmes, e.g. psychology" aria-label="Search programmes" autocomplete="off">
     <label class="toggle"><input type="checkbox" id="refs"> Show jobs from the original chart</label>
-    <label class="toggle" title="Fits the axes to the middle 94% of programmes on each axis, so the dense middle spreads out. Programmes outside that range are off the chart until you switch it off."><input type="checkbox" id="cluster"> <span id="clusterLabel">Zoom to the main cluster</span></label>
+    <label class="toggle" title="Fits the axes to the middle 94% of programmes on each axis, so the dense middle spreads out. Programmes outside that range are off the chart until you switch it off."><input type="checkbox" id="cluster" checked> <span id="clusterLabel">Zoom to the main cluster</span></label>
   </div>
 
   <div class="chart" id="chart" data-fig="1">
@@ -249,7 +249,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const levelFill = lv => FK.mono() ? "var(--ink)" : `var(--${lv.toLowerCase()})`;
   const symIcon = lv => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
 
-  const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
+  const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, cluster: true, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
 
   // ------------------------------------------------------------------ controls
   const chipsEl = document.getElementById("levelChips");
@@ -273,7 +273,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   searchEl.addEventListener("keydown", e => {
     if (e.key === "Enter") { const m = visible().filter(matches); if (m.length) pin(m[0], true); }
   });
-  document.getElementById("refs").addEventListener("change", e => { state.refs = e.target.checked; layout(); });
+  document.getElementById("refs").addEventListener("change", e => { state.refs = e.target.checked; if (state.refs) setCluster(false); layout(); });
 
   document.getElementById("mCounts").textContent =
     `${P.length} marks in all: ${META.counts.UG} undergraduate, ${META.counts.PGT} taught postgraduate (MSc, MA, MBA, LLM, MArch, PG Dip…), ${META.counts.MRES} research master's (MRes) and ${META.counts.PGR} doctoral routes (MPhil/PhD and professional doctorates).`;
@@ -345,7 +345,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   })();
   document.getElementById("clusterLabel").textContent = `Zoom to the main cluster (${CLUSTER.out} outliers go off the chart)`;
   document.getElementById("cluster").addEventListener("change", e => { state.cluster = e.target.checked; layout(); });
-  if (new URLSearchParams(location.search).has("cluster")) { state.cluster = true; document.getElementById("cluster").checked = true; }
+  const inCluster = p => p.x >= CLUSTER.x[0] && p.x <= CLUSTER.x[1] && p.y >= CLUSTER.y[0] && p.y <= CLUSTER.y[1];
+  const setCluster = on => { state.cluster = on; document.getElementById("cluster").checked = on; };
+  if (new URLSearchParams(location.search).has("full")) setCluster(false);
 
   function domains() {
     if (state.cluster) return { x: CLUSTER.x, y: CLUSTER.y };
@@ -601,6 +603,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     history.replaceState(null, "", "#" + p.id);
     if (bringIntoView) {
       if (!inFilter(p)) { resetFilters(); }
+      if (state.cluster && !inCluster(p)) { setCluster(false); layout(); }   // an outlier: show the full chart
       const sx = zx(p.x), sy = zy(p.y);
       if (sx < M.l || sx > W - M.r || sy < M.t || sy > H - M.b) svg.call(zoom.transform, d3.zoomIdentity);
       chartEl.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -722,7 +725,7 @@ ${p.basis === "course page" ? `<div class="variants"><b>Job mix set from the cou
   FK.onChange(() => { layout(); showCard(); renderTable(); panel.refreshPlaceholders(); });
   layout(); renderTable();
   const fromHash = BY_ID.get(decodeURIComponent(location.hash.slice(1)));
-  if (fromHash) pin(fromHash);
+  if (fromHash) { if (state.cluster && !inCluster(fromHash)) { setCluster(false); layout(); } pin(fromHash); }
 })();
 </script>
 </body>
