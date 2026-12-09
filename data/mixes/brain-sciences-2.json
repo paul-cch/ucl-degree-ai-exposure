@@ -1,0 +1,544 @@
+{
+ "programmes": {
+  "psychology-and-trauma-adult-msc": {
+   "mix": {
+    "counsellor": 0.22,
+    "therapist": 0.16,
+    "social_worker": 0.12,
+    "psych_res": 0.12,
+    "psych": 0.08,
+    "ngo": 0.08,
+    "public_health": 0.07,
+    "health_mgr": 0.05,
+    "hr": 0.05,
+    "edu_adviser": 0.05
+   },
+   "changed": true,
+   "note": "Not a clinical training; page points to mental health services, social care, education, public health, NGOs, PhD study and later therapy training."
+  },
+  "psychology-and-trauma-child-and-adolescent-msc": {
+   "mix": {
+    "counsellor": 0.22,
+    "therapist": 0.16,
+    "social_worker": 0.13,
+    "psych_res": 0.12,
+    "psych": 0.08,
+    "ngo": 0.07,
+    "edu_adviser": 0.06,
+    "public_health": 0.06,
+    "sen_teacher": 0.05,
+    "health_mgr": 0.05
+   },
+   "changed": true,
+   "note": "Not a clinical training; page points to child mental health services, education, social care, public health, NGOs and later therapy training."
+  },
+  "senior-wellbeing-practitioner-pg-dip": {
+   "mix": {
+    "counsellor": 0.7,
+    "therapist": 0.12,
+    "health_mgr": 0.08,
+    "social_worker": 0.05,
+    "psych": 0.05
+   },
+   "changed": true,
+   "note": "Trainees already work as low-intensity wellbeing practitioners in children's mental health services and stay on as senior practitioners and supervisors."
+  },
+  "social-cognition-research-and-applications-msc": {
+   "mix": {
+    "psych_res": 0.22,
+    "marketing": 0.15,
+    "lect_psy": 0.12,
+    "consultant": 0.1,
+    "behav": 0.1,
+    "data_an": 0.08,
+    "social_res": 0.08,
+    "teacher": 0.06,
+    "ux": 0.05,
+    "data_sci": 0.04
+   },
+   "changed": true,
+   "note": "Careers section names research, marketing, teaching, academia and management consultancy; nothing on the page supports lab or clinical science roles."
+  },
+  "speech-and-language-therapy-msc": {
+   "mix": {
+    "slt": 0.82,
+    "health_mgr": 0.05,
+    "lect_health": 0.05,
+    "edu_adviser": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": false,
+   "note": "HCPC-approved course; page says most graduates work as speech and language therapists, with later leadership and research roles."
+  },
+  "supervision-children-and-young-peoples-mental-health-and-wellbeing-services-pg-cert": {
+   "mix": {
+    "therapist": 0.35,
+    "psych": 0.15,
+    "health_mgr": 0.15,
+    "counsellor": 0.15,
+    "social_worker": 0.1,
+    "nurse_spec": 0.1
+   },
+   "changed": true,
+   "note": "For experienced mental health practitioners and managers already working as site supervisors in children's services, who continue in that role."
+  },
+  "theoretical-psychoanalytic-studies-non-clinical-msc": {
+   "mix": {
+    "therapist": 0.3,
+    "lect_psy": 0.15,
+    "counsellor": 0.12,
+    "psych_res": 0.1,
+    "psych": 0.08,
+    "lect_phil": 0.05,
+    "social_worker": 0.05,
+    "hr": 0.04,
+    "health_mgr": 0.04,
+    "marketing": 0.04,
+    "teacher": 0.03
+   },
+   "changed": true,
+   "note": "Page says nearly half go on to clinical psychotherapy or counselling training and a similar number to PhDs and academic work."
+  },
+  "experimental-linguistics-bsc": {
+   "mix": {
+    "data_an": 0.15,
+    "swe": 0.1,
+    "marketing": 0.1,
+    "editor": 0.09,
+    "data_sci": 0.08,
+    "tefl": 0.08,
+    "psych_res": 0.08,
+    "slt": 0.07,
+    "teacher": 0.07,
+    "sys_arch": 0.06,
+    "lect_lang": 0.06,
+    "journalist": 0.06
+   },
+   "changed": true,
+   "note": "Graduates named as data analysts, IT managers and researchers, in publishing, journalism, technology and charities; also language teaching, speech therapy and language technology."
+  },
+  "linguistics-ba": {
+   "mix": {
+    "pr": 0.12,
+    "teacher": 0.11,
+    "marketing": 0.1,
+    "tefl": 0.09,
+    "hr": 0.09,
+    "accountant": 0.08,
+    "swe": 0.08,
+    "slt": 0.07,
+    "editor": 0.07,
+    "data_an": 0.07,
+    "translator": 0.06,
+    "lect_lang": 0.06
+   },
+   "changed": true,
+   "note": "Graduate sectors named are communications, teaching, language technology, accountancy and finance, and HR; also speech therapy, advertising and academic research."
+  },
+  "psychology-bsc": {
+   "mix": {
+    "psych_res": 0.13,
+    "psych": 0.12,
+    "data_an": 0.12,
+    "hr": 0.09,
+    "marketing": 0.09,
+    "consultant": 0.08,
+    "therapist": 0.07,
+    "counsellor": 0.07,
+    "teacher": 0.07,
+    "civil_servant": 0.06,
+    "ngo": 0.05,
+    "project_officer": 0.05
+   },
+   "changed": true,
+   "note": "Page names psychologists, marketing professionals, management consultants and a growing number of data analysts, plus the NHS, charities, civil service and teaching."
+  },
+  "psychology-and-language-sciences-bsc": {
+   "mix": {
+    "psych_res": 0.13,
+    "data_an": 0.11,
+    "marketing": 0.11,
+    "psych": 0.1,
+    "slt": 0.1,
+    "teacher": 0.1,
+    "hr": 0.07,
+    "consultant": 0.07,
+    "counsellor": 0.06,
+    "edu_psych": 0.05,
+    "audiologist": 0.05,
+    "project_officer": 0.05
+   },
+   "changed": true,
+   "note": "Page names speech and language therapy, audiology, clinical and educational psychology and teaching, plus psychologists, data analysts, researchers, marketers and consultants."
+  },
+  "ear-institute-mphil-phd": {
+   "mix": {
+    "med_sci": 0.3,
+    "audiologist": 0.19,
+    "lect_bio": 0.14,
+    "lect_health": 0.1,
+    "rnd_mgr": 0.08,
+    "clin_res": 0.06,
+    "lab_tech": 0.04,
+    "psych_res": 0.03,
+    "data_sci": 0.03,
+    "biologist": 0.03
+   },
+   "changed": false,
+   "note": "Page says graduates work in research institutions, higher education, health bodies and business, which fits a research-led mix."
+  },
+  "advanced-audiology-msc": {
+   "mix": {
+    "audiologist": 0.75,
+    "clin_res": 0.08,
+    "health_mgr": 0.07,
+    "med_physicist": 0.05,
+    "lect_health": 0.05
+   },
+   "changed": false,
+   "note": "Designed for practising audiologists moving into higher practitioner roles; all graduates were in full-time work."
+  },
+  "advanced-audiology-audiovestibular-medicine-msc": {
+   "mix": {
+    "specialist": 0.58,
+    "gp": 0.1,
+    "surgeon": 0.1,
+    "lect_health": 0.08,
+    "clin_res": 0.07,
+    "public_health": 0.04,
+    "health_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Open only to medical graduates; alumni are audiovestibular, ENT and other physicians in clinical, research or public health careers."
+  },
+  "audiological-science-msc": {
+   "mix": {
+    "audiologist": 0.5,
+    "clin_res": 0.12,
+    "med_sci": 0.08,
+    "bizdev": 0.08,
+    "lect_health": 0.07,
+    "health_mgr": 0.06,
+    "med_physicist": 0.05,
+    "biomed_eng": 0.04
+   },
+   "changed": true,
+   "note": "Academic degree without UK registration; graduates work as audiologists, in research and academia, and for hearing aid manufacturers."
+  },
+  "audiological-science-clinical-practice-msc": {
+   "mix": {
+    "audiologist": 0.75,
+    "clin_res": 0.08,
+    "health_mgr": 0.07,
+    "med_physicist": 0.05,
+    "lect_health": 0.05
+   },
+   "changed": false,
+   "note": "Accredited course with an 11-month placement; page expects most graduates to work as audiologists in the NHS or private sector."
+  },
+  "audiology-bsc": {
+   "mix": {
+    "audiologist": 0.75,
+    "clin_res": 0.08,
+    "health_mgr": 0.07,
+    "med_physicist": 0.05,
+    "lect_health": 0.05
+   },
+   "changed": false,
+   "note": "Trains audiologists with 31 weeks of placement; graduates typically work as NHS audiologists or private hearing aid dispensers."
+  },
+  "institute-ophthalmology-mphil-phd": {
+   "mix": {
+    "med_sci": 0.32,
+    "lect_bio": 0.13,
+    "specialist": 0.12,
+    "lect_health": 0.09,
+    "rnd_mgr": 0.07,
+    "clin_res": 0.06,
+    "lab_tech": 0.04,
+    "orthoptist": 0.04,
+    "surgeon": 0.04,
+    "psych_res": 0.03,
+    "data_sci": 0.03,
+    "biologist": 0.03
+   },
+   "changed": false,
+   "note": "Graduates go into higher education, the biomedical and biotech industry and public health bodies, matching a research-led mix."
+  },
+  "bioscience-research-and-development-msc": {
+   "mix": {
+    "med_sci": 0.35,
+    "lab_tech": 0.15,
+    "biochemist": 0.1,
+    "biologist": 0.1,
+    "clin_res": 0.1,
+    "lect_bio": 0.08,
+    "regulatory": 0.05,
+    "data_an": 0.04,
+    "rnd_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Lab-based course on developing new therapies; page expects graduates to take positions in a research environment."
+  },
+  "bioscience-research-and-development-practice-msc": {
+   "mix": {
+    "med_sci": 0.28,
+    "lab_tech": 0.14,
+    "clin_res": 0.14,
+    "regulatory": 0.09,
+    "biochemist": 0.08,
+    "data_an": 0.08,
+    "sci_writer": 0.06,
+    "project_officer": 0.05,
+    "lect_bio": 0.05,
+    "biologist": 0.03
+   },
+   "changed": true,
+   "note": "Page expects lab research or data analysis in academia, technical services, clinical trial units, grant bodies, regulators or scientific writing."
+  },
+  "bioscience-innovation-and-enterprise-msc": {
+   "mix": {
+    "consultant": 0.18,
+    "founder": 0.12,
+    "bizdev": 0.12,
+    "fin_an": 0.1,
+    "product_mgr": 0.1,
+    "clin_res": 0.1,
+    "med_sci": 0.08,
+    "policy": 0.06,
+    "regulatory": 0.06,
+    "rnd_mgr": 0.04,
+    "marketing": 0.04
+   },
+   "changed": true,
+   "note": "Graduates have gone into innovation consultancy, venture capital, technology transfer, clinical trials, start-ups, policy and PhDs; the course is not lab-based."
+  },
+  "ophthalmology-msc": {
+   "mix": {
+    "specialist": 0.5,
+    "orthoptist": 0.15,
+    "surgeon": 0.15,
+    "clin_res": 0.1,
+    "med_sci": 0.1
+   },
+   "changed": false,
+   "note": "Clinical ophthalmology course with Moorfields; graduates typically continue ophthalmic training and research in clinical and academic settings."
+  },
+  "orthoptics-pre-registration-msc": {
+   "mix": {
+    "orthoptist": 0.84,
+    "lect_health": 0.05,
+    "health_mgr": 0.04,
+    "clin_res": 0.04,
+    "nurse_spec": 0.03
+   },
+   "changed": false,
+   "note": "Accredited route to HCPC registration; all 2024/25 graduates secured jobs as orthoptists, mostly in the NHS."
+  },
+  "advanced-neuroimaging-mres": {
+   "mix": {
+    "med_sci": 0.24,
+    "med_physicist": 0.18,
+    "lect_bio": 0.08,
+    "biomed_eng": 0.08,
+    "data_sci": 0.08,
+    "clin_res": 0.07,
+    "lect_phys": 0.06,
+    "radiographer": 0.06,
+    "specialist": 0.05,
+    "psych_res": 0.05,
+    "hr": 0.05
+   },
+   "changed": true,
+   "note": "Aimed at radiography, physics and neuroscience backgrounds; most graduates go into further research and academia, others into health care and human resources."
+  },
+  "clinical-neuroscience-neuromuscular-disease-mres": {
+   "mix": {
+    "specialist": 0.25,
+    "med_sci": 0.16,
+    "clin_res": 0.13,
+    "gp": 0.09,
+    "lect_health": 0.08,
+    "lect_bio": 0.05,
+    "surgeon": 0.04,
+    "lab_tech": 0.05,
+    "psych_res": 0.04,
+    "data_sci": 0.04,
+    "biologist": 0.04,
+    "rnd_mgr": 0.03
+   },
+   "changed": false,
+   "note": "Graduates go on to PhDs, medical school, a return to clinical training or first research assistant posts."
+  },
+  "neurosurgery-mres": {
+   "mix": {
+    "surgeon": 0.4,
+    "lect_health": 0.13,
+    "gp": 0.12,
+    "nurse_spec": 0.12,
+    "clin_res": 0.12,
+    "specialist": 0.08,
+    "rnd_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Aimed at new doctors, intercalating medics and other health professionals; leads to neurosurgical training, specialist nurse practitioner posts and PhDs."
+  },
+  "translational-neuroscience-mres": {
+   "mix": {
+    "med_sci": 0.25,
+    "clin_res": 0.22,
+    "gp": 0.1,
+    "specialist": 0.08,
+    "lect_health": 0.08,
+    "lect_bio": 0.06,
+    "lab_tech": 0.06,
+    "regulatory": 0.06,
+    "data_sci": 0.05,
+    "biologist": 0.04
+   },
+   "changed": true,
+   "note": "For medicine and biomedical graduates heading to clinical PhDs, medical training or clinical trials work; modules centre on drug development and trials."
+  },
+  "institute-neurology-mphil-phd": {
+   "mix": {
+    "med_sci": 0.32,
+    "lect_bio": 0.14,
+    "specialist": 0.14,
+    "lect_health": 0.1,
+    "clin_res": 0.07,
+    "rnd_mgr": 0.06,
+    "psych_res": 0.05,
+    "lab_tech": 0.04,
+    "data_sci": 0.04,
+    "biologist": 0.04
+   },
+   "changed": true,
+   "note": "Doctoral students become early career researchers; clinicians combine the PhD with fellowships and go on to specialty training as neurologists."
+  },
+  "advanced-neuroimaging-msc": {
+   "mix": {
+    "med_physicist": 0.22,
+    "radiographer": 0.14,
+    "med_sci": 0.14,
+    "biomed_eng": 0.1,
+    "data_sci": 0.08,
+    "clin_res": 0.07,
+    "specialist": 0.06,
+    "consultant": 0.05,
+    "psych_res": 0.05,
+    "lab_tech": 0.05,
+    "teacher": 0.04
+   },
+   "changed": true,
+   "note": "Aimed at radiography, physics and engineering backgrounds; most graduates go into health and social care, others into academia, consultancy, research and teaching."
+  },
+  "brain-and-mind-sciences-msc": {
+   "mix": {
+    "med_sci": 0.28,
+    "lect_bio": 0.12,
+    "psych_res": 0.1,
+    "lect_psy": 0.08,
+    "data_sci": 0.08,
+    "biologist": 0.08,
+    "clin_res": 0.07,
+    "lab_tech": 0.07,
+    "ai_res": 0.04,
+    "consultant": 0.04,
+    "sci_writer": 0.04
+   },
+   "changed": true,
+   "note": "Page says the majority of graduates go on to full-time doctoral study in neuroscience and cognitive science."
+  },
+  "clinical-neuroscience-msc": {
+   "mix": {
+    "specialist": 0.3,
+    "med_sci": 0.14,
+    "gp": 0.11,
+    "clin_res": 0.1,
+    "surgeon": 0.06,
+    "lab_tech": 0.05,
+    "psych_res": 0.04,
+    "data_sci": 0.04,
+    "biologist": 0.04,
+    "lect_health": 0.04,
+    "consultant": 0.04,
+    "data_an": 0.04
+   },
+   "changed": false,
+   "note": "For clinical and science graduates; they go on to PhDs, medical school, a return to clinical training or postdoctoral research."
+  },
+  "clinical-neuroscience-neuromuscular-disease-msc": {
+   "mix": {
+    "specialist": 0.3,
+    "med_sci": 0.14,
+    "gp": 0.11,
+    "clin_res": 0.1,
+    "surgeon": 0.06,
+    "lab_tech": 0.05,
+    "psych_res": 0.04,
+    "data_sci": 0.04,
+    "biologist": 0.04,
+    "lect_health": 0.04,
+    "consultant": 0.04,
+    "data_an": 0.04
+   },
+   "changed": false,
+   "note": "For medicine and bioscience graduates; they go on to PhDs, medical school, a return to clinical training or postdoctoral research."
+  },
+  "clinical-neuroscience-stroke-msc": {
+   "mix": {
+    "specialist": 0.28,
+    "nurse_spec": 0.12,
+    "med_sci": 0.12,
+    "clin_res": 0.1,
+    "gp": 0.1,
+    "physio": 0.04,
+    "occ_therapist": 0.04,
+    "lect_health": 0.05,
+    "psych_res": 0.05,
+    "slt": 0.04,
+    "lab_tech": 0.03,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "Entrants include doctors, nurses, physiotherapists, occupational and speech therapists and psychologists; clinicians return to practice and scientists move into research."
+  },
+  "dementia-neuroscience-clinical-practice-msc": {
+   "mix": {
+    "med_sci": 0.22,
+    "specialist": 0.2,
+    "psych_res": 0.12,
+    "clin_res": 0.12,
+    "psych": 0.07,
+    "gp": 0.07,
+    "lect_health": 0.06,
+    "lab_tech": 0.05,
+    "biologist": 0.05,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "For lab scientists, psychologists and clinicians; many graduates pursue PhDs and dementia research, clinicians move into clinical, research and management roles."
+  },
+  "human-neuroscience-bsc": {
+   "mix": {
+    "med_sci": 0.22,
+    "psych_res": 0.12,
+    "data_an": 0.1,
+    "data_sci": 0.1,
+    "clin_res": 0.09,
+    "lab_tech": 0.08,
+    "counsellor": 0.07,
+    "behav": 0.06,
+    "biologist": 0.06,
+    "consultant": 0.05,
+    "psych": 0.05
+   },
+   "changed": true,
+   "note": "New course; page anticipates careers in neuroscience research, mental health services, behavioural science, data science and translational research."
+  }
+ },
+ "missing": [
+  "Technology transfer / research commercialisation manager — Bioscience Innovation and Enterprise MSc (nearest: business development)",
+  "Computational linguist / language technologist — Linguistics BA and Experimental Linguistics BSc (nearest: software developer)"
+ ]
+}

@@ -1,0 +1,658 @@
+{
+ "programmes": {
+  "physics-and-engineering-medicine-distance-learning-msc": {
+   "mix": {
+    "med_physicist": 0.4,
+    "biomed_eng": 0.18,
+    "data_sci": 0.08,
+    "sonographer": 0.07,
+    "ml_eng": 0.07,
+    "swe": 0.07,
+    "physicist": 0.05,
+    "regulatory": 0.04,
+    "consultant": 0.04
+   },
+   "changed": false,
+   "note": "Careers section names hospitals, clinical settings, medtech industry, academia and fintech; modules cover radiotherapy and medical imaging physics."
+  },
+  "biomedical-engineering-beng": {
+   "mix": {
+    "biomed_eng": 0.35,
+    "med_physicist": 0.08,
+    "regulatory": 0.08,
+    "swe": 0.08,
+    "consultant": 0.08,
+    "mech": 0.07,
+    "data_sci": 0.07,
+    "product_mgr": 0.05,
+    "clin_res": 0.05,
+    "fin_an": 0.05,
+    "rnd_mgr": 0.04
+   },
+   "changed": false,
+   "note": "Graduates go into clinical science and the NHS, medical device industries, research and academia, plus employers outside the sector."
+  },
+  "medical-physics-msci": {
+   "mix": {
+    "med_physicist": 0.4,
+    "biomed_eng": 0.18,
+    "data_sci": 0.08,
+    "sonographer": 0.07,
+    "ml_eng": 0.07,
+    "swe": 0.07,
+    "physicist": 0.05,
+    "regulatory": 0.04,
+    "consultant": 0.04
+   },
+   "changed": false,
+   "note": "Page says graduates work in hospitals with clinicians or develop new techniques in industry or academia; wider physics careers also open."
+  },
+  "physics-medical-physics-bsc": {
+   "mix": {
+    "med_physicist": 0.2026,
+    "swe": 0.13,
+    "data_sci": 0.1145,
+    "physicist": 0.1013,
+    "biomed_eng": 0.0793,
+    "quant": 0.0793,
+    "ml_eng": 0.0705,
+    "consultant": 0.0639,
+    "fin_an": 0.0529,
+    "teacher": 0.0396,
+    "electronics": 0.033,
+    "energy_eng": 0.033
+   },
+   "changed": false,
+   "note": "Page names hospital, industry and research careers, plus the same wide range of careers as any UCL physics degree."
+  },
+  "science-technology-engineering-and-public-policy-dpa": {
+   "mix": {
+    "pol_sci": 0.235,
+    "policy": 0.2325,
+    "lect_pol": 0.2025,
+    "civil_servant": 0.0825,
+    "consultant": 0.0825,
+    "ngo": 0.044,
+    "product_mgr": 0.0385,
+    "env_sci": 0.0275,
+    "economist": 0.0275,
+    "regulatory": 0.0275
+   },
+   "changed": false,
+   "note": "Careers section names academia, scientific advising, government agencies, international organisations and industry."
+  },
+  "climate-innovation-and-sustainability-policy-mpa": {
+   "mix": {
+    "policy": 0.3,
+    "civil_servant": 0.13,
+    "consultant": 0.12,
+    "sustainability": 0.1,
+    "ngo": 0.1,
+    "pol_sci": 0.08,
+    "economist": 0.06,
+    "env_sci": 0.05,
+    "product_mgr": 0.03,
+    "regulatory": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names national and local government, regulators, international agencies, environmental agencies, consultancies and think tanks."
+  },
+  "development-technology-and-innovation-policy-mpa": {
+   "mix": {
+    "policy": 0.25,
+    "ngo": 0.2,
+    "civil_servant": 0.12,
+    "consultant": 0.12,
+    "pol_sci": 0.1,
+    "economist": 0.06,
+    "regulatory": 0.06,
+    "social_res": 0.03,
+    "product_mgr": 0.03,
+    "env_sci": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names international development organisations, government, global agencies, regulatory affairs, advocacy groups and think tanks; no planning roles mentioned."
+  },
+  "digital-technologies-and-policy-mpa": {
+   "mix": {
+    "policy": 0.28,
+    "consultant": 0.13,
+    "civil_servant": 0.12,
+    "regulatory": 0.1,
+    "product_mgr": 0.09,
+    "pol_sci": 0.08,
+    "ngo": 0.06,
+    "cyber": 0.05,
+    "sys_arch": 0.05,
+    "data_an": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work in policymaking, public agencies, standards bodies, trade associations and technology firms; the course teaches technology regulation, not software development."
+  },
+  "health-technology-and-public-policy-mpa": {
+   "mix": {
+    "policy": 0.25,
+    "public_health": 0.12,
+    "consultant": 0.12,
+    "civil_servant": 0.1,
+    "ngo": 0.1,
+    "regulatory": 0.09,
+    "health_mgr": 0.06,
+    "pol_sci": 0.06,
+    "product_mgr": 0.04,
+    "economist": 0.03,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names health-related development organisations, government, global agencies, corporate regulatory affairs, advocacy groups, think tanks and consultancies."
+  },
+  "science-technology-engineering-and-public-policy-msc": {
+   "mix": {
+    "policy": 0.28,
+    "civil_servant": 0.15,
+    "consultant": 0.1,
+    "ngo": 0.09,
+    "pol_sci": 0.08,
+    "product_mgr": 0.08,
+    "social_res": 0.08,
+    "regulatory": 0.06,
+    "sci_writer": 0.04,
+    "pr": 0.04
+   },
+   "changed": true,
+   "note": "Careers section names policy, government, technology management, social research, science communication, academia and NGOs."
+  },
+  "urban-innovation-and-policy-mpa": {
+   "mix": {
+    "policy": 0.24,
+    "planner": 0.21,
+    "consultant": 0.12,
+    "civil_servant": 0.12,
+    "pol_sci": 0.06,
+    "sustainability": 0.06,
+    "ngo": 0.05,
+    "product_mgr": 0.04,
+    "surveyor": 0.04,
+    "economist": 0.03,
+    "regulatory": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names national and local government, transport and planning agencies, NGOs, sustainability offices and utilities; Accenture among employers."
+  },
+  "science-and-engineering-social-change-bsc": {
+   "mix": {
+    "policy": 0.22,
+    "consultant": 0.17,
+    "civil_servant": 0.12,
+    "ngo": 0.12,
+    "product_mgr": 0.09,
+    "data_an": 0.08,
+    "pol_sci": 0.06,
+    "project_officer": 0.06,
+    "social_res": 0.04,
+    "fin_an": 0.04
+   },
+   "changed": true,
+   "note": "Careers section names policy development and implementation, corporate strategy, charity and government roles; the degree does not train practising engineers."
+  },
+  "security-science-mres-mphil-phd": {
+   "mix": {
+    "social_res": 0.2075,
+    "lect_soc": 0.2025,
+    "intel": 0.1375,
+    "policy": 0.1225,
+    "police": 0.0825,
+    "data_an": 0.055,
+    "civil_servant": 0.055,
+    "cyber": 0.044,
+    "forensic": 0.033,
+    "consultant": 0.033,
+    "risk": 0.0275
+   },
+   "changed": false,
+   "note": "Graduates named at Home Office, DSTL, National Crime Agency, Darktrace and universities; intelligence and crime prevention analysis highlighted."
+  },
+  "security-and-crime-science-mphil-phd": {
+   "mix": {
+    "social_res": 0.2075,
+    "lect_soc": 0.2025,
+    "intel": 0.1375,
+    "policy": 0.1225,
+    "police": 0.0825,
+    "data_an": 0.055,
+    "civil_servant": 0.055,
+    "cyber": 0.044,
+    "forensic": 0.033,
+    "consultant": 0.033,
+    "risk": 0.0275
+   },
+   "changed": false,
+   "note": "Graduates named in academia, UK Government and security agencies; page also cites research and policy jobs in civil service, NGOs and think tanks."
+  },
+  "countering-extremist-crime-and-terrorism-msc": {
+   "mix": {
+    "intel": 0.2127,
+    "policy": 0.1286,
+    "civil_servant": 0.1193,
+    "police": 0.1089,
+    "consultant": 0.0747,
+    "data_an": 0.0726,
+    "cyber": 0.0581,
+    "pol_sci": 0.056,
+    "risk": 0.0519,
+    "forensic": 0.0436,
+    "ngo": 0.0373,
+    "social_res": 0.0363
+   },
+   "changed": false,
+   "note": "Graduates work in police forces, government institutions and private security and intelligence companies, with some in policy research or PhDs."
+  },
+  "crime-science-msc": {
+   "mix": {
+    "intel": 0.25,
+    "police": 0.15,
+    "policy": 0.1,
+    "data_an": 0.1,
+    "civil_servant": 0.1,
+    "cyber": 0.08,
+    "forensic": 0.06,
+    "consultant": 0.06,
+    "risk": 0.05,
+    "social_res": 0.05
+   },
+   "changed": false,
+   "note": "Careers section names intelligence and crime prevention analysis, with graduates at the Metropolitan Police, British Transport Police and Home Office."
+  },
+  "crime-science-cybercrime-msc": {
+   "mix": {
+    "cyber": 0.2557,
+    "intel": 0.167,
+    "police": 0.0928,
+    "consultant": 0.0784,
+    "swe": 0.0619,
+    "policy": 0.0619,
+    "data_an": 0.0619,
+    "civil_servant": 0.0619,
+    "risk": 0.0474,
+    "sys_arch": 0.0412,
+    "forensic": 0.0371,
+    "network": 0.033
+   },
+   "changed": false,
+   "note": "Modules train secure-system design and cybercrime disruption; department graduates work in police forces, government and private security and intelligence companies."
+  },
+  "crime-science-data-science-msc": {
+   "mix": {
+    "intel": 0.17,
+    "data_sci": 0.15,
+    "data_an": 0.14,
+    "civil_servant": 0.12,
+    "police": 0.08,
+    "consultant": 0.07,
+    "policy": 0.07,
+    "risk": 0.06,
+    "cyber": 0.05,
+    "statistician": 0.03,
+    "forensic": 0.03,
+    "ml_eng": 0.03
+   },
+   "changed": true,
+   "note": "Graduates named at Home Office, Metropolitan Police, CPS, Ministry of Justice, Cabinet Office and PwC; data science, risk, fraud and security analysis cited."
+  },
+  "crime-science-serious-organised-crime-msc": {
+   "mix": {
+    "intel": 0.2127,
+    "policy": 0.1286,
+    "civil_servant": 0.1193,
+    "police": 0.1089,
+    "consultant": 0.0747,
+    "data_an": 0.0726,
+    "cyber": 0.0581,
+    "pol_sci": 0.056,
+    "risk": 0.0519,
+    "forensic": 0.0436,
+    "ngo": 0.0373,
+    "social_res": 0.0363
+   },
+   "changed": false,
+   "note": "Graduates named at Home Office, Ministry of Defence, CPS, National Crime Agency and Cabinet Office; private-sector fraud and risk roles also cited."
+  },
+  "crime-and-forensic-science-msc": {
+   "mix": {
+    "forensic": 0.4,
+    "intel": 0.15,
+    "police": 0.12,
+    "lab_tech": 0.1,
+    "chemist": 0.08,
+    "data_an": 0.05,
+    "civil_servant": 0.05,
+    "regulatory": 0.05
+   },
+   "changed": false,
+   "note": "Careers section names crime scene investigation, forensic science provision and policing, with graduates at police forces and forensic laboratories such as Eurofins."
+  },
+  "policing-msc": {
+   "mix": {
+    "police": 0.6,
+    "intel": 0.15,
+    "civil_servant": 0.1,
+    "policy": 0.08,
+    "social_res": 0.07
+   },
+   "changed": false,
+   "note": "Graduates named at Sussex Police, Thai Police and Singapore Government; page also cites security analysis and research roles."
+  },
+  "security-and-crime-science-pg-cert": {
+   "mix": {
+    "intel": 0.25,
+    "civil_servant": 0.17,
+    "policy": 0.13,
+    "police": 0.1,
+    "data_an": 0.1,
+    "cyber": 0.06,
+    "risk": 0.06,
+    "consultant": 0.05,
+    "social_res": 0.04,
+    "forensic": 0.04
+   },
+   "changed": true,
+   "note": "Page says the most popular sectors are policy and government, and security and intelligence, at CPS, Ministry of Justice and National Crime Agency."
+  },
+  "crime-and-security-science-bsc": {
+   "mix": {
+    "intel": 0.23,
+    "police": 0.14,
+    "data_an": 0.11,
+    "civil_servant": 0.1,
+    "consultant": 0.09,
+    "cyber": 0.08,
+    "risk": 0.07,
+    "policy": 0.06,
+    "swe": 0.05,
+    "forensic": 0.04,
+    "social_res": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are police detectives, intelligence analysts, security consultants, data analysts, software developers and fraud investigators, at government departments, BAE Systems and PwC."
+  },
+  "financial-economics-mres-mphil-phd": {
+   "mix": {
+    "lect_econ": 0.3,
+    "lect_bus": 0.25,
+    "economist": 0.25,
+    "quant": 0.07,
+    "fin_an": 0.07,
+    "policy": 0.03,
+    "risk": 0.03
+   },
+   "changed": true,
+   "note": "Page says the programme prepares graduates for faculty posts in business schools and economics departments, or research groups at central banks."
+  },
+  "management-mres-mphil-phd": {
+   "mix": {
+    "lect_bus": 0.6,
+    "consultant": 0.1,
+    "economist": 0.08,
+    "data_sci": 0.06,
+    "marketing": 0.05,
+    "product_mgr": 0.04,
+    "social_res": 0.04,
+    "founder": 0.03
+   },
+   "changed": true,
+   "note": "Careers section says many graduates secure tenure-track faculty positions at business schools; the programme is aimed at academic careers."
+  },
+  "business-administration-mba": {
+   "mix": {
+    "exec": 0.3,
+    "consultant": 0.22,
+    "fin_mgr": 0.1,
+    "marketing_mgr": 0.1,
+    "product_mgr": 0.1,
+    "founder": 0.1,
+    "ceo": 0.04,
+    "bizdev": 0.04
+   },
+   "changed": false,
+   "note": "Page says graduates become managers and leaders in global companies across industries, with some starting businesses."
+  },
+  "business-analytics-msc": {
+   "mix": {
+    "data_an": 0.25,
+    "data_sci": 0.22,
+    "consultant": 0.18,
+    "product_mgr": 0.08,
+    "marketing": 0.08,
+    "fin_an": 0.08,
+    "supply": 0.06,
+    "swe": 0.05
+   },
+   "changed": false,
+   "note": "Programme trains data analysis for business decisions; graduates named at HSBC, Apple, Lloyds and Google, in corporations, consulting firms and startups."
+  },
+  "creativity-innovation-and-leadership-msc": {
+   "mix": {
+    "consultant": 0.2152,
+    "founder": 0.1598,
+    "product_mgr": 0.1475,
+    "bizdev": 0.1352,
+    "marketing": 0.1148,
+    "fin_an": 0.0902,
+    "exec": 0.0451,
+    "accountant": 0.0307,
+    "hr": 0.0307,
+    "supply": 0.0307
+   },
+   "changed": false,
+   "note": "Page gives only School-wide destinations: financial services, technology and consultancy, with Deloitte, PwC and Google named."
+  },
+  "digital-innovation-msc": {
+   "mix": {
+    "consultant": 0.2083,
+    "product_mgr": 0.1607,
+    "swe": 0.1488,
+    "eng_mgr": 0.0833,
+    "fin_an": 0.0744,
+    "marketing": 0.0714,
+    "bizdev": 0.0714,
+    "founder": 0.0595,
+    "supply": 0.0446,
+    "exec": 0.0417,
+    "sys_arch": 0.0357
+   },
+   "changed": false,
+   "note": "Page gives only School-wide destinations: financial services, technology and consultancy; modules cover digital technologies and innovation management."
+  },
+  "entrepreneurship-msc": {
+   "mix": {
+    "founder": 0.3,
+    "product_mgr": 0.18,
+    "bizdev": 0.15,
+    "consultant": 0.15,
+    "marketing": 0.1,
+    "fin_an": 0.07,
+    "exec": 0.05
+   },
+   "changed": false,
+   "note": "Careers section says graduates launch ventures or join innovation consultancies, venture capital firms and accelerators."
+  },
+  "finance-msc": {
+   "mix": {
+    "fin_an": 0.35,
+    "accountant": 0.12,
+    "consultant": 0.12,
+    "risk": 0.08,
+    "trader": 0.06,
+    "wealth": 0.06,
+    "fin_mgr": 0.06,
+    "quant": 0.05,
+    "data_an": 0.05,
+    "bizdev": 0.05
+   },
+   "changed": false,
+   "note": "Typical titles named are financial or corporate analyst at banks, with graduates at Goldman Sachs, Morgan Stanley, Deutsche Bank and PwC."
+  },
+  "finance-data-science-msc": {
+   "mix": {
+    "fin_an": 0.3,
+    "quant": 0.18,
+    "risk": 0.14,
+    "data_sci": 0.12,
+    "data_an": 0.08,
+    "consultant": 0.06,
+    "trader": 0.04,
+    "fin_mgr": 0.04,
+    "ml_eng": 0.04
+   },
+   "changed": true,
+   "note": "Named roles are credit, portfolio, investment, quantitative and risk analysts and financial engineers, described as more quantitative than Finance MSc roles."
+  },
+  "management-msc": {
+   "mix": {
+    "consultant": 0.25,
+    "marketing": 0.12,
+    "bizdev": 0.12,
+    "product_mgr": 0.12,
+    "fin_an": 0.1,
+    "founder": 0.06,
+    "accountant": 0.05,
+    "hr": 0.05,
+    "supply": 0.05,
+    "data_an": 0.04,
+    "exec": 0.04
+   },
+   "changed": false,
+   "note": "Alumni roles named are business analysts, consultants, product managers and financial associates at firms such as PwC, Deloitte, HSBC and Google."
+  },
+  "marketing-science-msc": {
+   "mix": {
+    "marketing": 0.215,
+    "data_an": 0.19,
+    "consultant": 0.14,
+    "data_sci": 0.11,
+    "product_mgr": 0.075,
+    "marketing_mgr": 0.06,
+    "bizdev": 0.05,
+    "fin_an": 0.04,
+    "pr": 0.04,
+    "supply": 0.03,
+    "swe": 0.025,
+    "ux": 0.025
+   },
+   "changed": false,
+   "note": "Page describes data-driven marketing roles in media, retail, technology and financial services, covering market intelligence and campaign analysis."
+  },
+  "people-analytics-and-human-centric-management-msc": {
+   "mix": {
+    "hr": 0.4,
+    "consultant": 0.2,
+    "data_an": 0.15,
+    "behav": 0.1,
+    "product_mgr": 0.1,
+    "exec": 0.05
+   },
+   "changed": false,
+   "note": "Named roles are all people-focused: people analytics consultant, workforce strategy analyst, organisational development specialist, change management consultant."
+  },
+  "strategic-accounting-and-finance-msc": {
+   "mix": {
+    "accountant": 0.32,
+    "fin_mgr": 0.22,
+    "fin_an": 0.18,
+    "consultant": 0.1,
+    "exec": 0.06,
+    "risk": 0.05,
+    "data_an": 0.04,
+    "wealth": 0.03
+   },
+   "changed": true,
+   "note": "Online programme for accounting and finance professionals; page says graduates take managerial and leadership roles across corporations, SMEs and the public sector."
+  },
+  "information-management-business-bsc": {
+   "mix": {
+    "consultant": 0.2083,
+    "product_mgr": 0.1607,
+    "swe": 0.1488,
+    "eng_mgr": 0.0833,
+    "fin_an": 0.0744,
+    "marketing": 0.0714,
+    "bizdev": 0.0714,
+    "founder": 0.0595,
+    "supply": 0.0446,
+    "exec": 0.0417,
+    "sys_arch": 0.0357
+   },
+   "changed": false,
+   "note": "Page gives only generic careers with major companies; teaching combines information technology, project management and leadership."
+  },
+  "international-management-bsc": {
+   "mix": {
+    "consultant": 0.25,
+    "marketing": 0.12,
+    "bizdev": 0.12,
+    "product_mgr": 0.12,
+    "fin_an": 0.1,
+    "founder": 0.06,
+    "accountant": 0.05,
+    "hr": 0.05,
+    "supply": 0.05,
+    "data_an": 0.04,
+    "exec": 0.04
+   },
+   "changed": false,
+   "note": "Named roles include management consultancy, business analytics, project management, supply chain, and investment and finance; employers include Deloitte, PwC and Barclays."
+  },
+  "management-science-bsc": {
+   "mix": {
+    "consultant": 0.2312,
+    "fin_an": 0.164,
+    "data_an": 0.1196,
+    "marketing": 0.0957,
+    "product_mgr": 0.0957,
+    "bizdev": 0.0797,
+    "data_sci": 0.0752,
+    "accountant": 0.0558,
+    "supply": 0.049,
+    "founder": 0.0342
+   },
+   "changed": false,
+   "note": "Page names finance and investment analysts, management consultants and project managers; top employers include EY, Accenture, Deutsche Bank and Amazon."
+  },
+  "management-social-change-bsc": {
+   "mix": {
+    "ngo": 0.18,
+    "policy": 0.15,
+    "consultant": 0.14,
+    "civil_servant": 0.12,
+    "founder": 0.07,
+    "marketing": 0.07,
+    "pr": 0.06,
+    "product_mgr": 0.06,
+    "project_officer": 0.06,
+    "bizdev": 0.05,
+    "social_res": 0.04
+   },
+   "changed": true,
+   "note": "Careers section names policymaking, advocacy, the civil service, NGOs, think tanks, charities and social enterprise, with the private sector secondary."
+  },
+  "technology-and-innovation-bsc": {
+   "mix": {
+    "consultant": 0.2,
+    "product_mgr": 0.18,
+    "swe": 0.1,
+    "ux": 0.08,
+    "founder": 0.08,
+    "bizdev": 0.07,
+    "marketing": 0.07,
+    "eng_mgr": 0.06,
+    "fin_an": 0.06,
+    "exec": 0.04,
+    "sys_arch": 0.03,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names product companies, technology businesses, management consulting and design firms and social enterprises; teaching builds technology and design skills."
+  }
+ },
+ "missing": []
+}

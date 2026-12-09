@@ -1,0 +1,679 @@
+{
+ "programmes": {
+  "international-real-estate-and-planning-msc": {
+   "mix": {
+    "surveyor": 0.2706,
+    "planner": 0.2684,
+    "fin_an": 0.1623,
+    "consultant": 0.0952,
+    "construction_pm": 0.0498,
+    "bizdev": 0.0455,
+    "policy": 0.0433,
+    "qs": 0.0325,
+    "fin_mgr": 0.0325
+   },
+   "changed": false,
+   "note": "Page says many graduates become commercial real estate surveyors or planning consultants; employers include CBRE, Savills, Knight Frank, Aecom, KPMG."
+  },
+  "spatial-planning-msc": {
+   "mix": {
+    "planner": 0.5,
+    "surveyor": 0.1,
+    "policy": 0.1,
+    "consultant": 0.07,
+    "transport_eng": 0.06,
+    "civil_servant": 0.06,
+    "env_sci": 0.04,
+    "construction_pm": 0.04,
+    "gis": 0.03
+   },
+   "changed": false,
+   "note": "Careers list local and national government, planning consultancy, housing, transport and think tanks; employers include London boroughs, Savills, Quod and Aecom."
+  },
+  "sustainable-urbanism-msc": {
+   "mix": {
+    "planner": 0.3,
+    "policy": 0.1,
+    "sustainability": 0.09,
+    "consultant": 0.08,
+    "env_sci": 0.07,
+    "civil_servant": 0.07,
+    "surveyor": 0.07,
+    "urban_designer": 0.07,
+    "transport_eng": 0.05,
+    "social_res": 0.04,
+    "gis": 0.03,
+    "construction_pm": 0.03
+   },
+   "changed": true,
+   "note": "Sustainability-focused modules; careers list government, planning and urban design consultancies, environmental agencies; employers include Arup, JLL and Department for Transport."
+  },
+  "transport-and-city-planning-msc": {
+   "mix": {
+    "transport_eng": 0.4,
+    "planner": 0.27,
+    "policy": 0.09,
+    "consultant": 0.08,
+    "civil_servant": 0.07,
+    "ngo": 0.03,
+    "data_an": 0.03,
+    "surveyor": 0.03
+   },
+   "changed": true,
+   "note": "Most graduates work in planning and transport consultancy or local and central government; employers include Transport for London, Department for Transport, Atkins and Sustrans."
+  },
+  "urban-design-and-city-planning-msc": {
+   "mix": {
+    "urban_designer": 0.24,
+    "planner": 0.22,
+    "architect": 0.08,
+    "landscape": 0.08,
+    "consultant": 0.07,
+    "surveyor": 0.07,
+    "policy": 0.07,
+    "civil_servant": 0.06,
+    "transport_eng": 0.04,
+    "env_sci": 0.04,
+    "construction_pm": 0.03
+   },
+   "changed": true,
+   "note": "Studio-based urban design course; employers include design practices Gensler, Gillespies and Levitt Bernstein alongside Arup, Savills, the Greater London Authority and councils."
+  },
+  "urban-regeneration-msc": {
+   "mix": {
+    "planner": 0.4,
+    "surveyor": 0.13,
+    "civil_servant": 0.1,
+    "policy": 0.1,
+    "consultant": 0.07,
+    "project_officer": 0.06,
+    "construction_pm": 0.05,
+    "social_res": 0.05,
+    "ngo": 0.04
+   },
+   "changed": true,
+   "note": "Careers name local authority planning officers, Homes England and the housing ministry, developers and consultancies, housing associations, UN-Habitat and think-tank researchers."
+  },
+  "urban-planning-and-real-estate-bsc": {
+   "mix": {
+    "surveyor": 0.2706,
+    "planner": 0.2684,
+    "fin_an": 0.1623,
+    "consultant": 0.0952,
+    "construction_pm": 0.0498,
+    "bizdev": 0.0455,
+    "policy": 0.0433,
+    "qs": 0.0325,
+    "fin_mgr": 0.0325
+   },
+   "changed": false,
+   "note": "Graduates join property companies, surveying firms, planning consultancies, developers and the civil service; modules cover planning plus real estate valuation and investment."
+  },
+  "urban-planning-design-and-management-bsc": {
+   "mix": {
+    "planner": 0.44,
+    "surveyor": 0.1,
+    "policy": 0.1,
+    "consultant": 0.07,
+    "transport_eng": 0.06,
+    "civil_servant": 0.06,
+    "urban_designer": 0.06,
+    "env_sci": 0.04,
+    "construction_pm": 0.04,
+    "gis": 0.03
+   },
+   "changed": true,
+   "note": "Graduates work in planning, urban design, housing, transport and regeneration at consultancies like Arup and Lichfields, local authorities and the civil service."
+  },
+  "urban-studies-bsc": {
+   "mix": {
+    "planner": 0.22,
+    "policy": 0.15,
+    "social_res": 0.1,
+    "civil_servant": 0.1,
+    "consultant": 0.1,
+    "geographer": 0.08,
+    "ngo": 0.08,
+    "gis": 0.05,
+    "journalist": 0.04,
+    "surveyor": 0.04,
+    "project_officer": 0.04
+   },
+   "changed": false,
+   "note": "Page gives broad careers across planning, property, housing, transport, regeneration and other sectors; many go on to further study."
+  },
+  "sustainable-construction-mphil-phd": {
+   "mix": {
+    "lect_eng": 0.28,
+    "construction_pm": 0.22,
+    "consultant": 0.09,
+    "economist": 0.08,
+    "policy": 0.08,
+    "qs": 0.07,
+    "eng_mgr": 0.06,
+    "civil": 0.05,
+    "product_mgr": 0.04,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Graduates secure academic posts or become leading practitioners in construction project delivery, technology management and economics; research themes are management and policy, not engineering design."
+  },
+  "construction-economics-and-management-msc": {
+   "mix": {
+    "construction_pm": 0.28,
+    "qs": 0.2,
+    "consultant": 0.13,
+    "fin_an": 0.12,
+    "eng_mgr": 0.06,
+    "economist": 0.05,
+    "accountant": 0.05,
+    "surveyor": 0.05,
+    "product_mgr": 0.03,
+    "civil": 0.03
+   },
+   "changed": true,
+   "note": "Aimed at project managers moving into business, economics and finance roles; a quarter of school graduates enter financial services; employers include PwC and EY."
+  },
+  "design-and-management-sustainable-education-msc": {
+   "mix": {
+    "edu_adviser": 0.2,
+    "edu_mgr": 0.15,
+    "architect": 0.14,
+    "consultant": 0.1,
+    "policy": 0.1,
+    "construction_pm": 0.08,
+    "surveyor": 0.06,
+    "head": 0.05,
+    "teacher": 0.04,
+    "ngo": 0.04,
+    "sustainability": 0.04
+   },
+   "changed": true,
+   "note": "Careers name education leadership, education policy and consultancy, ed tech, sustainability, architecture and real estate consulting; course covers managing and designing learning environments."
+  },
+  "digital-engineering-management-msc": {
+   "mix": {
+    "construction_pm": 0.22,
+    "eng_mgr": 0.15,
+    "product_mgr": 0.13,
+    "consultant": 0.13,
+    "arch_tech": 0.1,
+    "data_an": 0.07,
+    "data_sci": 0.06,
+    "civil": 0.05,
+    "fin_an": 0.05,
+    "qs": 0.04
+   },
+   "changed": true,
+   "note": "Teaches Building Information Modelling, data analytics and digital project management; graduates join construction, engineering and design firms, consultancies and public bodies such as TfL."
+  },
+  "digital-innovation-built-asset-management-msc": {
+   "mix": {
+    "facilities_mgr": 0.2,
+    "construction_pm": 0.15,
+    "arch_tech": 0.13,
+    "consultant": 0.11,
+    "eng_mgr": 0.1,
+    "product_mgr": 0.08,
+    "data_an": 0.07,
+    "surveyor": 0.05,
+    "data_sci": 0.04,
+    "qs": 0.04,
+    "civil": 0.03
+   },
+   "changed": true,
+   "note": "Course trains facilities and asset managers in BIM, IoT and data analytics; skills aimed at infrastructure owners, facilities management firms and design consultants."
+  },
+  "healthcare-facilities-msc": {
+   "mix": {
+    "health_mgr": 0.21,
+    "construction_pm": 0.18,
+    "consultant": 0.14,
+    "architect": 0.12,
+    "facilities_mgr": 0.1,
+    "qs": 0.06,
+    "product_mgr": 0.05,
+    "surveyor": 0.04,
+    "planner": 0.04,
+    "exec": 0.03,
+    "eng_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Covers planning, designing and managing healthcare buildings; links named are the NHS, healthcare trusts, healthcare architecture and planning companies and construction firms."
+  },
+  "infrastructure-investment-and-finance-msc": {
+   "mix": {
+    "fin_an": 0.35,
+    "consultant": 0.15,
+    "construction_pm": 0.12,
+    "economist": 0.1,
+    "surveyor": 0.08,
+    "policy": 0.08,
+    "risk": 0.07,
+    "fin_mgr": 0.05
+   },
+   "changed": false,
+   "note": "Alumni work as public sector advisers, infrastructure investment professionals and consultants in advisory firms; modules cover infrastructure finance and procurement."
+  },
+  "major-infrastructure-delivery-mba": {
+   "mix": {
+    "construction_pm": 0.25,
+    "exec": 0.2,
+    "eng_mgr": 0.18,
+    "product_mgr": 0.12,
+    "consultant": 0.12,
+    "civil_servant": 0.05,
+    "qs": 0.04,
+    "ceo": 0.04
+   },
+   "changed": true,
+   "note": "Part-time MBA for experienced project managers moving into senior leadership at infrastructure clients, government sponsor agencies, contractors and consultancies."
+  },
+  "project-and-enterprise-management-msc": {
+   "mix": {
+    "construction_pm": 0.2521,
+    "product_mgr": 0.2437,
+    "consultant": 0.1354,
+    "eng_mgr": 0.1271,
+    "qs": 0.0833,
+    "exec": 0.05,
+    "supply": 0.0437,
+    "civil": 0.0333,
+    "project_officer": 0.0312
+   },
+   "changed": false,
+   "note": "Course teaches managing construction and infrastructure projects and enterprises; careers text gives only school-wide sectors, led by construction and financial services."
+  },
+  "real-estate-economics-and-investment-analysis-msc": {
+   "mix": {
+    "fin_an": 0.35,
+    "surveyor": 0.22,
+    "consultant": 0.12,
+    "data_an": 0.08,
+    "economist": 0.06,
+    "fin_mgr": 0.05,
+    "bizdev": 0.04,
+    "planner": 0.04,
+    "risk": 0.04
+   },
+   "changed": true,
+   "note": "Page stresses quantitative analysis over traditional surveying; graduates pursue real estate investment, finance and consultancy with investment funds, PropTech firms and advisory practices."
+  },
+  "strategic-management-projects-msc": {
+   "mix": {
+    "product_mgr": 0.3,
+    "consultant": 0.2,
+    "construction_pm": 0.18,
+    "eng_mgr": 0.1,
+    "exec": 0.08,
+    "founder": 0.04,
+    "project_officer": 0.04,
+    "civil_servant": 0.03,
+    "qs": 0.03
+   },
+   "changed": true,
+   "note": "Graduates typically become project and programme managers, strategy consultants and transformation leads across construction, infrastructure, technology, finance and government; some launch ventures."
+  },
+  "construction-engineering-innovation-and-leadership-meng": {
+   "mix": {
+    "civil": 0.32,
+    "construction_pm": 0.3,
+    "qs": 0.1,
+    "eng_mgr": 0.08,
+    "consultant": 0.07,
+    "env_eng": 0.04,
+    "energy_eng": 0.03,
+    "product_mgr": 0.03,
+    "surveyor": 0.03
+   },
+   "changed": true,
+   "note": "Civil engineering foundation with project management; school undergraduates mainly enter engineering (32%) and construction (30%), joining Arup, Mace, Aecom and Rider Levett Bucknall."
+  },
+  "construction-project-management-msci": {
+   "mix": {
+    "construction_pm": 0.36,
+    "qs": 0.2,
+    "consultant": 0.1,
+    "civil": 0.08,
+    "eng_mgr": 0.08,
+    "product_mgr": 0.06,
+    "fin_an": 0.05,
+    "facilities_mgr": 0.04,
+    "surveyor": 0.03
+   },
+   "changed": true,
+   "note": "Careers name cost consultancy, project management, construction, commercial management, real estate development and facilities management."
+  },
+  "urban-spatial-science-mres": {
+   "mix": {
+    "data_sci": 0.224,
+    "gis": 0.176,
+    "swe": 0.096,
+    "lect_geog": 0.09,
+    "planner": 0.08,
+    "data_an": 0.08,
+    "geographer": 0.08,
+    "consultant": 0.064,
+    "transport_eng": 0.04,
+    "policy": 0.04,
+    "rnd_mgr": 0.03
+   },
+   "changed": false,
+   "note": "Graduates go into local government, urban planning, software development and academic research; employers include Arup, Ordnance Survey, CACI and Uber."
+  },
+  "centre-advanced-spatial-analysis-mphil-phd": {
+   "mix": {
+    "lect_geog": 0.2025,
+    "geographer": 0.18,
+    "data_sci": 0.154,
+    "gis": 0.121,
+    "rnd_mgr": 0.0675,
+    "swe": 0.066,
+    "planner": 0.055,
+    "data_an": 0.055,
+    "consultant": 0.044,
+    "transport_eng": 0.0275,
+    "policy": 0.0275
+   },
+   "changed": false,
+   "note": "Graduates lecture at leading universities or join geospatial organisations such as Transport for London and advise government departments."
+  },
+  "connected-environments-msc": {
+   "mix": {
+    "swe": 0.27,
+    "electronics": 0.15,
+    "data_sci": 0.12,
+    "product_mgr": 0.1,
+    "consultant": 0.08,
+    "gis": 0.06,
+    "data_an": 0.06,
+    "hw_eng": 0.05,
+    "ml_eng": 0.04,
+    "founder": 0.04,
+    "network": 0.03
+   },
+   "changed": true,
+   "note": "Hands-on course in coding, prototyping and deploying sensing devices; many graduates become IoT managers at tech firms, start consultancies or continue to doctoral research."
+  },
+  "urban-spatial-science-msc": {
+   "mix": {
+    "data_sci": 0.28,
+    "gis": 0.22,
+    "swe": 0.12,
+    "planner": 0.1,
+    "data_an": 0.1,
+    "consultant": 0.08,
+    "transport_eng": 0.05,
+    "policy": 0.05
+   },
+   "changed": false,
+   "note": "Graduates go into local government, urban planning, software development and academic research; technology is the top sector, with employers like Arup and Geolytix."
+  },
+  "urban-spatial-science-degree-apprenticeship-msc": {
+   "mix": {
+    "data_sci": 0.28,
+    "gis": 0.22,
+    "swe": 0.12,
+    "planner": 0.1,
+    "data_an": 0.1,
+    "consultant": 0.08,
+    "transport_eng": 0.05,
+    "policy": 0.05
+   },
+   "changed": false,
+   "note": "Same curriculum as the MSc, taken while employed; department graduates work in local government, urban planning, software development and research."
+  },
+  "development-planning-unit-mphil-phd": {
+   "mix": {
+    "lect_geog": 0.2118,
+    "geographer": 0.1883,
+    "policy": 0.1742,
+    "ngo": 0.1611,
+    "planner": 0.0863,
+    "pol_sci": 0.046,
+    "consultant": 0.046,
+    "civil_servant": 0.046,
+    "social_res": 0.0403
+   },
+   "changed": false,
+   "note": "Graduates work in universities, postdoctoral research, international development institutions, government ministries, NGOs and consultancy, often in the Global South."
+  },
+  "building-and-urban-design-development-msc": {
+   "mix": {
+    "planner": 0.17,
+    "ngo": 0.17,
+    "urban_designer": 0.15,
+    "policy": 0.14,
+    "architect": 0.11,
+    "consultant": 0.07,
+    "civil_servant": 0.07,
+    "pol_sci": 0.05,
+    "social_res": 0.04,
+    "env_sci": 0.03
+   },
+   "changed": true,
+   "note": "Course prepares urban designers; graduates become planning and design officers and consultants for international agencies, councils and design practices, or join charities."
+  },
+  "development-administration-and-planning-msc": {
+   "mix": {
+    "ngo": 0.3,
+    "policy": 0.16,
+    "civil_servant": 0.14,
+    "project_officer": 0.1,
+    "consultant": 0.08,
+    "planner": 0.07,
+    "pol_sci": 0.06,
+    "social_res": 0.06,
+    "economist": 0.03
+   },
+   "changed": true,
+   "note": "Graduates work for United Nations bodies, aid agencies such as GIZ and JICA, national governments, NGOs and consultancies; modules cover managing development projects."
+  },
+  "environment-and-sustainable-development-msc": {
+   "mix": {
+    "ngo": 0.22,
+    "policy": 0.2,
+    "env_sci": 0.12,
+    "civil_servant": 0.09,
+    "planner": 0.08,
+    "sustainability": 0.07,
+    "social_res": 0.06,
+    "consultant": 0.05,
+    "project_officer": 0.05,
+    "pol_sci": 0.03,
+    "conservation": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are policy advisors, programme coordinators, planners, researchers and sustainability consultants; employers include the Environment Agency, UNEP, UN-Habitat and C40 Cities."
+  },
+  "health-urban-development-msc": {
+   "mix": {
+    "ngo": 0.26,
+    "policy": 0.18,
+    "public_health": 0.16,
+    "planner": 0.1,
+    "social_res": 0.08,
+    "civil_servant": 0.07,
+    "consultant": 0.06,
+    "pol_sci": 0.05,
+    "project_officer": 0.04
+   },
+   "changed": true,
+   "note": "Graduates join international organisations, NGOs, government departments and research institutions working on urban health, policy and development planning; no clinical or trials training."
+  },
+  "social-development-practice-msc": {
+   "mix": {
+    "ngo": 0.33,
+    "policy": 0.16,
+    "social_res": 0.13,
+    "civil_servant": 0.1,
+    "project_officer": 0.08,
+    "consultant": 0.08,
+    "pol_sci": 0.07,
+    "planner": 0.05
+   },
+   "changed": true,
+   "note": "Employers listed are UN agencies and NGOs, city councils and governments, think tanks and social enterprises, plus some private firms; course trains social development practitioners."
+  },
+  "urban-development-planning-msc": {
+   "mix": {
+    "ngo": 0.28,
+    "policy": 0.18,
+    "planner": 0.15,
+    "pol_sci": 0.08,
+    "consultant": 0.08,
+    "civil_servant": 0.08,
+    "social_res": 0.07,
+    "economist": 0.04,
+    "env_sci": 0.04
+   },
+   "changed": false,
+   "note": "Graduates work in planning and development for government, intergovernmental and non-governmental bodies, including the World Bank, UNDP, UNESCO and city agencies."
+  },
+  "urban-economic-development-msc": {
+   "mix": {
+    "policy": 0.18,
+    "consultant": 0.16,
+    "economist": 0.14,
+    "ngo": 0.14,
+    "civil_servant": 0.12,
+    "planner": 0.08,
+    "social_res": 0.06,
+    "fin_an": 0.05,
+    "pol_sci": 0.04,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "Graduates work predominantly in private consultancies, think tanks, government at all levels, development banks and international organisations, and research."
+  },
+  "institute-global-prosperity-mphil-phd": {
+   "mix": {
+    "social_res": 0.235,
+    "lect_soc": 0.2025,
+    "policy": 0.1885,
+    "ngo": 0.11,
+    "consultant": 0.0825,
+    "founder": 0.055,
+    "economist": 0.044,
+    "civil_servant": 0.044,
+    "pol_sci": 0.0385
+   },
+   "changed": false,
+   "note": "Page points to research careers in academia, roles in policy and other sectors, and graduates launching their own entrepreneurial or civil society initiatives."
+  },
+  "global-prosperity-msc": {
+   "mix": {
+    "policy": 0.22,
+    "ngo": 0.2,
+    "consultant": 0.15,
+    "social_res": 0.1,
+    "founder": 0.1,
+    "economist": 0.08,
+    "civil_servant": 0.08,
+    "pol_sci": 0.07
+   },
+   "changed": false,
+   "note": "Named roles include policy officers, social research officers and ecological consultants in councils, NGOs, the civil service and business; some found ventures."
+  },
+  "prosperity-innovation-and-entrepreneurship-msc": {
+   "mix": {
+    "founder": 0.2051,
+    "consultant": 0.1538,
+    "policy": 0.1128,
+    "ngo": 0.1026,
+    "product_mgr": 0.0923,
+    "bizdev": 0.0769,
+    "social_res": 0.0513,
+    "marketing": 0.0513,
+    "economist": 0.041,
+    "civil_servant": 0.041,
+    "pol_sci": 0.0359,
+    "fin_an": 0.0359
+   },
+   "changed": false,
+   "note": "Careers span entrepreneurship, strategy and innovation consulting, policy-making, impact investment and product roles; many alumni found or grow their own enterprises."
+  },
+  "prosperity-people-and-planet-msc": {
+   "mix": {
+    "policy": 0.2,
+    "ngo": 0.18,
+    "consultant": 0.14,
+    "civil_servant": 0.09,
+    "social_res": 0.09,
+    "founder": 0.08,
+    "env_sci": 0.06,
+    "sustainability": 0.06,
+    "economist": 0.04,
+    "pol_sci": 0.03,
+    "edu_adviser": 0.03
+   },
+   "changed": true,
+   "note": "Sustainability-centred course combining natural and social sciences; careers span local and national government, social enterprises, NGOs, education and sustainable business."
+  },
+  "economic-policy-and-political-economy-mphil-phd": {
+   "mix": {
+    "policy": 0.1945,
+    "economist": 0.1702,
+    "pol_sci": 0.1266,
+    "lect_pol": 0.1145,
+    "lect_econ": 0.1145,
+    "consultant": 0.0933,
+    "civil_servant": 0.0777,
+    "fin_an": 0.0684,
+    "data_an": 0.0404
+   },
+   "changed": false,
+   "note": "Trains interdisciplinary scholars in economic policy; page says public bodies, policy think tanks, NGOs and large private organisations seek these graduates."
+  },
+  "innovation-and-public-policy-mphil-phd": {
+   "mix": {
+    "policy": 0.2418,
+    "pol_sci": 0.233,
+    "lect_pol": 0.2106,
+    "civil_servant": 0.1144,
+    "consultant": 0.0858,
+    "ngo": 0.0458,
+    "economist": 0.04,
+    "social_res": 0.0286
+   },
+   "changed": false,
+   "note": "Trains interdisciplinary scholars in innovation and public policy; page says public bodies, policy think tanks, NGOs and large private organisations seek these graduates."
+  },
+  "innovation-public-policy-and-public-value-mpa": {
+   "mix": {
+    "policy": 0.3,
+    "civil_servant": 0.2,
+    "consultant": 0.15,
+    "pol_sci": 0.08,
+    "ngo": 0.08,
+    "economist": 0.07,
+    "social_res": 0.05,
+    "pr": 0.04,
+    "data_an": 0.03
+   },
+   "changed": false,
+   "note": "Graduates are policy makers, economists and researchers at all levels of government, the OECD, innovation agencies and mission-led private firms."
+  },
+  "global-urbanism-masc": {
+   "mix": {
+    "planner": 0.22,
+    "policy": 0.15,
+    "social_res": 0.1,
+    "civil_servant": 0.1,
+    "consultant": 0.1,
+    "geographer": 0.08,
+    "ngo": 0.08,
+    "gis": 0.05,
+    "journalist": 0.04,
+    "surveyor": 0.04,
+    "project_officer": 0.04
+   },
+   "changed": false,
+   "note": "Page gives only general careers in urban policy, research and practice across academia, government, public service and built environment firms."
+  }
+ },
+ "missing": [
+  "IoT / embedded systems engineer — Connected Environments MSc",
+  "International development programme officer (UN / aid agency) — Development Planning Unit MSc courses"
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "programmes": {
+  "cancer-institute-mphil-phd": {
+   "mix": {
+    "med_sci": 0.3,
+    "lect_health": 0.2,
+    "specialist": 0.1,
+    "biochemist": 0.07,
+    "clin_res": 0.07,
+    "rnd_mgr": 0.06,
+    "consultant": 0.05,
+    "bioinf": 0.04,
+    "lab_tech": 0.04,
+    "gp": 0.04,
+    "regulatory": 0.03
+   },
+   "changed": true,
+   "note": "Careers section says most graduates are specialist doctors or GPs, researchers, or biomedical scientists; others are consultants, managers or university teachers."
+  },
+  "haematology-mphil-phd": {
+   "mix": {
+    "med_sci": 0.3,
+    "lect_health": 0.19,
+    "specialist": 0.12,
+    "biochemist": 0.09,
+    "clin_res": 0.07,
+    "rnd_mgr": 0.06,
+    "gp": 0.04,
+    "sci_writer": 0.04,
+    "lab_tech": 0.03,
+    "consultant": 0.03,
+    "bizdev": 0.03
+   },
+   "changed": true,
+   "note": "Careers section says most are biochemists, biomedical scientists, researchers or specialist doctors; others are GPs or science writers. Employers include hospitals, the Crick and Autolus."
+  },
+  "oncology-mphil-phd": {
+   "mix": {
+    "med_sci": 0.28,
+    "lect_health": 0.23,
+    "specialist": 0.13,
+    "biologist": 0.07,
+    "clin_res": 0.07,
+    "consultant": 0.06,
+    "data_an": 0.05,
+    "rnd_mgr": 0.05,
+    "lab_tech": 0.03,
+    "sci_writer": 0.03
+   },
+   "changed": true,
+   "note": "Careers section names specialist doctors, biological scientists and teaching professionals, at universities, overseas hospitals and in data analytics and consulting."
+  },
+  "pathology-mphil-phd": {
+   "mix": {
+    "med_sci": 0.3484,
+    "lect_health": 0.2257,
+    "clin_res": 0.0791,
+    "rnd_mgr": 0.0752,
+    "lab_tech": 0.0662,
+    "biochemist": 0.049,
+    "regulatory": 0.0478,
+    "consultant": 0.0429,
+    "data_an": 0.0331,
+    "bizdev": 0.0325
+   },
+   "changed": false,
+   "note": "Careers section lists academic posts, lab management, industry, clinical trials, science writing, sales and consulting, which matches the draft; no named destinations."
+  },
+  "cancer-msc": {
+   "mix": {
+    "med_sci": 0.2542,
+    "clin_res": 0.1361,
+    "lab_tech": 0.1139,
+    "biochemist": 0.0844,
+    "regulatory": 0.0823,
+    "consultant": 0.0738,
+    "data_an": 0.057,
+    "bizdev": 0.0559,
+    "gp": 0.0443,
+    "health_mgr": 0.0369,
+    "chemist": 0.0316,
+    "sci_writer": 0.0295
+   },
+   "changed": false,
+   "note": "Careers section says most are biochemists, biomedical scientists, lab technicians or GPs, with some in science writing, data and consultancy, matching the draft."
+  },
+  "cancer-biomedicine-bsc": {
+   "mix": {
+    "med_sci": 0.28,
+    "lab_tech": 0.14,
+    "clin_res": 0.12,
+    "biochemist": 0.1,
+    "gp": 0.1,
+    "consultant": 0.06,
+    "data_an": 0.05,
+    "bizdev": 0.04,
+    "regulatory": 0.04,
+    "health_mgr": 0.04,
+    "sci_writer": 0.03
+   },
+   "changed": true,
+   "note": "Two-thirds go on to further study, including PhDs and graduate-entry medicine; those in work are in cancer research institutes, hospitals and lab testing roles."
+  },
+  "experimental-and-translational-immunology-mres": {
+   "mix": {
+    "med_sci": 0.32,
+    "lect_health": 0.12,
+    "clin_res": 0.12,
+    "biochemist": 0.09,
+    "lab_tech": 0.09,
+    "consultant": 0.05,
+    "data_an": 0.05,
+    "rnd_mgr": 0.04,
+    "regulatory": 0.04,
+    "gp": 0.04,
+    "specialist": 0.04
+   },
+   "changed": true,
+   "note": "Page points to PhDs, pharma and biopharma research and clinical research posts, plus clinicians on the academic track; nothing on public health or management."
+  },
+  "experimental-and-translational-immunology-msc": {
+   "mix": {
+    "med_sci": 0.3,
+    "clin_res": 0.13,
+    "lab_tech": 0.11,
+    "biochemist": 0.1,
+    "consultant": 0.06,
+    "data_an": 0.06,
+    "lect_health": 0.05,
+    "regulatory": 0.05,
+    "gp": 0.05,
+    "specialist": 0.05,
+    "bizdev": 0.04
+   },
+   "changed": true,
+   "note": "Page describes preparation for research careers: PhDs, pharma and biopharma research, clinical research, and clinicians seeking research training. No public health or management destinations."
+  },
+  "infection-and-immunity-msc": {
+   "mix": {
+    "med_sci": 0.25,
+    "clin_res": 0.12,
+    "microbio": 0.1,
+    "lab_tech": 0.1,
+    "public_health": 0.08,
+    "biochemist": 0.06,
+    "data_an": 0.06,
+    "epi": 0.05,
+    "consultant": 0.05,
+    "gp": 0.05,
+    "regulatory": 0.04,
+    "civil_servant": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work for NHS Trusts, universities and public bodies such as Public Health England and the European Commission; course covers infectious agents and research training."
+  },
+  "infection-and-immunity-bsc": {
+   "mix": {
+    "med_sci": 0.24,
+    "lab_tech": 0.12,
+    "clin_res": 0.1,
+    "microbio": 0.09,
+    "public_health": 0.07,
+    "teacher": 0.06,
+    "biochemist": 0.06,
+    "data_an": 0.06,
+    "sci_writer": 0.05,
+    "consultant": 0.05,
+    "gp": 0.05,
+    "epi": 0.05
+   },
+   "changed": true,
+   "note": "Graduates go on to postgraduate study and research assistant posts; page names scientific research, public health, teaching and science publishing as career paths."
+  },
+  "clinical-drug-development-mres": {
+   "mix": {
+    "clin_res": 0.26,
+    "med_sci": 0.22,
+    "regulatory": 0.1,
+    "lect_health": 0.1,
+    "biochemist": 0.07,
+    "biologist": 0.06,
+    "project_officer": 0.05,
+    "lab_tech": 0.04,
+    "bizdev": 0.04,
+    "consultant": 0.03,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "Over half go on to PhDs; others join NHS Trusts, research organisations and pharma as biological or biomedical scientists, or in business and project support."
+  },
+  "drug-design-mres": {
+   "mix": {
+    "med_sci": 0.22,
+    "clin_res": 0.11,
+    "regulatory": 0.11,
+    "biologist": 0.08,
+    "lect_health": 0.08,
+    "chemist": 0.08,
+    "swe": 0.07,
+    "biochemist": 0.06,
+    "patent": 0.06,
+    "lab_tech": 0.05,
+    "consultant": 0.05,
+    "bizdev": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are biological scientists, legal professionals at patent firms, software developers and quality and regulatory professionals, at clinical trial and AI companies."
+  },
+  "human-tissue-repair-mres": {
+   "mix": {
+    "med_sci": 0.26,
+    "lab_tech": 0.11,
+    "biochemist": 0.1,
+    "lect_health": 0.09,
+    "clin_res": 0.09,
+    "biomed_eng": 0.08,
+    "gp": 0.06,
+    "biologist": 0.05,
+    "regulatory": 0.05,
+    "rnd_mgr": 0.04,
+    "consultant": 0.04,
+    "health_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are biochemists, biomedical and biological scientists and lab technicians; two in five go on to PhDs or graduate-entry medicine."
+  },
+  "medicine-mphil-phd": {
+   "mix": {
+    "lect_health": 0.2498,
+    "med_sci": 0.2184,
+    "clin_res": 0.1481,
+    "specialist": 0.1387,
+    "rnd_mgr": 0.0774,
+    "gp": 0.0605,
+    "lab_tech": 0.0454,
+    "health_mgr": 0.0315,
+    "biochemist": 0.0303
+   },
+   "changed": false,
+   "note": "Careers section names clinical, academic, postdoctoral and scientific advisory posts in hospitals and medical research organisations, which matches the draft."
+  },
+  "advanced-biomedical-imaging-msc": {
+   "mix": {
+    "med_sci": 0.22,
+    "med_physicist": 0.22,
+    "biomed_eng": 0.1,
+    "lab_tech": 0.09,
+    "clin_res": 0.08,
+    "lect_health": 0.06,
+    "sonographer": 0.05,
+    "biochemist": 0.05,
+    "bizdev": 0.05,
+    "data_sci": 0.04,
+    "regulatory": 0.04
+   },
+   "changed": true,
+   "note": "Course is lab-based preclinical imaging, pitched as a route to PhDs, research assistant posts and imaging or pharma companies; no software roles are mentioned."
+  },
+  "clinical-drug-development-msc": {
+   "mix": {
+    "clin_res": 0.3,
+    "med_sci": 0.15,
+    "regulatory": 0.12,
+    "product_mgr": 0.08,
+    "biochemist": 0.06,
+    "gp": 0.05,
+    "pharmacist": 0.05,
+    "lab_tech": 0.05,
+    "specialist": 0.04,
+    "project_officer": 0.04,
+    "bizdev": 0.03,
+    "consultant": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are project managers, biomedical scientists, GPs, pharmacists and specialist doctors, at NHS Trusts and research organisations such as Parexel, AbbVie and Novo Nordisk."
+  },
+  "clinical-and-public-health-nutrition-msc": {
+   "mix": {
+    "dietitian": 0.34,
+    "public_health": 0.15,
+    "med_sci": 0.1,
+    "food_sci": 0.07,
+    "gp": 0.06,
+    "clin_res": 0.06,
+    "bizdev": 0.05,
+    "lect_health": 0.05,
+    "specialist": 0.04,
+    "marketing": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Many become therapy and health professionals; others are doctors, biomedical scientists, business professionals or teachers, at the NHS, government agencies and food brands."
+  },
+  "dietetics-msc": {
+   "mix": {
+    "dietitian": 0.8,
+    "public_health": 0.07,
+    "health_mgr": 0.05,
+    "food_sci": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": true,
+   "note": "Graduates can register with the HCPC and practise as dietitians in hospitals, clinics and community settings; the draft was right, with a fifth job added."
+  },
+  "drug-design-msc": {
+   "mix": {
+    "med_sci": 0.22,
+    "clin_res": 0.12,
+    "regulatory": 0.1,
+    "lab_tech": 0.1,
+    "biochemist": 0.09,
+    "chemist": 0.07,
+    "consultant": 0.07,
+    "sci_writer": 0.06,
+    "swe": 0.05,
+    "biologist": 0.05,
+    "data_an": 0.04,
+    "bizdev": 0.03
+   },
+   "changed": true,
+   "note": "Named roles are biological and biomedical scientists, lab and pharmaceutical technicians, quality and regulation, IT, and science writers, at research organisations, publishers and consultancies."
+  },
+  "eating-disorders-and-clinical-nutrition-msc": {
+   "mix": {
+    "dietitian": 0.22,
+    "specialist": 0.12,
+    "psych": 0.1,
+    "psych_res": 0.1,
+    "therapist": 0.06,
+    "counsellor": 0.05,
+    "occ_therapist": 0.06,
+    "clin_res": 0.08,
+    "health_mgr": 0.06,
+    "public_health": 0.05,
+    "gp": 0.05,
+    "med_sci": 0.05
+   },
+   "changed": true,
+   "note": "Graduates work as clinical psychologists, psychiatrists, dietitians, occupational therapists and researchers, in NHS and private eating disorder services; the degree is not itself clinical training."
+  },
+  "genetics-and-multiomics-medicine-msc": {
+   "mix": {
+    "med_sci": 0.2273,
+    "bioinf": 0.1989,
+    "clin_res": 0.108,
+    "data_sci": 0.1023,
+    "lab_tech": 0.0682,
+    "swe": 0.0568,
+    "biologist": 0.0455,
+    "biochemist": 0.0455,
+    "statistician": 0.0398,
+    "consultant": 0.0398,
+    "regulatory": 0.0341,
+    "gp": 0.0341
+   },
+   "changed": false,
+   "note": "Page points to PhDs, research and data analysis, industrial research, clinical genetics and bioinformatics, which matches the draft; no named graduate destinations."
+  },
+  "human-tissue-repair-msc": {
+   "mix": {
+    "med_sci": 0.2083,
+    "biomed_eng": 0.125,
+    "clin_res": 0.1179,
+    "lab_tech": 0.1,
+    "consultant": 0.0869,
+    "regulatory": 0.0786,
+    "biochemist": 0.0667,
+    "gp": 0.05,
+    "data_an": 0.05,
+    "health_mgr": 0.0417,
+    "bizdev": 0.0417,
+    "sci_writer": 0.0333
+   },
+   "changed": false,
+   "note": "Named roles are biochemists, biomedical scientists and quality assurance technicians at biotech firms and medical consultancies, with some entering medicine, matching the draft."
+  },
+  "obesity-and-clinical-nutrition-msc": {
+   "mix": {
+    "dietitian": 0.35,
+    "public_health": 0.16,
+    "specialist": 0.08,
+    "clin_res": 0.08,
+    "med_sci": 0.08,
+    "gp": 0.07,
+    "nurse_spec": 0.06,
+    "health_mgr": 0.05,
+    "food_sci": 0.04,
+    "lect_health": 0.03
+   },
+   "changed": true,
+   "note": "Page says the course is taken by health professionals seeking obesity specialty training and supports registration as a nutritionist; half continue to further study."
+  },
+  "precision-medicine-msc": {
+   "mix": {
+    "med_sci": 0.25,
+    "bioinf": 0.12,
+    "clin_res": 0.1,
+    "med_physicist": 0.08,
+    "data_an": 0.08,
+    "biochemist": 0.08,
+    "consultant": 0.07,
+    "lab_tech": 0.06,
+    "gp": 0.05,
+    "data_sci": 0.04,
+    "regulatory": 0.04,
+    "biologist": 0.03
+   },
+   "changed": true,
+   "note": "Graduates join the NHS, its Scientist Training Programme and consultancies as biomedical scientists, health professionals and data analysts; others go on to medicine or PhDs."
+  },
+  "respiratory-clinical-science-msc": {
+   "mix": {
+    "specialist": 0.2941,
+    "med_sci": 0.1337,
+    "gp": 0.1123,
+    "clin_res": 0.107,
+    "lab_tech": 0.0642,
+    "surgeon": 0.0535,
+    "health_mgr": 0.0535,
+    "biochemist": 0.0428,
+    "lect_health": 0.0374,
+    "consultant": 0.0374,
+    "regulatory": 0.0321,
+    "data_an": 0.0321
+   },
+   "changed": false,
+   "note": "No course page content available."
+  },
+  "applied-medical-sciences-bsc": {
+   "mix": {
+    "med_sci": 0.24,
+    "clin_res": 0.12,
+    "lab_tech": 0.11,
+    "gp": 0.1,
+    "consultant": 0.07,
+    "biochemist": 0.06,
+    "sci_writer": 0.06,
+    "public_health": 0.05,
+    "teacher": 0.05,
+    "data_an": 0.05,
+    "health_mgr": 0.05,
+    "civil_servant": 0.04
+   },
+   "changed": true,
+   "note": "Half go on to further study, often medical school; others enter science publishing, teaching, public health, the Civil Service, consultancy and clinical trials."
+  },
+  "nutrition-and-medical-sciences-bsc": {
+   "mix": {
+    "dietitian": 0.35,
+    "public_health": 0.2,
+    "food_sci": 0.12,
+    "med_sci": 0.1,
+    "clin_res": 0.08,
+    "health_mgr": 0.05,
+    "marketing": 0.05,
+    "sci_writer": 0.05
+   },
+   "changed": false,
+   "note": "Over half continue to postgraduate study, several to become dietitians; others join food and pharmaceutical companies and nutrition organisations, matching the draft."
+  },
+  "division-surgery-and-interventional-science-mphil-phd": {
+   "mix": {
+    "lect_health": 0.19,
+    "surgeon": 0.15,
+    "med_sci": 0.15,
+    "specialist": 0.12,
+    "biomed_eng": 0.09,
+    "clin_res": 0.09,
+    "rnd_mgr": 0.06,
+    "lect_eng": 0.04,
+    "exercise": 0.04,
+    "regulatory": 0.04,
+    "lab_tech": 0.03
+   },
+   "changed": true,
+   "note": "Careers section says most are specialist doctors; medically qualified graduates become consultants or clinical academics, others join academia, biomedical industry and elite sport."
+  },
+  "advanced-critical-care-practice-msc": {
+   "mix": {
+    "nurse_spec": 0.8,
+    "physio": 0.06,
+    "health_mgr": 0.06,
+    "lect_health": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": true,
+   "note": "Course trains registered nurses and allied health professionals to work as qualified Advanced Critical Care Practitioners, with prescribing rights, in NHS intensive care."
+  },
+  "aesthetics-aesthetic-surgery-ms": {
+   "mix": {
+    "surgeon": 0.7,
+    "specialist": 0.12,
+    "lect_health": 0.08,
+    "clin_res": 0.05,
+    "gp": 0.05
+   },
+   "changed": true,
+   "note": "Course is designed for surgical trainees going into aesthetic surgery practice; some graduates teach or do research in the field."
+  },
+  "aesthetics-minimally-invasive-aesthetics-ms": {
+   "mix": {
+    "specialist": 0.25,
+    "nurse_spec": 0.2,
+    "gp": 0.15,
+    "dentist": 0.15,
+    "surgeon": 0.08,
+    "pharmacist": 0.07,
+    "lect_health": 0.05,
+    "clin_res": 0.05
+   },
+   "changed": true,
+   "note": "Cohort is practising doctors, nurses, dentists and pharmacists adding non-surgical aesthetic procedures to their practice; little surgery is involved."
+  }
+ },
+ "missing": []
+}

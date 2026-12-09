@@ -1,0 +1,628 @@
+{
+  "programmes": {
+    "policy-studies-education-ma": {
+      "mix": {
+        "policy": 0.18,
+        "teacher": 0.12,
+        "edu_mgr": 0.12,
+        "social_res": 0.12,
+        "civil_servant": 0.1,
+        "primary_teacher": 0.08,
+        "edu_adviser": 0.08,
+        "ngo": 0.08,
+        "lect_edu": 0.07,
+        "head": 0.05
+      },
+      "changed": true,
+      "note": "Graduates work in schools, colleges and universities or in policy-making bodies; some go on to doctorates and academia. Aimed at policy and governance careers."
+    },
+    "social-justice-and-education-ma": {
+      "mix": {
+        "teacher": 0.14,
+        "primary_teacher": 0.12,
+        "edu_mgr": 0.12,
+        "social_res": 0.12,
+        "ngo": 0.12,
+        "policy": 0.1,
+        "lect_edu": 0.08,
+        "civil_servant": 0.06,
+        "edu_adviser": 0.06,
+        "social_worker": 0.04,
+        "head": 0.04
+      },
+      "changed": true,
+      "note": "Graduates work as teachers, researchers, lecturers and managers in education, in government policy teams, think tanks and NGOs, and in health and social care."
+    },
+    "sociology-education-ma": {
+      "mix": {
+        "teacher": 0.14,
+        "social_res": 0.14,
+        "primary_teacher": 0.12,
+        "edu_mgr": 0.12,
+        "lect_edu": 0.09,
+        "policy": 0.09,
+        "ngo": 0.09,
+        "civil_servant": 0.08,
+        "edu_adviser": 0.08,
+        "head": 0.05
+      },
+      "changed": true,
+      "note": "Graduates work as researchers, lecturers, teachers and managers across education; some in local and national government policy offices and NGOs."
+    },
+    "education-society-and-culture-ba": {
+      "mix": {
+        "primary_teacher": 0.13,
+        "ngo": 0.11,
+        "teacher": 0.1,
+        "edu_adviser": 0.1,
+        "edu_mgr": 0.1,
+        "policy": 0.09,
+        "project_officer": 0.08,
+        "hr": 0.07,
+        "social_res": 0.06,
+        "civil_servant": 0.06,
+        "sen_teacher": 0.05,
+        "youth_worker": 0.05
+      },
+      "changed": true,
+      "note": "No qualified teacher status. Careers named span education and social policy, government, youth work, international development, human resources, schools and special-needs support."
+    },
+    "learning-and-leadership-edd": {
+      "mix": {
+        "edu_adviser": 0.27,
+        "lect_edu": 0.22,
+        "head": 0.14,
+        "policy": 0.11,
+        "edu_mgr": 0.11,
+        "primary_teacher": 0.08,
+        "teacher": 0.07
+      },
+      "changed": false,
+      "note": "Graduates work as teachers, university lecturers and researchers, college principals, policy analysts and education consultants, which matches the draft."
+    },
+    "early-years-education-ma": {
+      "mix": {
+        "early_years": 0.4,
+        "primary_teacher": 0.14,
+        "edu_mgr": 0.12,
+        "edu_adviser": 0.1,
+        "lect_edu": 0.08,
+        "policy": 0.06,
+        "head": 0.05,
+        "ngo": 0.05
+      },
+      "changed": true,
+      "note": "For early-years teachers and professionals. Graduates become nursery and setting leaders, government advisers, and lecturers or teacher educators; not a teaching qualification."
+    },
+    "educational-leadership-service-ma": {
+      "mix": {
+        "head": 0.4,
+        "edu_mgr": 0.25,
+        "edu_adviser": 0.12,
+        "teacher": 0.1,
+        "primary_teacher": 0.08,
+        "policy": 0.05
+      },
+      "changed": false,
+      "note": "Entrants already hold leadership roles in schools, colleges or childcare; the degree supports progression as middle or senior education leaders."
+    },
+    "educational-leadership-pre-service-ma": {
+      "mix": {
+        "edu_mgr": 0.22,
+        "teacher": 0.18,
+        "head": 0.15,
+        "edu_adviser": 0.13,
+        "primary_teacher": 0.12,
+        "policy": 0.1,
+        "lect_edu": 0.05,
+        "project_officer": 0.05
+      },
+      "changed": true,
+      "note": "Route for people with little or no leadership experience starting education careers in practice and policy, so fewer are school leaders."
+    },
+    "literacy-and-education-ma": {
+      "mix": {
+        "primary_teacher": 0.42,
+        "teacher": 0.12,
+        "edu_adviser": 0.12,
+        "sen_teacher": 0.07,
+        "early_years": 0.06,
+        "social_res": 0.06,
+        "civil_servant": 0.05,
+        "head": 0.05,
+        "lect_edu": 0.05
+      },
+      "changed": true,
+      "note": "Graduates work as teachers and teaching assistants, in research posts and the civil service; many move into literacy-focused roles or promotions. Covers adult literacy too."
+    },
+    "primary-education-4-12-ma": {
+      "mix": {
+        "primary_teacher": 0.45,
+        "head": 0.18,
+        "edu_adviser": 0.14,
+        "edu_mgr": 0.06,
+        "lect_edu": 0.06,
+        "policy": 0.05,
+        "early_years": 0.03,
+        "sen_teacher": 0.03
+      },
+      "changed": true,
+      "note": "Many graduates hold school leadership roles such as subject leader, assistant head or head; others are advisers, inspectors, policymakers or teacher educators."
+    },
+    "early-childhood-education-ba": {
+      "mix": {
+        "early_years": 0.5,
+        "primary_teacher": 0.18,
+        "edu_adviser": 0.08,
+        "edu_mgr": 0.08,
+        "social_worker": 0.06,
+        "policy": 0.05,
+        "ngo": 0.05
+      },
+      "changed": false,
+      "note": "Page points to work across the early years sector, international NGOs and public policy, which matches the draft."
+    },
+    "professional-educational-child-and-adolescent-psychology-dedpsy": {
+      "mix": {
+        "edu_psych": 0.86,
+        "lect_psy": 0.04,
+        "edu_adviser": 0.04,
+        "psych_res": 0.03,
+        "edu_mgr": 0.03
+      },
+      "changed": false,
+      "note": "Approved professional training to register as an educational psychologist; graduates take posts in local authority children's services."
+    },
+    "psychology-and-human-development-edd": {
+      "mix": {
+        "psych_res": 0.28,
+        "lect_psy": 0.21,
+        "policy": 0.09,
+        "edu_psych": 0.08,
+        "teacher": 0.07,
+        "sen_teacher": 0.06,
+        "edu_adviser": 0.06,
+        "counsellor": 0.04,
+        "primary_teacher": 0.04,
+        "social_res": 0.04,
+        "social_worker": 0.03
+      },
+      "changed": false,
+      "note": "Graduates work as teachers, university lecturers and researchers, policy analysts and education consultants; combined with the research PhD this fits the draft."
+    },
+    "child-development-msc": {
+      "mix": {
+        "psych_res": 0.22,
+        "primary_teacher": 0.1,
+        "edu_psych": 0.09,
+        "early_years": 0.08,
+        "sen_teacher": 0.08,
+        "counsellor": 0.08,
+        "social_res": 0.07,
+        "edu_adviser": 0.07,
+        "social_worker": 0.06,
+        "policy": 0.06,
+        "hr": 0.05,
+        "psych": 0.04
+      },
+      "changed": true,
+      "note": "Research training and psychology conversion. Graduates work in health and social care including the NHS, teaching and educational support, academic research, policy and human resources."
+    },
+    "developmental-and-educational-psychology-msc": {
+      "mix": {
+        "psych_res": 0.28,
+        "lect_psy": 0.1,
+        "counsellor": 0.1,
+        "social_res": 0.1,
+        "edu_psych": 0.08,
+        "social_worker": 0.07,
+        "sen_teacher": 0.07,
+        "teacher": 0.06,
+        "edu_adviser": 0.06,
+        "therapist": 0.04,
+        "policy": 0.04
+      },
+      "changed": true,
+      "note": "Research-training degree feeding doctoral study. Most graduates work in health and social care or academic research and higher education."
+    },
+    "education-psychology-ma": {
+      "mix": {
+        "teacher": 0.16,
+        "psych_res": 0.14,
+        "edu_adviser": 0.12,
+        "primary_teacher": 0.1,
+        "sen_teacher": 0.1,
+        "counsellor": 0.1,
+        "edu_psych": 0.09,
+        "ngo": 0.07,
+        "social_res": 0.06,
+        "policy": 0.03,
+        "social_worker": 0.03
+      },
+      "changed": true,
+      "note": "Graduates work in educational settings, as teachers, PhD students, educational psychologists and school counsellors, and in charities and NGOs. No psychology accreditation."
+    },
+    "educational-neuroscience-msc": {
+      "mix": {
+        "psych_res": 0.2,
+        "teacher": 0.12,
+        "edu_adviser": 0.12,
+        "sen_teacher": 0.1,
+        "edu_psych": 0.08,
+        "lect_psy": 0.07,
+        "primary_teacher": 0.06,
+        "policy": 0.06,
+        "sci_writer": 0.05,
+        "ngo": 0.05,
+        "youth_worker": 0.05,
+        "head": 0.04
+      },
+      "changed": true,
+      "note": "Graduates work in teaching and school leadership, educational consultancy, policy and the Civil Service, science communication, research universities and charitable foundations."
+    },
+    "psychological-science-mental-health-and-wellbeing-education-msc": {
+      "mix": {
+        "psych_res": 0.26,
+        "counsellor": 0.1,
+        "edu_psych": 0.09,
+        "social_res": 0.09,
+        "teacher": 0.08,
+        "policy": 0.07,
+        "ngo": 0.07,
+        "edu_adviser": 0.06,
+        "civil_servant": 0.05,
+        "sen_teacher": 0.05,
+        "psych": 0.04,
+        "primary_teacher": 0.04
+      },
+      "changed": true,
+      "note": "Page names researchers, doctoral students and assistant psychologists, plus Civil Service, charity and policy roles; teaching and practitioner psychology need further qualifications."
+    },
+    "psychology-education-msc": {
+      "mix": {
+        "psych_res": 0.18,
+        "edu_psych": 0.15,
+        "teacher": 0.12,
+        "sen_teacher": 0.1,
+        "edu_adviser": 0.1,
+        "counsellor": 0.08,
+        "primary_teacher": 0.07,
+        "social_res": 0.07,
+        "social_worker": 0.05,
+        "therapist": 0.04,
+        "policy": 0.04
+      },
+      "changed": false,
+      "note": "Psychology conversion course. Graduates work in teaching, health and social care, policy, academic research and, after doctoral training, as educational psychologists."
+    },
+    "special-and-inclusive-education-ma": {
+      "mix": {
+        "sen_teacher": 0.42,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "teacher": 0.08,
+        "primary_teacher": 0.08,
+        "ngo": 0.06,
+        "edu_psych": 0.05,
+        "lect_edu": 0.05,
+        "policy": 0.04
+      },
+      "changed": true,
+      "note": "Prepares senior leaders in mainstream and specialist schools and staff supporting children with special needs; also specialist services, charities, research, policy and consultancy."
+    },
+    "special-and-inclusive-education-autism-ma": {
+      "mix": {
+        "sen_teacher": 0.4,
+        "edu_adviser": 0.12,
+        "head": 0.08,
+        "ngo": 0.08,
+        "teacher": 0.07,
+        "primary_teacher": 0.07,
+        "edu_psych": 0.05,
+        "social_worker": 0.05,
+        "lect_edu": 0.04,
+        "policy": 0.04
+      },
+      "changed": true,
+      "note": "School leaders and staff supporting autistic children and young people; also adult disability and employment services, autism charities, research, policy and consultancy."
+    },
+    "special-and-inclusive-education-specific-learning-difficulties-ma": {
+      "mix": {
+        "sen_teacher": 0.44,
+        "edu_adviser": 0.12,
+        "primary_teacher": 0.1,
+        "head": 0.08,
+        "teacher": 0.08,
+        "ngo": 0.05,
+        "lect_edu": 0.05,
+        "edu_psych": 0.04,
+        "policy": 0.04
+      },
+      "changed": true,
+      "note": "Trains specialist teachers for dyslexia and literacy difficulties. Careers named: school leaders, literacy leaders, specialist services, charities, policy, research and consultancy."
+    },
+    "specific-learning-difficulties-dyslexia-ma": {
+      "mix": {
+        "sen_teacher": 0.55,
+        "edu_adviser": 0.15,
+        "head": 0.08,
+        "primary_teacher": 0.07,
+        "teacher": 0.05,
+        "lect_edu": 0.04,
+        "founder": 0.03,
+        "edu_mgr": 0.03
+      },
+      "changed": true,
+      "note": "Accredits specialist dyslexia teachers and assessors. Graduates also work as special-needs co-ordinators, headteachers, local authority and disability advisers, or run their own assessment services."
+    },
+    "psychology-education-bsc": {
+      "mix": {
+        "psych": 0.11,
+        "psych_res": 0.11,
+        "teacher": 0.11,
+        "hr": 0.11,
+        "therapist": 0.08,
+        "counsellor": 0.08,
+        "marketing": 0.07,
+        "primary_teacher": 0.07,
+        "project_officer": 0.07,
+        "data_an": 0.07,
+        "social_worker": 0.06,
+        "consultant": 0.06
+      },
+      "changed": false,
+      "note": "Accredited psychology degree leading to psychology training, research, healthcare, teaching, or business, marketing and human resources, as in the draft."
+    },
+    "social-research-institute-integrated-research-methods-training-mphil-phd": {
+      "mix": {
+        "social_res": 0.3,
+        "lect_soc": 0.24,
+        "policy": 0.14,
+        "lect_edu": 0.08,
+        "civil_servant": 0.07,
+        "ngo": 0.06,
+        "data_an": 0.04,
+        "edu_adviser": 0.04,
+        "consultant": 0.03
+      },
+      "changed": true,
+      "note": "Doctoral graduates progress to university teaching, educational and social research, and policy and curriculum development."
+    },
+    "social-science-edd": {
+      "mix": {
+        "social_res": 0.22,
+        "lect_soc": 0.15,
+        "policy": 0.13,
+        "lect_edu": 0.12,
+        "edu_adviser": 0.1,
+        "edu_mgr": 0.07,
+        "teacher": 0.06,
+        "civil_servant": 0.05,
+        "ngo": 0.05,
+        "head": 0.05
+      },
+      "changed": true,
+      "note": "Includes a professional doctorate whose graduates work as teachers, university lecturers and researchers, college principals, policy analysts and education consultants."
+    },
+    "social-policy-evidence-synthesis-msc": {
+      "mix": {
+        "policy": 0.21,
+        "social_res": 0.15,
+        "civil_servant": 0.14,
+        "data_an": 0.12,
+        "consultant": 0.1,
+        "data_sci": 0.08,
+        "statistician": 0.04,
+        "pol_sci": 0.04,
+        "ngo": 0.04,
+        "marketing": 0.04,
+        "economist": 0.04
+      },
+      "changed": false,
+      "note": "Graduates pursue careers in academia or policy research, development and analysis, which matches the draft."
+    },
+    "social-policy-research-methods-msc": {
+      "mix": {
+        "policy": 0.24,
+        "social_res": 0.2,
+        "civil_servant": 0.14,
+        "ngo": 0.12,
+        "project_officer": 0.07,
+        "consultant": 0.07,
+        "data_an": 0.07,
+        "lect_soc": 0.05,
+        "pol_sci": 0.04
+      },
+      "changed": true,
+      "note": "Graduates go into policy research, analysis and development, programme management and advocacy; roles named include social policy researcher, government adviser and NGO staff."
+    },
+    "social-research-methods-data-science-msc": {
+      "mix": {
+        "social_res": 0.22,
+        "data_an": 0.18,
+        "data_sci": 0.12,
+        "civil_servant": 0.1,
+        "marketing": 0.09,
+        "ngo": 0.07,
+        "policy": 0.06,
+        "statistician": 0.05,
+        "lect_soc": 0.05,
+        "journalist": 0.03,
+        "teacher": 0.03
+      },
+      "changed": true,
+      "note": "Graduates work as civil service analysts, social researchers in think tanks, charity evaluators, market researchers, university researchers, teachers and journalists."
+    },
+    "sociology-msc": {
+      "mix": {
+        "social_res": 0.18,
+        "policy": 0.12,
+        "civil_servant": 0.1,
+        "ngo": 0.1,
+        "marketing": 0.1,
+        "hr": 0.08,
+        "data_an": 0.07,
+        "social_worker": 0.06,
+        "teacher": 0.06,
+        "journalist": 0.05,
+        "consultant": 0.05,
+        "pr": 0.03
+      },
+      "changed": false,
+      "note": "New degree with no alumni yet; the page gives only generic careers information."
+    },
+    "sociology-and-data-science-msc": {
+      "mix": {
+        "social_res": 0.25,
+        "data_an": 0.2,
+        "data_sci": 0.15,
+        "policy": 0.12,
+        "statistician": 0.08,
+        "civil_servant": 0.08,
+        "marketing": 0.07,
+        "consultant": 0.05
+      },
+      "changed": false,
+      "note": "New degree with no alumni yet; the page says it prepares for careers in research, public policy and data analysis."
+    },
+    "sociology-and-social-inequalities-msc": {
+      "mix": {
+        "social_res": 0.18,
+        "policy": 0.12,
+        "civil_servant": 0.1,
+        "ngo": 0.1,
+        "marketing": 0.1,
+        "hr": 0.08,
+        "data_an": 0.07,
+        "social_worker": 0.06,
+        "teacher": 0.06,
+        "journalist": 0.05,
+        "consultant": 0.05,
+        "pr": 0.03
+      },
+      "changed": false,
+      "note": "New degree with no alumni yet; the page gives only generic careers information."
+    },
+    "sociology-childhood-and-childrens-rights-ma": {
+      "mix": {
+        "ngo": 0.18,
+        "policy": 0.14,
+        "social_res": 0.12,
+        "edu_adviser": 0.08,
+        "teacher": 0.08,
+        "civil_servant": 0.08,
+        "youth_worker": 0.08,
+        "social_worker": 0.07,
+        "counsellor": 0.07,
+        "early_years": 0.05,
+        "project_officer": 0.05
+      },
+      "changed": true,
+      "note": "Roles named include international NGO staff, children's charity and child advocacy workers, policy advisers and researchers; some lead in early years, schools and health."
+    },
+    "social-sciences-bsc": {
+      "mix": {
+        "social_res": 0.18,
+        "policy": 0.12,
+        "civil_servant": 0.1,
+        "ngo": 0.1,
+        "marketing": 0.1,
+        "hr": 0.08,
+        "data_an": 0.07,
+        "social_worker": 0.06,
+        "teacher": 0.06,
+        "journalist": 0.05,
+        "consultant": 0.05,
+        "pr": 0.03
+      },
+      "changed": false,
+      "note": "Careers named are government, public administration, charities, international development, politics, journalism, teaching and research, matching the draft."
+    },
+    "social-sciences-data-science-bsc": {
+      "mix": {
+        "data_an": 0.24,
+        "social_res": 0.18,
+        "data_sci": 0.14,
+        "policy": 0.1,
+        "civil_servant": 0.1,
+        "consultant": 0.07,
+        "marketing": 0.06,
+        "ngo": 0.06,
+        "statistician": 0.05
+      },
+      "changed": true,
+      "note": "Aimed at careers in government, business and research; graduates sought by government bodies, research institutes and non-profits. Starts coding and statistics from scratch."
+    },
+    "sociology-bsc": {
+      "mix": {
+        "social_res": 0.18,
+        "policy": 0.12,
+        "civil_servant": 0.1,
+        "ngo": 0.1,
+        "marketing": 0.1,
+        "hr": 0.08,
+        "data_an": 0.07,
+        "social_worker": 0.06,
+        "teacher": 0.06,
+        "journalist": 0.05,
+        "consultant": 0.05,
+        "pr": 0.03
+      },
+      "changed": false,
+      "note": "Careers named span government, charities, teaching and research, media, health and welfare services, human resources and marketing, matching the draft."
+    },
+    "social-research-mres": {
+      "mix": {
+        "social_res": 0.28,
+        "data_an": 0.16,
+        "policy": 0.13,
+        "data_sci": 0.12,
+        "lect_soc": 0.09,
+        "statistician": 0.06,
+        "civil_servant": 0.06,
+        "marketing": 0.06,
+        "consultant": 0.04
+      },
+      "changed": false,
+      "note": "A third go on to doctorates; others work as research analysts or data scientists in academia, think tanks, consulting, NGOs and government."
+    },
+    "education-mphil-phd": {
+      "mix": {
+        "edu_adviser": 0.25,
+        "lect_edu": 0.21,
+        "policy": 0.11,
+        "primary_teacher": 0.1,
+        "teacher": 0.08,
+        "edu_mgr": 0.06,
+        "head": 0.04,
+        "ngo": 0.03,
+        "project_officer": 0.03,
+        "early_years": 0.03,
+        "sen_teacher": 0.03,
+        "social_res": 0.03
+      },
+      "changed": false,
+      "note": "Doctoral graduates progress to research, policy, management and practice within education; the page gives no more detail."
+    },
+    "social-science-research-methods-pg-dip": {
+      "mix": {
+        "social_res": 0.2,
+        "teacher": 0.12,
+        "edu_mgr": 0.12,
+        "lect_edu": 0.1,
+        "head": 0.08,
+        "ngo": 0.08,
+        "policy": 0.08,
+        "edu_adviser": 0.08,
+        "health_mgr": 0.05,
+        "data_an": 0.05,
+        "primary_teacher": 0.04
+      },
+      "changed": true,
+      "note": "Evening course for working professionals: school teachers and leaders, further and higher education staff, charity and health workers. Leads to doctoral study or research roles."
+    }
+  },
+  "missing": [
+    "Specialist dyslexia teacher / assessor — Specific Learning Difficulties (dyslexia) MA"
+  ]
+}

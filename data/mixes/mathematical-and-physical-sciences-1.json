@@ -1,0 +1,613 @@
+{
+  "programmes": {
+    "chemistry-mphil-phd": {
+      "mix": {
+        "chemist": 0.32,
+        "lect_chem": 0.24,
+        "rnd_mgr": 0.07,
+        "chem_eng": 0.06,
+        "materials_sci": 0.05,
+        "swe": 0.05,
+        "teacher": 0.05,
+        "accountant": 0.04,
+        "patent": 0.04,
+        "editor": 0.04,
+        "consultant": 0.04
+      },
+      "changed": true,
+      "note": "Page: 26% go to postdoc or university posts, 15% industrial research, 14% manufacturing; the rest into IT, accountancy, law, publishing and teaching."
+    },
+    "applied-analytical-chemistry-msc": {
+      "mix": {
+        "chemist": 0.26,
+        "lab_tech": 0.1,
+        "data_an": 0.09,
+        "forensic": 0.08,
+        "regulatory": 0.08,
+        "swe": 0.06,
+        "med_sci": 0.06,
+        "accountant": 0.06,
+        "chem_eng": 0.06,
+        "fin_an": 0.05,
+        "civil_servant": 0.05,
+        "consultant": 0.05
+      },
+      "changed": true,
+      "note": "Careers lists IT, scientific research, manufacturing, government, finance and security; analytical science applied from forensics and medicine to industry. 21% continue to PhD."
+    },
+    "chemical-research-msc": {
+      "mix": {
+        "chemist": 0.32,
+        "lect_chem": 0.1,
+        "chem_eng": 0.07,
+        "lab_tech": 0.07,
+        "teacher": 0.07,
+        "accountant": 0.07,
+        "consultant": 0.07,
+        "materials_sci": 0.06,
+        "swe": 0.06,
+        "data_an": 0.06,
+        "fin_an": 0.05
+      },
+      "changed": true,
+      "note": "40% continue to PhD and the course targets research careers; others enter manufacturing, scientific research, finance, IT, teaching and consultancy."
+    },
+    "materials-and-molecular-modelling-msc": {
+      "mix": {
+        "materials_sci": 0.22,
+        "chemist": 0.18,
+        "data_sci": 0.11,
+        "swe": 0.1,
+        "lect_chem": 0.08,
+        "materials_eng": 0.08,
+        "energy_eng": 0.06,
+        "teacher": 0.05,
+        "consultant": 0.05,
+        "rnd_mgr": 0.04,
+        "fin_an": 0.03
+      },
+      "changed": true,
+      "note": "Wholly computational simulation training; many graduates go on to PhDs, others to IT, energy, catalysis, nanotechnology and pharmaceutical industry, or teaching."
+    },
+    "materials-energy-and-environment-msc": {
+      "mix": {
+        "materials_sci": 0.22,
+        "chemist": 0.14,
+        "energy_eng": 0.14,
+        "materials_eng": 0.13,
+        "consultant": 0.07,
+        "swe": 0.05,
+        "accountant": 0.05,
+        "env_sci": 0.05,
+        "fin_an": 0.04,
+        "rnd_mgr": 0.04,
+        "lect_chem": 0.04,
+        "data_sci": 0.03
+      },
+      "changed": true,
+      "note": "Trains materials scientists for energy and environment; graduates enter manufacturing, IT, energy and environment, engineering, research, finance and consultancy. 30% continue to PhD."
+    },
+    "organic-chemistry-drug-discovery-msc": {
+      "mix": {
+        "chemist": 0.38,
+        "med_sci": 0.1,
+        "biochemist": 0.08,
+        "lab_tech": 0.08,
+        "regulatory": 0.07,
+        "lect_chem": 0.06,
+        "patent": 0.05,
+        "consultant": 0.05,
+        "data_an": 0.05,
+        "swe": 0.04,
+        "accountant": 0.04
+      },
+      "changed": true,
+      "note": "Built for pharmaceutical and biotech employers; training is organic synthesis, drug design and a six-month lab project. A third continue to PhD."
+    },
+    "sustainable-chemistry-msc": {
+      "mix": {
+        "chemist": 0.32,
+        "biochemist": 0.1,
+        "chem_eng": 0.1,
+        "env_sci": 0.09,
+        "lab_tech": 0.08,
+        "teacher": 0.07,
+        "regulatory": 0.06,
+        "lect_chem": 0.05,
+        "sustainability": 0.05,
+        "policy": 0.04,
+        "consultant": 0.04
+      },
+      "changed": true,
+      "note": "Page names research chemists and biotechnologists, recycling experts, sustainability policy, chemistry teaching and analysts in the chemical production and waste industries."
+    },
+    "chemistry-bsc": {
+      "mix": {
+        "chemist": 0.2688,
+        "lab_tech": 0.086,
+        "fin_an": 0.0753,
+        "consultant": 0.0753,
+        "teacher": 0.0753,
+        "materials_sci": 0.0645,
+        "regulatory": 0.0645,
+        "data_an": 0.0645,
+        "accountant": 0.0645,
+        "med_sci": 0.0645,
+        "chem_eng": 0.0538,
+        "patent": 0.043
+      },
+      "changed": false,
+      "note": "Page names the chemical industry, PhD research, management, finance, IT, scientific journalism, patent law, the civil service and education, matching the draft."
+    },
+    "chemistry-management-studies-bsc": {
+      "mix": {
+        "chemist": 0.2134,
+        "consultant": 0.1512,
+        "fin_an": 0.0963,
+        "bizdev": 0.078,
+        "accountant": 0.0695,
+        "lab_tech": 0.0683,
+        "data_an": 0.0659,
+        "teacher": 0.0598,
+        "materials_sci": 0.0512,
+        "regulatory": 0.0512,
+        "med_sci": 0.0512,
+        "marketing": 0.0439
+      },
+      "changed": false,
+      "note": "Same chemistry careers as the BSc, with a quarter of the course in management, accounting, marketing and strategy; supports the draft."
+    },
+    "chemistry-mathematics-bsc": {
+      "mix": {
+        "chemist": 0.2381,
+        "fin_an": 0.1048,
+        "consultant": 0.0921,
+        "teacher": 0.0889,
+        "lab_tech": 0.0762,
+        "accountant": 0.0762,
+        "materials_sci": 0.0571,
+        "regulatory": 0.0571,
+        "data_an": 0.0571,
+        "med_sci": 0.0571,
+        "quant": 0.0476,
+        "chem_eng": 0.0476
+      },
+      "changed": false,
+      "note": "Careers text matches the Chemistry BSc: chemical industry, PhDs, finance, IT, patent law, civil service and education. Supports the draft."
+    },
+    "earth-sciences-mphil-phd": {
+      "mix": {
+        "geosci": 0.3514,
+        "lect_earth": 0.213,
+        "env_sci": 0.0868,
+        "rnd_mgr": 0.071,
+        "data_an": 0.0463,
+        "consultant": 0.0405,
+        "mining": 0.0347,
+        "water": 0.0347,
+        "energy_eng": 0.0347,
+        "petroleum": 0.0289,
+        "climate": 0.0289,
+        "fin_an": 0.0289
+      },
+      "changed": false,
+      "note": "Graduates move to postdoctoral research, government agencies and resource and hazard industries as geologists, hydrogeologists, geophysicists and remote-sensing experts."
+    },
+    "geophysical-hazards-msc": {
+      "mix": {
+        "geosci": 0.17,
+        "emergency": 0.13,
+        "env_sci": 0.12,
+        "cat_model": 0.12,
+        "underwriter": 0.1,
+        "risk": 0.07,
+        "ngo": 0.07,
+        "data_an": 0.07,
+        "teacher": 0.05,
+        "lect_earth": 0.05,
+        "policy": 0.05
+      },
+      "changed": true,
+      "note": "Careers leads with global insurance and reinsurance, then NGOs, teaching, emergency planning and environmental management; many go on to a PhD."
+    },
+    "geoscience-msc": {
+      "mix": {
+        "geosci": 0.25,
+        "env_sci": 0.16,
+        "lect_earth": 0.1,
+        "water": 0.06,
+        "fin_an": 0.06,
+        "teacher": 0.06,
+        "consultant": 0.06,
+        "mining": 0.05,
+        "petroleum": 0.05,
+        "sci_writer": 0.05,
+        "civil": 0.05,
+        "museum": 0.05
+      },
+      "changed": true,
+      "note": "Page: about a third enter geoscience industries such as environmental consultancy, a third take PhDs, a third go elsewhere, including journalism, finance and teaching."
+    },
+    "natural-hazards-insurers-pg-cert": {
+      "mix": {
+        "underwriter": 0.36,
+        "cat_model": 0.13,
+        "risk": 0.1,
+        "ins_broker": 0.1,
+        "actuary": 0.08,
+        "data_an": 0.08,
+        "fin_an": 0.06,
+        "consultant": 0.05,
+        "geosci": 0.04
+      },
+      "changed": true,
+      "note": "Designed for working insurers and reinsurers and accredited by the Chartered Insurance Institute; graduates work at firms such as Canopius, Chaucer and Guy Carpenter."
+    },
+    "earth-sciences-bsc": {
+      "mix": {
+        "geosci": 0.28,
+        "env_sci": 0.15,
+        "data_an": 0.08,
+        "consultant": 0.07,
+        "mining": 0.06,
+        "water": 0.06,
+        "energy_eng": 0.06,
+        "petroleum": 0.05,
+        "climate": 0.05,
+        "fin_an": 0.05,
+        "teacher": 0.05,
+        "civil": 0.04
+      },
+      "changed": false,
+      "note": "Graduates work in mining, oil and engineering exploration, groundwater management, ground investigation and geological surveying; employers include Thames Water and the Environment Agency."
+    },
+    "environmental-geoscience-bsc": {
+      "mix": {
+        "env_sci": 0.25,
+        "geosci": 0.21,
+        "water": 0.09,
+        "consultant": 0.08,
+        "data_an": 0.07,
+        "climate": 0.06,
+        "mining": 0.05,
+        "civil": 0.05,
+        "policy": 0.05,
+        "energy_eng": 0.05,
+        "petroleum": 0.04
+      },
+      "changed": true,
+      "note": "Page stresses natural resources, waste disposal, geohazards and groundwater; graduates work in resource companies, ground investigation, Thames Water and the Environment Agency."
+    },
+    "geology-bsc": {
+      "mix": {
+        "geosci": 0.28,
+        "env_sci": 0.15,
+        "data_an": 0.08,
+        "consultant": 0.07,
+        "mining": 0.06,
+        "water": 0.06,
+        "energy_eng": 0.06,
+        "petroleum": 0.05,
+        "climate": 0.05,
+        "fin_an": 0.05,
+        "teacher": 0.05,
+        "civil": 0.04
+      },
+      "changed": false,
+      "note": "Graduates work in mining, oil and engineering exploration, groundwater management, ground investigation and geological surveying, which matches the draft."
+    },
+    "geophysics-bsc": {
+      "mix": {
+        "geosci": 0.3,
+        "data_an": 0.1,
+        "env_sci": 0.1,
+        "petroleum": 0.07,
+        "consultant": 0.07,
+        "swe": 0.06,
+        "energy_eng": 0.06,
+        "fin_an": 0.06,
+        "mining": 0.05,
+        "water": 0.05,
+        "teacher": 0.04,
+        "civil": 0.04
+      },
+      "changed": true,
+      "note": "Maths, physics and programming-heavy syllabus with computer modelling; department graduates work in mining, oil and engineering exploration, groundwater and geological surveying."
+    },
+    "advanced-materials-science-msc": {
+      "mix": {
+        "materials_sci": 0.25,
+        "materials_eng": 0.22,
+        "energy_eng": 0.1,
+        "chemist": 0.08,
+        "consultant": 0.08,
+        "data_sci": 0.07,
+        "rnd_mgr": 0.06,
+        "fin_an": 0.05,
+        "industrial": 0.05,
+        "patent": 0.04
+      },
+      "changed": false,
+      "note": "Graduates enter aerospace, biomedical research and advanced manufacturing at firms such as Shell, Johnson Matthey and Rolls-Royce, or continue to PhDs."
+    },
+    "advanced-materials-science-data-driven-innovation-msc": {
+      "mix": {
+        "data_sci": 0.1991,
+        "materials_sci": 0.1641,
+        "materials_eng": 0.1444,
+        "consultant": 0.0832,
+        "energy_eng": 0.0656,
+        "data_an": 0.0656,
+        "fin_an": 0.0547,
+        "chemist": 0.0525,
+        "ml_eng": 0.0525,
+        "swe": 0.0438,
+        "rnd_mgr": 0.0394,
+        "statistician": 0.035
+      },
+      "changed": false,
+      "note": "Careers names computational modelling, big data analytics and machine learning for advanced materials, energy and manufacturing, matching the draft."
+    },
+    "advanced-materials-science-energy-storage-msc": {
+      "mix": {
+        "energy_eng": 0.1974,
+        "materials_sci": 0.1645,
+        "materials_eng": 0.1447,
+        "consultant": 0.1053,
+        "data_sci": 0.0899,
+        "chemist": 0.0526,
+        "fin_an": 0.0504,
+        "env_eng": 0.0439,
+        "policy": 0.0439,
+        "rnd_mgr": 0.0395,
+        "elec_eng": 0.0351,
+        "industrial": 0.0329
+      },
+      "changed": false,
+      "note": "Modules centre on energy materials and renewable energy; careers lists aerospace, biomedical and advanced manufacturing employers such as Shell and Johnson Matthey."
+    },
+    "advanced-materials-science-materials-innovation-and-enterprise-msc": {
+      "mix": {
+        "materials_sci": 0.162,
+        "materials_eng": 0.1425,
+        "founder": 0.1296,
+        "consultant": 0.1166,
+        "product_mgr": 0.0778,
+        "energy_eng": 0.0648,
+        "bizdev": 0.0648,
+        "fin_an": 0.0626,
+        "chemist": 0.0518,
+        "data_sci": 0.0454,
+        "marketing": 0.0432,
+        "rnd_mgr": 0.0389
+      },
+      "changed": false,
+      "note": "Combines materials science with an entrepreneurship module on commercialising research; careers lists manufacturing and technology employers, supporting the draft."
+    },
+    "advanced-materials-science-sustainability-msc": {
+      "mix": {
+        "materials_sci": 0.24,
+        "materials_eng": 0.2,
+        "env_eng": 0.08,
+        "energy_eng": 0.08,
+        "consultant": 0.08,
+        "chemist": 0.06,
+        "founder": 0.05,
+        "rnd_mgr": 0.05,
+        "data_sci": 0.05,
+        "lect_eng": 0.04,
+        "policy": 0.04,
+        "industrial": 0.03
+      },
+      "changed": true,
+      "note": "Page says graduates become materials scientists or engineers in academia or industry, or entrepreneurs; sectors include aerospace, biomedical research and advanced manufacturing."
+    },
+    "risk-and-disaster-reduction-mphil-phd": {
+      "mix": {
+        "lect_geog": 0.2,
+        "geographer": 0.18,
+        "emergency": 0.14,
+        "policy": 0.13,
+        "ngo": 0.08,
+        "env_sci": 0.06,
+        "underwriter": 0.04,
+        "geosci": 0.04,
+        "consultant": 0.04,
+        "risk": 0.03,
+        "data_an": 0.03,
+        "cat_model": 0.03
+      },
+      "changed": true,
+      "note": "Page says PhD graduates work in academia, government, the private and non-profit sectors: research, policy, reinsurance, catastrophe modelling and humanitarian assistance."
+    },
+    "risk-and-disaster-science-msc": {
+      "mix": {
+        "ngo": 0.16,
+        "emergency": 0.15,
+        "consultant": 0.13,
+        "data_an": 0.1,
+        "underwriter": 0.08,
+        "policy": 0.08,
+        "risk": 0.06,
+        "env_sci": 0.06,
+        "cat_model": 0.06,
+        "civil": 0.05,
+        "fin_an": 0.04,
+        "geosci": 0.03
+      },
+      "changed": true,
+      "note": "Named roles are management consultants, business analysts, engineers, finance officers and humanitarian specialists; employers include the UN, World Bank, insurers and the NHS."
+    },
+    "risk-disaster-and-resilience-msc": {
+      "mix": {
+        "emergency": 0.25,
+        "ngo": 0.15,
+        "policy": 0.12,
+        "env_sci": 0.1,
+        "geosci": 0.08,
+        "consultant": 0.07,
+        "data_an": 0.07,
+        "underwriter": 0.06,
+        "risk": 0.05,
+        "cat_model": 0.05
+      },
+      "changed": true,
+      "note": "Careers lists public policy, business continuity, reinsurance, catastrophe modelling, risk management, emergency planning, consultancy and humanitarian response, matching the draft."
+    },
+    "global-humanitarian-studies-bsc": {
+      "mix": {
+        "ngo": 0.4,
+        "policy": 0.15,
+        "emergency": 0.12,
+        "public_health": 0.1,
+        "pol_sci": 0.08,
+        "civil_servant": 0.08,
+        "consultant": 0.04,
+        "journalist": 0.03
+      },
+      "changed": false,
+      "note": "Students and graduates have worked with the United Nations, British Red Cross and Aga Khan Foundation; the course prepares for the humanitarian sector."
+    },
+    "mathematics-mphil-phd": {
+      "mix": {
+        "mathematician": 0.2183,
+        "lect_math": 0.213,
+        "quant": 0.0868,
+        "rnd_mgr": 0.071,
+        "fin_an": 0.0694,
+        "data_sci": 0.0694,
+        "actuary": 0.0579,
+        "swe": 0.0579,
+        "consultant": 0.0463,
+        "teacher": 0.0405,
+        "accountant": 0.0347,
+        "statistician": 0.0347
+      },
+      "changed": false,
+      "note": "Graduates take academic posts and finance roles at banks such as Barclays and Morgan Stanley; others become teachers, IT specialists, insurers and engineers."
+    },
+    "financial-mathematics-msc": {
+      "mix": {
+        "quant": 0.35,
+        "fin_an": 0.2,
+        "risk": 0.15,
+        "trader": 0.08,
+        "data_sci": 0.08,
+        "swe": 0.08,
+        "actuary": 0.06
+      },
+      "changed": false,
+      "note": "Graduates predominantly work in the financial sector: banking, insurance, consulting, investment and data analysis. Modules cover pricing, hedging and risk management."
+    },
+    "mathematical-modelling-msc": {
+      "mix": {
+        "fin_an": 0.14,
+        "quant": 0.13,
+        "data_sci": 0.13,
+        "accountant": 0.11,
+        "actuary": 0.09,
+        "consultant": 0.08,
+        "swe": 0.07,
+        "mathematician": 0.07,
+        "teacher": 0.06,
+        "lect_math": 0.05,
+        "statistician": 0.04,
+        "risk": 0.03
+      },
+      "changed": true,
+      "note": "Careers leads with finance, actuarial and accountancy (UBS, PwC, Deloitte, KPMG), plus engineering modelling roles, PhDs and teaching."
+    },
+    "mathematics-msc": {
+      "mix": {
+        "quant": 0.12,
+        "fin_an": 0.12,
+        "data_sci": 0.12,
+        "swe": 0.1,
+        "lect_math": 0.1,
+        "mathematician": 0.07,
+        "statistician": 0.07,
+        "consultant": 0.07,
+        "accountant": 0.07,
+        "actuary": 0.06,
+        "teacher": 0.05,
+        "civil_servant": 0.05
+      },
+      "changed": true,
+      "note": "Many graduates continue to PhDs; others join banks, asset managers, Deloitte, KPMG, IBM, the Office for National Statistics and weather forecasting."
+    },
+    "mathematics-bsc": {
+      "mix": {
+        "quant": 0.15,
+        "fin_an": 0.12,
+        "data_sci": 0.12,
+        "actuary": 0.1,
+        "swe": 0.1,
+        "consultant": 0.08,
+        "teacher": 0.07,
+        "accountant": 0.06,
+        "statistician": 0.06,
+        "mathematician": 0.05,
+        "risk": 0.05,
+        "economist": 0.04
+      },
+      "changed": false,
+      "note": "Employers include Deloitte, Goldman Sachs, JP Morgan, Amazon and HMRC; fields named are risk analysis, trading, accountancy, banking, insurance, IT and teaching."
+    },
+    "mathematics-and-physics-bsc": {
+      "mix": {
+        "quant": 0.1598,
+        "swe": 0.1479,
+        "data_sci": 0.142,
+        "fin_an": 0.1183,
+        "consultant": 0.0888,
+        "teacher": 0.0769,
+        "physicist": 0.071,
+        "accountant": 0.0651,
+        "actuary": 0.0592,
+        "statistician": 0.0355,
+        "ml_eng": 0.0355
+      },
+      "changed": false,
+      "note": "Careers names Deloitte, Goldman Sachs, JP Morgan and Amazon, with finance, risk analysis, scientific research, IT and teaching, supporting the draft."
+    },
+    "mathematics-and-statistical-science-bsc": {
+      "mix": {
+        "data_sci": 0.178,
+        "statistician": 0.1361,
+        "quant": 0.1309,
+        "fin_an": 0.1152,
+        "actuary": 0.1152,
+        "swe": 0.0785,
+        "consultant": 0.0733,
+        "data_an": 0.0524,
+        "risk": 0.0524,
+        "teacher": 0.0366,
+        "accountant": 0.0314
+      },
+      "changed": false,
+      "note": "Page calls it preparation for work as a statistician, actuary or data scientist; employers include Deloitte, Goldman Sachs, JP Morgan and Amazon."
+    },
+    "mathematics-economics-bsc": {
+      "mix": {
+        "fin_an": 0.1627,
+        "quant": 0.1302,
+        "consultant": 0.1095,
+        "data_sci": 0.1041,
+        "economist": 0.0792,
+        "actuary": 0.0759,
+        "swe": 0.0759,
+        "accountant": 0.0716,
+        "risk": 0.0542,
+        "teacher": 0.0531,
+        "statistician": 0.0456,
+        "mathematician": 0.038
+      },
+      "changed": false,
+      "note": "Careers names Deloitte, Goldman Sachs, JP Morgan and HMRC, with banking, accountancy, insurance, trading and risk analysis, supporting the draft."
+    }
+  },
+  "missing": [
+    "Recycling / waste-management specialist — Sustainable Chemistry MSc",
+    "Humanitarian aid worker / emergency responder — Global Humanitarian Studies BSc"
+  ]
+}

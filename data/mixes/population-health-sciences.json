@@ -1,0 +1,858 @@
+{
+ "programmes": {
+  "dba-health": {
+   "mix": {
+    "health_mgr": 0.32,
+    "exec": 0.2,
+    "consultant": 0.14,
+    "lect_bus": 0.08,
+    "product_mgr": 0.07,
+    "policy": 0.06,
+    "founder": 0.05,
+    "bizdev": 0.04,
+    "fin_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Professional doctorate for people with five-plus years in health; trains healthcare management leaders and applied researchers, so health management leads over consulting."
+  },
+  "global-healthcare-leadership-and-management-mphil-phd": {
+   "mix": {
+    "health_mgr": 0.2249,
+    "lect_bus": 0.2071,
+    "economist": 0.184,
+    "consultant": 0.1237,
+    "policy": 0.0915,
+    "product_mgr": 0.045,
+    "bizdev": 0.045,
+    "exec": 0.045,
+    "fin_an": 0.0337
+   },
+   "changed": false,
+   "note": "Careers section names academia, policy development and industry, which matches the draft's mix of academics, health managers and economists."
+  },
+  "biotech-and-pharmaceutical-management-msc": {
+   "mix": {
+    "consultant": 0.2,
+    "bizdev": 0.14,
+    "product_mgr": 0.12,
+    "health_mgr": 0.08,
+    "regulatory": 0.08,
+    "economist": 0.07,
+    "marketing": 0.07,
+    "fin_an": 0.06,
+    "clin_res": 0.06,
+    "data_an": 0.05,
+    "founder": 0.04,
+    "exec": 0.03
+   },
+   "changed": true,
+   "note": "Careers name pharma and biotech firms, consultancies and start-ups; teaching is pharmacoeconomics and bringing products to regulated markets, not lab science."
+  },
+  "digital-health-and-entrepreneurship-msc": {
+   "mix": {
+    "product_mgr": 0.2,
+    "consultant": 0.17,
+    "bizdev": 0.13,
+    "founder": 0.1,
+    "health_mgr": 0.1,
+    "swe": 0.07,
+    "data_an": 0.06,
+    "ux": 0.05,
+    "project_officer": 0.05,
+    "marketing": 0.04,
+    "data_sci": 0.03
+   },
+   "changed": true,
+   "note": "Careers list consulting, business development, project management, product ownership, software development and founding digital health start-ups."
+  },
+  "executive-programme-health-mba": {
+   "mix": {
+    "health_mgr": 0.32,
+    "exec": 0.22,
+    "consultant": 0.12,
+    "product_mgr": 0.07,
+    "founder": 0.06,
+    "bizdev": 0.05,
+    "fin_mgr": 0.05,
+    "specialist": 0.05,
+    "ceo": 0.03,
+    "marketing_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Online MBA for working managers and clinicians; careers are leadership and management posts in public, private and non-profit healthcare organisations."
+  },
+  "global-healthcare-management-analytics-msc": {
+   "mix": {
+    "health_mgr": 0.2575,
+    "consultant": 0.2189,
+    "data_an": 0.133,
+    "data_sci": 0.0944,
+    "product_mgr": 0.0858,
+    "fin_an": 0.073,
+    "bizdev": 0.0515,
+    "exec": 0.0515,
+    "marketing": 0.0343
+   },
+   "changed": false,
+   "note": "Careers point to healthcare management, policy and analytics; a named destination is data analytics at AstraZeneca."
+  },
+  "global-healthcare-management-finance-msc": {
+   "mix": {
+    "health_mgr": 0.2715,
+    "consultant": 0.2036,
+    "fin_an": 0.1991,
+    "bizdev": 0.0769,
+    "product_mgr": 0.0543,
+    "exec": 0.0543,
+    "accountant": 0.0543,
+    "data_an": 0.0498,
+    "risk": 0.0362
+   },
+   "changed": false,
+   "note": "Careers section names healthcare organisations, management consulting and health policy; the finance specialism supports the analyst share."
+  },
+  "global-healthcare-management-leadership-msc": {
+   "mix": {
+    "health_mgr": 0.4,
+    "consultant": 0.22,
+    "product_mgr": 0.08,
+    "bizdev": 0.08,
+    "exec": 0.08,
+    "fin_an": 0.06,
+    "policy": 0.04,
+    "data_an": 0.04
+   },
+   "changed": false,
+   "note": "Careers section names healthcare organisations, management consulting and some start-ups, matching the draft."
+  },
+  "health-mba": {
+   "mix": {
+    "consultant": 0.234,
+    "health_mgr": 0.2128,
+    "exec": 0.2021,
+    "product_mgr": 0.0957,
+    "bizdev": 0.0638,
+    "fin_mgr": 0.0532,
+    "marketing_mgr": 0.0532,
+    "founder": 0.0532,
+    "fin_an": 0.0319
+   },
+   "changed": false,
+   "note": "Alumni roles named are consultant, strategy analyst, director and founder at BCG, IQVIA, Bupa and Siemens Healthineers."
+  },
+  "business-and-health-bsc": {
+   "mix": {
+    "consultant": 0.2,
+    "health_mgr": 0.18,
+    "bizdev": 0.09,
+    "fin_an": 0.09,
+    "product_mgr": 0.08,
+    "marketing": 0.07,
+    "data_an": 0.07,
+    "policy": 0.06,
+    "public_health": 0.05,
+    "civil_servant": 0.04,
+    "accountant": 0.04,
+    "founder": 0.03
+   },
+   "changed": true,
+   "note": "Careers cover healthcare consulting, finance, policy analysis, public health and start-ups; employers include EY, Deloitte, GSK, the NHS and the health department."
+  },
+  "institute-global-health-mphil-phd": {
+   "mix": {
+    "epi": 0.235,
+    "lect_health": 0.2025,
+    "policy": 0.15,
+    "public_health": 0.1375,
+    "ngo": 0.121,
+    "health_mgr": 0.055,
+    "consultant": 0.033,
+    "pol_sci": 0.033,
+    "clin_res": 0.033
+   },
+   "changed": false,
+   "note": "Graduates go into academia, and research or policy in government, NGOs, healthcare and the pharmaceutical industry."
+  },
+  "applied-infectious-disease-epidemiology-msc": {
+   "mix": {
+    "epi": 0.2127,
+    "data_sci": 0.1598,
+    "public_health": 0.1504,
+    "statistician": 0.1307,
+    "clin_res": 0.0913,
+    "data_an": 0.0726,
+    "ngo": 0.0685,
+    "health_mgr": 0.0674,
+    "policy": 0.0467
+   },
+   "changed": false,
+   "note": "Graduates work as epidemiologists, analysts and data scientists at UKHSA, the NHS, WHO, IQVIA and universities."
+  },
+  "global-health-and-development-msc": {
+   "mix": {
+    "public_health": 0.25,
+    "ngo": 0.22,
+    "policy": 0.15,
+    "epi": 0.1,
+    "health_mgr": 0.1,
+    "consultant": 0.06,
+    "pol_sci": 0.06,
+    "clin_res": 0.06
+   },
+   "changed": false,
+   "note": "Graduates work at WHO, UNICEF, NICE, the NHS, GAVI and health ministries, with others in research, think-tanks and consulting."
+  },
+  "health-economics-and-decision-science-msc": {
+   "mix": {
+    "economist": 0.35,
+    "consultant": 0.15,
+    "data_an": 0.12,
+    "statistician": 0.12,
+    "policy": 0.1,
+    "public_health": 0.08,
+    "regulatory": 0.08
+   },
+   "changed": false,
+   "note": "Graduates work at EY, IQVIA, PwC, Public Health England and the Office of Health Economics, or take PhDs."
+  },
+  "cardiovascular-science-mphil-phd": {
+   "mix": {
+    "lect_health": 0.2498,
+    "med_sci": 0.2184,
+    "clin_res": 0.1481,
+    "specialist": 0.1387,
+    "rnd_mgr": 0.0774,
+    "gp": 0.0605,
+    "lab_tech": 0.0454,
+    "health_mgr": 0.0315,
+    "biochemist": 0.0303
+   },
+   "changed": false,
+   "note": "Non-clinical graduates take postdoctoral research posts; clinical graduates pursue academic clinical careers, with some in industry."
+  },
+  "cardiovascular-science-msc": {
+   "mix": {
+    "specialist": 0.2,
+    "med_sci": 0.2,
+    "gp": 0.12,
+    "clin_res": 0.12,
+    "med_physicist": 0.08,
+    "lab_tech": 0.07,
+    "sci_writer": 0.05,
+    "lect_health": 0.05,
+    "sonographer": 0.04,
+    "biochemist": 0.04,
+    "surgeon": 0.03
+   },
+   "changed": true,
+   "note": "Clinicians mostly return to practice; science graduates go to PhDs, medical school, NHS scientist training, research assistant posts, medical writing or pharma."
+  },
+  "clinical-trials-and-methodology-mphil-phd": {
+   "mix": {
+    "clin_res": 0.2965,
+    "statistician": 0.169,
+    "lect_health": 0.132,
+    "lect_math": 0.088,
+    "rnd_mgr": 0.0733,
+    "regulatory": 0.0538,
+    "data_sci": 0.0526,
+    "data_an": 0.049,
+    "med_sci": 0.0287,
+    "health_mgr": 0.0287,
+    "actuary": 0.0287
+   },
+   "changed": false,
+   "note": "Most graduates continue in clinical trials research, in trials units, academic departments or the pharmaceutical industry."
+  },
+  "clinical-trials-msc": {
+   "mix": {
+    "clin_res": 0.5,
+    "regulatory": 0.15,
+    "statistician": 0.12,
+    "med_sci": 0.08,
+    "health_mgr": 0.08,
+    "data_an": 0.07
+   },
+   "changed": false,
+   "note": "Graduates work on trials at the NHS, Roche, IQVIA, GSK and universities, in pharma, research organisations and regulators."
+  },
+  "behavioural-science-and-health-mphil-phd": {
+   "mix": {
+    "lect_psy": 0.22,
+    "psych_res": 0.12,
+    "public_health": 0.12,
+    "behav": 0.1,
+    "lect_health": 0.1,
+    "policy": 0.1,
+    "epi": 0.08,
+    "civil_servant": 0.05,
+    "ngo": 0.04,
+    "clin_res": 0.04,
+    "social_res": 0.03
+   },
+   "changed": true,
+   "note": "Careers list government, NHS trusts, public health bodies, clinical trial units, university research and lecturing, policy and charities; no business roles named."
+  },
+  "epidemiology-and-public-health-mphil-phd": {
+   "mix": {
+    "epi": 0.3,
+    "lect_health": 0.2,
+    "public_health": 0.14,
+    "statistician": 0.08,
+    "data_sci": 0.07,
+    "policy": 0.07,
+    "clin_res": 0.05,
+    "civil_servant": 0.05,
+    "ngo": 0.04
+   },
+   "changed": true,
+   "note": "Careers list government, NHS trusts, public health organisations, trial units, academic research, policy management and charities."
+  },
+  "primary-care-and-population-health-mphil-phd": {
+   "mix": {
+    "lect_health": 0.24,
+    "epi": 0.16,
+    "public_health": 0.14,
+    "clin_res": 0.12,
+    "policy": 0.08,
+    "gp": 0.06,
+    "specialist": 0.06,
+    "health_mgr": 0.05,
+    "civil_servant": 0.05,
+    "ngo": 0.04
+   },
+   "changed": true,
+   "note": "Page says training is for careers in epidemiology, public health and health care policy, in academia, government, the NHS and charities."
+  },
+  "dental-public-health-msc": {
+   "mix": {
+    "dental_spec": 0.24,
+    "public_health": 0.2,
+    "dentist": 0.15,
+    "lect_health": 0.12,
+    "epi": 0.08,
+    "health_mgr": 0.08,
+    "policy": 0.08,
+    "ngo": 0.05
+   },
+   "changed": true,
+   "note": "Graduates become dental public health specialists and academics, planners of dental services and chief dental officers; several are now lecturers or professors."
+  },
+  "health-psychology-msc": {
+   "mix": {
+    "psych_res": 0.22,
+    "behav": 0.14,
+    "public_health": 0.12,
+    "psych": 0.1,
+    "social_res": 0.08,
+    "lect_psy": 0.07,
+    "policy": 0.06,
+    "counsellor": 0.06,
+    "civil_servant": 0.05,
+    "clin_res": 0.04,
+    "health_mgr": 0.03,
+    "therapist": 0.03
+   },
+   "changed": true,
+   "note": "BPS-accredited step to chartered health psychologist; many go on to PhDs and clinical doctorates, or research at the NHS, health department and NatCen."
+  },
+  "humanitarian-policy-and-practice-msc": {
+   "mix": {
+    "ngo": 0.4,
+    "policy": 0.15,
+    "emergency": 0.12,
+    "public_health": 0.1,
+    "pol_sci": 0.08,
+    "civil_servant": 0.08,
+    "consultant": 0.04,
+    "journalist": 0.03
+   },
+   "changed": false,
+   "note": "Prepares for implementation, advisory and research roles with NGOs, civil society and government agencies in the humanitarian sector."
+  },
+  "master-public-health-mph": {
+   "mix": {
+    "public_health": 0.28,
+    "epi": 0.18,
+    "policy": 0.12,
+    "health_mgr": 0.12,
+    "ngo": 0.08,
+    "data_an": 0.08,
+    "clin_res": 0.06,
+    "statistician": 0.04,
+    "consultant": 0.04
+   },
+   "changed": false,
+   "note": "Careers name public health practitioner, policy analyst, intelligence officer and adviser roles in government, healthcare and NGOs."
+  },
+  "population-health-msc": {
+   "mix": {
+    "public_health": 0.28,
+    "epi": 0.18,
+    "policy": 0.12,
+    "health_mgr": 0.12,
+    "ngo": 0.08,
+    "data_an": 0.08,
+    "clin_res": 0.06,
+    "statistician": 0.04,
+    "consultant": 0.04
+   },
+   "changed": false,
+   "note": "Careers list public health, health policy, epidemiology and healthcare management; employers include the NHS, UKHSA and the health department."
+  },
+  "social-epidemiology-msc": {
+   "mix": {
+    "epi": 0.28,
+    "public_health": 0.16,
+    "policy": 0.12,
+    "data_an": 0.1,
+    "social_res": 0.08,
+    "statistician": 0.08,
+    "data_sci": 0.07,
+    "civil_servant": 0.06,
+    "ngo": 0.05
+   },
+   "changed": true,
+   "note": "Aimed at social epidemiologists, public health policymakers and researchers; destinations span government, public health agencies, charities, universities and Pfizer."
+  },
+  "population-health-sciences-bsc": {
+   "mix": {
+    "public_health": 0.2,
+    "data_an": 0.14,
+    "policy": 0.12,
+    "health_mgr": 0.1,
+    "consultant": 0.1,
+    "civil_servant": 0.09,
+    "epi": 0.08,
+    "ngo": 0.08,
+    "social_res": 0.05,
+    "fin_an": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work in public health, health consultancy, the civil service and financial services, at Cancer Research UK, the NHS, AXA and Wellcome."
+  },
+  "population-health-sciences-data-science-bsc": {
+   "mix": {
+    "data_an": 0.22,
+    "data_sci": 0.2,
+    "public_health": 0.1,
+    "statistician": 0.08,
+    "epi": 0.08,
+    "consultant": 0.08,
+    "policy": 0.07,
+    "civil_servant": 0.06,
+    "health_mgr": 0.04,
+    "ngo": 0.04,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Data science modules each year, but named destinations are public health, health consultancy, the civil service and financial services rather than software."
+  },
+  "artificial-intelligence-enabled-healthcare-mres": {
+   "mix": {
+    "ml_eng": 0.2,
+    "data_sci": 0.2,
+    "swe": 0.096,
+    "lect_cs": 0.09,
+    "biomed_eng": 0.08,
+    "ai_res": 0.08,
+    "bioinf": 0.064,
+    "med_physicist": 0.048,
+    "clin_res": 0.04,
+    "product_mgr": 0.04,
+    "health_mgr": 0.032,
+    "rnd_mgr": 0.03
+   },
+   "changed": false,
+   "note": "Graduates stay in AI and healthcare: PhD programmes, health technology companies and the NHS."
+  },
+  "health-informatics-mphil-phd": {
+   "mix": {
+    "epi": 0.1773,
+    "data_sci": 0.1443,
+    "lect_health": 0.1131,
+    "lect_cs": 0.1131,
+    "ai_res": 0.1005,
+    "ml_eng": 0.0768,
+    "rnd_mgr": 0.0754,
+    "statistician": 0.0553,
+    "clin_res": 0.0461,
+    "swe": 0.0369,
+    "public_health": 0.0307,
+    "data_an": 0.0307
+   },
+   "changed": false,
+   "note": "Careers list health and data science roles in government, NHS trusts, trial units and industry, plus university research posts."
+  },
+  "health-data-science-msc": {
+   "mix": {
+    "data_sci": 0.241,
+    "epi": 0.1282,
+    "ml_eng": 0.1282,
+    "statistician": 0.0923,
+    "clin_res": 0.0769,
+    "swe": 0.0615,
+    "public_health": 0.0513,
+    "data_an": 0.0513,
+    "biomed_eng": 0.0513,
+    "health_mgr": 0.0462,
+    "bioinf": 0.041,
+    "med_physicist": 0.0308
+   },
+   "changed": false,
+   "note": "Trains health data scientists for government agencies, technology companies, consultancies, health services and PhDs."
+  },
+  "health-informatics-msc": {
+   "mix": {
+    "health_mgr": 0.22,
+    "sys_arch": 0.18,
+    "data_an": 0.13,
+    "product_mgr": 0.12,
+    "consultant": 0.08,
+    "data_sci": 0.08,
+    "swe": 0.06,
+    "lect_health": 0.05,
+    "clin_res": 0.04,
+    "founder": 0.04
+   },
+   "changed": true,
+   "note": "Teaches design and implementation of healthcare digital systems; careers are technical and management roles leading NHS digital transformation, plus pharma and consulting."
+  },
+  "reproductive-science-and-womens-health-mres": {
+   "mix": {
+    "med_sci": 0.22,
+    "med_physicist": 0.12,
+    "lect_health": 0.12,
+    "clin_res": 0.1,
+    "specialist": 0.09,
+    "lab_tech": 0.08,
+    "gp": 0.06,
+    "public_health": 0.06,
+    "nurse_spec": 0.03,
+    "biologist": 0.05,
+    "sci_writer": 0.04,
+    "midwife": 0.03
+   },
+   "changed": true,
+   "note": "Careers list PhDs and research, IVF clinics and fertility labs, embryology training, biotech, health policy, and clinical roles after further qualifications."
+  },
+  "institute-womens-health-mphil-phd": {
+   "mix": {
+    "lect_health": 0.2492,
+    "med_sci": 0.1784,
+    "specialist": 0.1699,
+    "clin_res": 0.1629,
+    "rnd_mgr": 0.0758,
+    "gp": 0.0649,
+    "lab_tech": 0.0371,
+    "surgeon": 0.0309,
+    "health_mgr": 0.0309
+   },
+   "changed": false,
+   "note": "Many medical graduates specialise in obstetrics, neonatology or genetics; others take academic research posts or work in diagnostic units."
+  },
+  "reproductive-science-and-womens-health-msc": {
+   "mix": {
+    "med_sci": 0.2,
+    "med_physicist": 0.14,
+    "specialist": 0.11,
+    "clin_res": 0.1,
+    "lab_tech": 0.1,
+    "gp": 0.07,
+    "lect_health": 0.06,
+    "public_health": 0.06,
+    "nurse_spec": 0.03,
+    "biologist": 0.05,
+    "policy": 0.05,
+    "midwife": 0.03
+   },
+   "changed": true,
+   "note": "Careers list NHS scientist training in embryology, PhDs, IVF clinics and fertility labs, biotech, health policy, and clinical roles after further qualifications."
+  },
+  "womens-health-msc": {
+   "mix": {
+    "public_health": 0.14,
+    "specialist": 0.12,
+    "policy": 0.12,
+    "ngo": 0.12,
+    "clin_res": 0.1,
+    "med_sci": 0.1,
+    "lect_health": 0.07,
+    "nurse_spec": 0.04,
+    "gp": 0.06,
+    "regulatory": 0.05,
+    "health_mgr": 0.05,
+    "midwife": 0.03
+   },
+   "changed": true,
+   "note": "Draws on public health, sociology and law; careers span research, policy, advocacy, charities and regulators such as the HFEA, plus clinical roles."
+  },
+  "child-health-mres": {
+   "mix": {
+    "specialist": 0.1937,
+    "med_sci": 0.1849,
+    "clin_res": 0.1268,
+    "lect_health": 0.1237,
+    "gp": 0.0845,
+    "lab_tech": 0.0634,
+    "health_mgr": 0.044,
+    "biochemist": 0.0423,
+    "consultant": 0.037,
+    "surgeon": 0.0352,
+    "rnd_mgr": 0.033,
+    "regulatory": 0.0317
+   },
+   "changed": false,
+   "note": "For healthcare professionals and bioscientists; a springboard to a PhD or progression in the NHS, universities and pharma."
+  },
+  "child-health-mphil-phd": {
+   "mix": {
+    "lect_health": 0.2498,
+    "med_sci": 0.2184,
+    "clin_res": 0.1481,
+    "specialist": 0.1387,
+    "rnd_mgr": 0.0774,
+    "gp": 0.0605,
+    "lab_tech": 0.0454,
+    "health_mgr": 0.0315,
+    "biochemist": 0.0303
+   },
+   "changed": false,
+   "note": "Most graduates become postdoctoral researchers, about a quarter take NHS or clinical roles, the rest industry, consultancy and charities."
+  },
+  "advanced-physiotherapy-cardiorespiratory-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "advanced-physiotherapy-musculoskeletal-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "advanced-physiotherapy-neurophysiotherapy-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "advanced-physiotherapy-paediatrics-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "applied-paediatric-neuropsychology-msc": {
+   "mix": {
+    "psych_res": 0.4,
+    "psych": 0.25,
+    "edu_psych": 0.1,
+    "lect_psy": 0.08,
+    "clin_res": 0.05,
+    "counsellor": 0.04,
+    "sen_teacher": 0.04,
+    "ngo": 0.04
+   },
+   "changed": true,
+   "note": "Prepares graduates for assistant psychologist and research assistant posts, then clinical or educational psychology doctorates or a PhD; entrants are not yet registered."
+  },
+  "cell-gene-and-novel-therapies-msc": {
+   "mix": {
+    "med_sci": 0.2626,
+    "clin_res": 0.1508,
+    "lab_tech": 0.1117,
+    "regulatory": 0.1006,
+    "biochemist": 0.0894,
+    "consultant": 0.0782,
+    "bizdev": 0.0615,
+    "chemist": 0.0559,
+    "data_an": 0.0559,
+    "gp": 0.0335
+   },
+   "changed": false,
+   "note": "Careers cover research, developing therapies in pharma, clinical trials and regulatory work; employers include IQVIA, PPD and Clinigen."
+  },
+  "child-and-adolescent-mental-health-msc": {
+   "mix": {
+    "psych_res": 0.2,
+    "therapist": 0.16,
+    "counsellor": 0.16,
+    "psych": 0.14,
+    "specialist": 0.1,
+    "social_worker": 0.08,
+    "nurse_spec": 0.05,
+    "health_mgr": 0.04,
+    "sen_teacher": 0.04,
+    "teacher": 0.03
+   },
+   "changed": true,
+   "note": "For psychology graduates heading to clinical psychology or therapy training, child psychiatrists, and social work, nursing and education practitioners."
+  },
+  "clinical-paediatric-neuropsychology-msc": {
+   "mix": {
+    "psych": 0.72,
+    "edu_psych": 0.15,
+    "lect_psy": 0.05,
+    "psych_res": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Open only to registered clinical and educational psychologists; counts towards the specialist register of clinical neuropsychologists."
+  },
+  "paediatrics-and-child-health-pg-cert": {
+   "mix": {
+    "specialist": 0.55,
+    "gp": 0.15,
+    "nurse_spec": 0.1,
+    "public_health": 0.05,
+    "lect_health": 0.05,
+    "clin_res": 0.05,
+    "health_mgr": 0.05
+   },
+   "changed": true,
+   "note": "For doctors in training and other health professionals; graduates complete specialist training and become consultant paediatricians or senior health professionals."
+  },
+  "paediatrics-and-child-health-advanced-paediatrics-msc": {
+   "mix": {
+    "specialist": 0.55,
+    "gp": 0.15,
+    "nurse_spec": 0.1,
+    "public_health": 0.05,
+    "lect_health": 0.05,
+    "clin_res": 0.05,
+    "health_mgr": 0.05
+   },
+   "changed": true,
+   "note": "For professionals specialising in paediatrics; graduates start or complete specialist training and become consultant paediatricians or senior health professionals."
+  },
+  "paediatrics-and-child-health-community-child-health-msc": {
+   "mix": {
+    "specialist": 0.42,
+    "public_health": 0.14,
+    "gp": 0.12,
+    "nurse_spec": 0.08,
+    "health_mgr": 0.08,
+    "ngo": 0.05,
+    "policy": 0.04,
+    "clin_res": 0.04,
+    "lect_health": 0.03
+   },
+   "changed": true,
+   "note": "Primarily for community paediatrics; medical graduates continue that pathway to consultant posts, others plan and run preventive child health services."
+  },
+  "paediatrics-and-child-health-global-child-health-msc": {
+   "mix": {
+    "specialist": 0.36,
+    "public_health": 0.15,
+    "ngo": 0.14,
+    "gp": 0.1,
+    "health_mgr": 0.07,
+    "policy": 0.06,
+    "nurse_spec": 0.05,
+    "clin_res": 0.04,
+    "epi": 0.03
+   },
+   "changed": true,
+   "note": "For paediatrics professionals working on global child health; graduates become consultant paediatricians or senior staff in health ministries and NGOs."
+  },
+  "paediatrics-and-child-health-intensive-care-msc": {
+   "mix": {
+    "specialist": 0.58,
+    "gp": 0.12,
+    "nurse_spec": 0.12,
+    "clin_res": 0.08,
+    "lect_health": 0.05,
+    "health_mgr": 0.05
+   },
+   "changed": true,
+   "note": "Covers paediatric intensive care medicine; medically qualified graduates move to senior intensive care posts and consultant paediatrician careers."
+  },
+  "paediatrics-and-child-health-molecular-and-genomic-paediatrics-msc": {
+   "mix": {
+    "specialist": 0.35,
+    "med_sci": 0.15,
+    "med_physicist": 0.12,
+    "gp": 0.08,
+    "clin_res": 0.08,
+    "lect_health": 0.08,
+    "bioinf": 0.06,
+    "lab_tech": 0.04,
+    "biologist": 0.04
+   },
+   "changed": true,
+   "note": "For paediatrics professionals; graduates become consultant paediatricians, clinical scientists or academic researchers. The page names no software or data roles."
+  },
+  "physiotherapy-studies-cardiorespiratory-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "physiotherapy-studies-musculoskeletal-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "physiotherapy-studies-neurophysiotherapy-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  },
+  "physiotherapy-studies-paediatrics-msc": {
+   "mix": {
+    "physio": 0.75,
+    "health_mgr": 0.08,
+    "lect_health": 0.06,
+    "clin_res": 0.06,
+    "exercise": 0.05
+   },
+   "changed": false,
+   "note": "For qualified physiotherapists; graduates move into advanced or specialist clinical practice, with some in management, lecturing and research."
+  }
+ },
+ "missing": [
+  "Health psychologist (chartered) — Health Psychology MSc (used behavioural / occupational psychologist)",
+  "Clinical embryologist / reproductive scientist — Reproductive Science and Women's Health MSc and MRes (used medical physicist / clinical scientist)",
+  "Health informatician / clinical informatics lead — Health Informatics MSc (used IT systems analyst / architect)",
+  "Child psychiatrist — Child and Adolescent Mental Health MSc (used hospital specialist doctor)"
+ ]
+}

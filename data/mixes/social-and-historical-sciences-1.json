@@ -1,0 +1,658 @@
+{
+  "programmes": {
+    "anthropology-mres": {
+      "mix": {
+        "anthropologist": 0.1709,
+        "social_res": 0.1026,
+        "ngo": 0.1026,
+        "policy": 0.1004,
+        "lect_anth": 0.0962,
+        "ux": 0.0855,
+        "marketing": 0.0855,
+        "civil_servant": 0.0598,
+        "museum": 0.0513,
+        "journalist": 0.0513,
+        "consultant": 0.0513,
+        "teacher": 0.0427
+      },
+      "changed": false,
+      "note": "Careers list ethnographic, social and market research, policy, design, marketing and media, with many progressing to PhD; this matches the draft."
+    },
+    "anthropology-mphil-phd": {
+      "mix": {
+        "lect_anth": 0.3,
+        "anthropologist": 0.22,
+        "social_res": 0.12,
+        "museum": 0.08,
+        "policy": 0.07,
+        "project_officer": 0.06,
+        "archivist": 0.04,
+        "teacher": 0.04,
+        "ngo": 0.04,
+        "public_health": 0.03
+      },
+      "changed": true,
+      "note": "Graduate job titles are researchers, higher-education teachers, archivists and curators and project managers; sectors include academia, heritage, health and teaching."
+    },
+    "anthropology-and-professional-practice-msc": {
+      "mix": {
+        "ux": 0.2,
+        "social_res": 0.16,
+        "marketing": 0.14,
+        "consultant": 0.12,
+        "anthropologist": 0.08,
+        "policy": 0.08,
+        "ngo": 0.08,
+        "product_mgr": 0.05,
+        "civil_servant": 0.05,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Course trains for social research, user-experience research, ethnographic consultancy and design research, plus policy, think tanks and social enterprise, with industry mentors."
+    },
+    "audio-storytelling-radio-and-podcast-ma": {
+      "mix": {
+        "sound": 0.3,
+        "producer": 0.3,
+        "journalist": 0.15,
+        "marketing": 0.08,
+        "pr": 0.07,
+        "author": 0.05,
+        "editor": 0.05
+      },
+      "changed": false,
+      "note": "Careers name broadcasting, journalism, podcasting, sound design, communications and marketing; teaching is practical audio production. Supports the draft."
+    },
+    "creative-documentary-practice-mfa": {
+      "mix": {
+        "film": 0.35,
+        "producer": 0.3,
+        "journalist": 0.08,
+        "sound": 0.05,
+        "artist": 0.05,
+        "marketing": 0.05,
+        "anthropologist": 0.04,
+        "pr": 0.04,
+        "teacher": 0.04
+      },
+      "changed": false,
+      "note": "Careers name film and TV directors, producers, camera operators, editors and researchers, plus academia; the course is practical filmmaking. Supports the draft."
+    },
+    "creative-and-collaborative-enterprise-ma": {
+      "mix": {
+        "marketing": 0.2,
+        "founder": 0.15,
+        "pr": 0.13,
+        "product_mgr": 0.13,
+        "consultant": 0.12,
+        "producer": 0.07,
+        "bizdev": 0.07,
+        "teacher": 0.05,
+        "arts_mgr": 0.05,
+        "project_officer": 0.03
+      },
+      "changed": true,
+      "note": "Graduate job titles are marketing and PR professionals, arts producers, project managers and management consultants; the course is aimed at starting creative enterprises."
+    },
+    "designing-audio-experiences-art-science-and-production-ma": {
+      "mix": {
+        "sound": 0.5,
+        "producer": 0.18,
+        "game_designer": 0.08,
+        "artist": 0.07,
+        "exhibit": 0.06,
+        "ux": 0.04,
+        "film": 0.04,
+        "product_mgr": 0.03
+      },
+      "changed": true,
+      "note": "Careers name broadcasting, immersive audio, installation, theatre and virtual reality; training is spatial audio design and production, not journalism or marketing."
+    },
+    "digital-anthropology-msc": {
+      "mix": {
+        "ux": 0.28,
+        "marketing": 0.14,
+        "social_res": 0.1,
+        "consultant": 0.09,
+        "policy": 0.08,
+        "product_mgr": 0.08,
+        "anthropologist": 0.08,
+        "journalist": 0.05,
+        "editor": 0.04,
+        "ngo": 0.03,
+        "pr": 0.03
+      },
+      "changed": true,
+      "note": "Careers list design and user experience, consultancy, policy and advocacy, academic publishing, marketing, media and research project management."
+    },
+    "environmental-anthropology-msc": {
+      "mix": {
+        "ngo": 0.2,
+        "policy": 0.17,
+        "env_sci": 0.14,
+        "conservation": 0.1,
+        "social_res": 0.09,
+        "anthropologist": 0.08,
+        "consultant": 0.08,
+        "civil_servant": 0.06,
+        "marketing": 0.04,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Graduates go into policy and government, NGOs and international development, research and consultancy; a social-science course on conservation and sustainability, not natural science."
+    },
+    "ethnographic-and-documentary-film-practical-ma": {
+      "mix": {
+        "film": 0.35,
+        "producer": 0.3,
+        "journalist": 0.08,
+        "sound": 0.05,
+        "artist": 0.05,
+        "marketing": 0.05,
+        "anthropologist": 0.04,
+        "pr": 0.04,
+        "teacher": 0.04
+      },
+      "changed": false,
+      "note": "Graduate job titles are film directors, producers, camera operators, editors, videographers, marketing associates and journalists. Supports the draft."
+    },
+    "human-evolution-and-behaviour-msc": {
+      "mix": {
+        "anthropologist": 0.1579,
+        "biologist": 0.1053,
+        "archaeologist": 0.0842,
+        "med_sci": 0.0842,
+        "data_an": 0.0842,
+        "teacher": 0.0737,
+        "consultant": 0.0737,
+        "public_health": 0.0737,
+        "policy": 0.0737,
+        "museum": 0.0632,
+        "lab_tech": 0.0632,
+        "social_res": 0.0632
+      },
+      "changed": false,
+      "note": "Sectors listed are health, teaching, policy, scientific and academic research; modules cover primatology, palaeoanthropology and data analysis. Supports the draft."
+    },
+    "immersive-factual-storytelling-ma": {
+      "mix": {
+        "producer": 0.24,
+        "game_designer": 0.24,
+        "film": 0.16,
+        "animator": 0.08,
+        "sound": 0.07,
+        "ux": 0.06,
+        "marketing": 0.05,
+        "swe": 0.04,
+        "artist": 0.03,
+        "exhibit": 0.03
+      },
+      "changed": true,
+      "note": "Careers point to extended reality, especially virtual-reality design and development; modules teach 360-degree filming, spatial audio, game-engine coding and immersive production."
+    },
+    "material-and-visual-culture-ma": {
+      "mix": {
+        "marketing": 0.16,
+        "museum": 0.15,
+        "pr": 0.1,
+        "arts_mgr": 0.1,
+        "producer": 0.09,
+        "social_res": 0.08,
+        "exhibit": 0.07,
+        "anthropologist": 0.06,
+        "ux": 0.06,
+        "teacher": 0.05,
+        "journalist": 0.04,
+        "ngo": 0.04
+      },
+      "changed": true,
+      "note": "Job titles include research professionals, PR professionals, arts officers and producers, exhibition managers and creative-industry managers; careers also name art curation and design."
+    },
+    "medical-anthropology-msc": {
+      "mix": {
+        "public_health": 0.2,
+        "ngo": 0.15,
+        "anthropologist": 0.12,
+        "social_res": 0.12,
+        "policy": 0.12,
+        "health_mgr": 0.08,
+        "ux": 0.06,
+        "consultant": 0.06,
+        "clin_res": 0.05,
+        "journalist": 0.04
+      },
+      "changed": false,
+      "note": "Sectors listed are health and social care, policy and government, scientific and academic research; content covers global and public health. Supports the draft."
+    },
+    "social-and-cultural-anthropology-msc": {
+      "mix": {
+        "social_res": 0.125,
+        "ngo": 0.125,
+        "anthropologist": 0.1042,
+        "ux": 0.1042,
+        "marketing": 0.1042,
+        "policy": 0.0833,
+        "civil_servant": 0.0729,
+        "museum": 0.0625,
+        "journalist": 0.0625,
+        "consultant": 0.0625,
+        "teacher": 0.0521,
+        "hr": 0.0417
+      },
+      "changed": false,
+      "note": "Careers list consultancy, design, ethnographic research, marketing, media, policy and NGO advocacy, and social and market research. Supports the draft."
+    },
+    "anthropology-bsc": {
+      "mix": {
+        "marketing": 0.15,
+        "social_res": 0.12,
+        "ngo": 0.1,
+        "pr": 0.08,
+        "journalist": 0.08,
+        "accountant": 0.08,
+        "policy": 0.08,
+        "civil_servant": 0.07,
+        "ux": 0.07,
+        "teacher": 0.06,
+        "consultant": 0.06,
+        "museum": 0.05
+      },
+      "changed": true,
+      "note": "Graduate fields listed include media, PR and marketing, social or market research, accountancy and financial services, publishing, policy, charities, heritage and teaching."
+    },
+    "economics-mres-mphil-phd": {
+      "mix": {
+        "lect_econ": 0.38,
+        "economist": 0.36,
+        "policy": 0.08,
+        "civil_servant": 0.05,
+        "statistician": 0.04,
+        "consultant": 0.03,
+        "fin_an": 0.03,
+        "quant": 0.03
+      },
+      "changed": true,
+      "note": "PhD graduates take posts at leading universities and economist roles at the Bank of England, IFS, OECD, competition regulators and the Office for National Statistics."
+    },
+    "data-science-and-public-policy-economics-msc": {
+      "mix": {
+        "data_an": 0.2,
+        "economist": 0.15,
+        "policy": 0.15,
+        "civil_servant": 0.12,
+        "consultant": 0.12,
+        "data_sci": 0.08,
+        "fin_an": 0.08,
+        "social_res": 0.06,
+        "statistician": 0.04
+      },
+      "changed": true,
+      "note": "Graduates work as data, research and reporting analysts for international bodies, consultancies, think tanks, banks and regulators; economics route feeds central banks and Treasury."
+    },
+    "data-science-and-public-policy-political-science-msc": {
+      "mix": {
+        "policy": 0.1828,
+        "data_an": 0.1343,
+        "social_res": 0.1298,
+        "consultant": 0.1242,
+        "civil_servant": 0.1208,
+        "data_sci": 0.0813,
+        "economist": 0.0745,
+        "fin_an": 0.0745,
+        "marketing": 0.0418,
+        "statistician": 0.0361
+      },
+      "changed": false,
+      "note": "Graduates work as data and research analysts in civil service, international bodies, think tanks, consultancies and banks. Supports the draft."
+    },
+    "economics-msc": {
+      "mix": {
+        "economist": 0.32,
+        "consultant": 0.14,
+        "fin_an": 0.14,
+        "policy": 0.1,
+        "civil_servant": 0.08,
+        "data_an": 0.07,
+        "quant": 0.04,
+        "risk": 0.04,
+        "data_sci": 0.04,
+        "lect_econ": 0.03
+      },
+      "changed": true,
+      "note": "Named destinations are government departments, central banks, regulators, economic consultancies such as Frontier and NERA, think tanks and finance; many continue to PhDs."
+    },
+    "economics-bsc-econ": {
+      "mix": {
+        "fin_an": 0.22,
+        "economist": 0.15,
+        "consultant": 0.15,
+        "data_an": 0.1,
+        "accountant": 0.08,
+        "policy": 0.08,
+        "quant": 0.05,
+        "risk": 0.05,
+        "civil_servant": 0.05,
+        "data_sci": 0.04,
+        "marketing": 0.03
+      },
+      "changed": false,
+      "note": "Graduates are employed in management, consultancy, accountancy, banking and public policy; a third go on to graduate study. Supports the draft."
+    },
+    "geography-mphil-phd": {
+      "mix": {
+        "lect_geog": 0.3,
+        "geographer": 0.2,
+        "env_sci": 0.12,
+        "policy": 0.1,
+        "civil_servant": 0.06,
+        "ngo": 0.06,
+        "consultant": 0.05,
+        "climate": 0.04,
+        "geosci": 0.04,
+        "gis": 0.03
+      },
+      "changed": true,
+      "note": "Many take lectureships and postdoctoral posts; others join the Environment Agency, British Geological Survey, space agency, OECD, government departments and NGOs."
+    },
+    "human-geography-mphil-phd": {
+      "mix": {
+        "lect_geog": 0.32,
+        "geographer": 0.2,
+        "social_res": 0.14,
+        "policy": 0.12,
+        "consultant": 0.05,
+        "pr": 0.05,
+        "ngo": 0.04,
+        "civil_servant": 0.04,
+        "planner": 0.04
+      },
+      "changed": true,
+      "note": "Typical roles are higher-education teaching professionals, research analysts and social scientists; sectors are academia, policy and social research, media and communications."
+    },
+    "aquatic-conservation-ecology-and-restoration-msc": {
+      "mix": {
+        "env_sci": 0.24,
+        "ecologist": 0.22,
+        "conservation": 0.2,
+        "water": 0.08,
+        "policy": 0.08,
+        "ngo": 0.07,
+        "biologist": 0.04,
+        "civil_servant": 0.04,
+        "consultant": 0.03
+      },
+      "changed": true,
+      "note": "Employers include conservation and environmental protection agencies, the water industry and environmental consultancies; graduates become environmental and conservation professionals or policy advisers."
+    },
+    "climate-change-msc": {
+      "mix": {
+        "env_sci": 0.28,
+        "policy": 0.18,
+        "climate": 0.15,
+        "sustainability": 0.08,
+        "civil_servant": 0.07,
+        "data_an": 0.06,
+        "sci_writer": 0.05,
+        "ngo": 0.05,
+        "consultant": 0.04,
+        "lect_env": 0.04
+      },
+      "changed": true,
+      "note": "Graduates become environment professionals, research analysts, sustainability consultants and policy advisers in government, consultancies and research institutions; some do climate science PhDs."
+    },
+    "conservation-msc": {
+      "mix": {
+        "conservation": 0.3,
+        "ecologist": 0.2,
+        "env_sci": 0.18,
+        "ngo": 0.12,
+        "policy": 0.1,
+        "civil_servant": 0.05,
+        "lect_env": 0.05
+      },
+      "changed": true,
+      "note": "Graduates work for charities, NGOs, consultancies and government agencies as conservation and environmental professionals, policy advisers or researchers; a significant number pursue PhDs."
+    },
+    "environment-politics-and-society-msc": {
+      "mix": {
+        "policy": 0.26,
+        "env_sci": 0.14,
+        "ngo": 0.13,
+        "civil_servant": 0.1,
+        "consultant": 0.09,
+        "social_res": 0.08,
+        "pr": 0.06,
+        "sustainability": 0.06,
+        "pol_sci": 0.04,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Graduates become environment professionals, policy researchers, analysts and consultants in government, NGOs and think tanks; roles cover policy, communications and social research."
+    },
+    "environmental-modelling-msc": {
+      "mix": {
+        "env_sci": 0.28,
+        "climate": 0.16,
+        "data_sci": 0.1,
+        "consultant": 0.1,
+        "data_an": 0.08,
+        "water": 0.07,
+        "policy": 0.06,
+        "gis": 0.05,
+        "lect_env": 0.05,
+        "cat_model": 0.05
+      },
+      "changed": true,
+      "note": "Roles include environment professionals, business analysts, consultants and scientific researchers; employers include meteorological services, government, consultancies, insurance and energy firms."
+    },
+    "remote-sensing-and-environmental-mapping-msc": {
+      "mix": {
+        "gis": 0.3,
+        "env_sci": 0.18,
+        "data_sci": 0.15,
+        "climate": 0.08,
+        "swe": 0.08,
+        "geosci": 0.06,
+        "conservation": 0.05,
+        "consultant": 0.05,
+        "land_surveyor": 0.05
+      },
+      "changed": false,
+      "note": "Graduates work as GIS specialists, data analysts and environmental scientists at Earth-observation firms, ESRI and space agencies. Supports the draft."
+    },
+    "social-and-geographic-data-science-msc": {
+      "mix": {
+        "data_sci": 0.28,
+        "gis": 0.22,
+        "swe": 0.12,
+        "planner": 0.1,
+        "data_an": 0.1,
+        "consultant": 0.08,
+        "transport_eng": 0.05,
+        "policy": 0.05
+      },
+      "changed": false,
+      "note": "Alumni work at the Alan Turing Institute, Transport for London, Arup, local councils and OECD; training is GIS and data science. Supports the draft."
+    },
+    "urban-studies-msc": {
+      "mix": {
+        "planner": 0.22,
+        "policy": 0.15,
+        "social_res": 0.1,
+        "civil_servant": 0.1,
+        "consultant": 0.1,
+        "geographer": 0.08,
+        "ngo": 0.08,
+        "gis": 0.05,
+        "journalist": 0.04,
+        "surveyor": 0.04,
+        "project_officer": 0.04
+      },
+      "changed": false,
+      "note": "Alumni work in local government, urban policy bodies, think tanks, consultancy and property, in planning, policy, project delivery and media. Supports the draft."
+    },
+    "geography-ba": {
+      "mix": {
+        "accountant": 0.12,
+        "fin_an": 0.12,
+        "consultant": 0.11,
+        "policy": 0.08,
+        "civil_servant": 0.08,
+        "env_sci": 0.08,
+        "marketing": 0.08,
+        "teacher": 0.07,
+        "planner": 0.07,
+        "data_an": 0.07,
+        "gis": 0.06,
+        "surveyor": 0.06
+      },
+      "changed": true,
+      "note": "Page gives destination shares: accountancy and financial services 21%, policy and government 8%, consultancy 7%, teaching 6%; employers include PwC, Arup and Cabinet Office."
+    },
+    "geography-and-economics-bsc": {
+      "mix": {
+        "fin_an": 0.22,
+        "accountant": 0.16,
+        "consultant": 0.15,
+        "data_an": 0.09,
+        "economist": 0.08,
+        "policy": 0.07,
+        "civil_servant": 0.06,
+        "marketing": 0.05,
+        "planner": 0.04,
+        "env_sci": 0.04,
+        "teacher": 0.04
+      },
+      "changed": true,
+      "note": "Page says the degree particularly attracts accountancy and financial services employers, naming NatWest, Deloitte and Goldman Sachs."
+    },
+    "history-mphil-phd": {
+      "mix": {
+        "lect_hist": 0.2248,
+        "historian": 0.2242,
+        "policy": 0.1176,
+        "teacher": 0.061,
+        "solicitor": 0.061,
+        "civil_servant": 0.061,
+        "marketing": 0.0488,
+        "consultant": 0.0488,
+        "journalist": 0.0427,
+        "editor": 0.0366,
+        "fin_an": 0.0366,
+        "pr": 0.0366
+      },
+      "changed": false,
+      "note": "Graduates pursue academia, secondary teaching, civil service, publishing and journalism, law, charities, consultancy and marketing. Supports the draft."
+    },
+    "ancient-history-ma": {
+      "mix": {
+        "teacher": 0.15,
+        "civil_servant": 0.12,
+        "museum": 0.11,
+        "historian": 0.1,
+        "journalist": 0.09,
+        "editor": 0.09,
+        "solicitor": 0.08,
+        "policy": 0.07,
+        "lect_hist": 0.07,
+        "marketing": 0.06,
+        "project_officer": 0.06
+      },
+      "changed": true,
+      "note": "Graduates find work in education, publishing and journalism, law, academia, government, and museums and heritage; course is framed as preparation for PhD research."
+    },
+    "history-ma": {
+      "mix": {
+        "teacher": 0.14,
+        "civil_servant": 0.14,
+        "journalist": 0.1,
+        "museum": 0.09,
+        "editor": 0.08,
+        "historian": 0.08,
+        "policy": 0.08,
+        "solicitor": 0.07,
+        "lect_hist": 0.06,
+        "marketing": 0.06,
+        "consultant": 0.06,
+        "project_officer": 0.04
+      },
+      "changed": true,
+      "note": "Graduates enter journalism, the Civil Service, business, museums and heritage and education; employers include the Cabinet Office, Imperial War Museum and Financial Times."
+    },
+    "medieval-and-renaissance-studies-ma": {
+      "mix": {
+        "teacher": 0.12,
+        "historian": 0.12,
+        "lect_hist": 0.1,
+        "archivist": 0.1,
+        "museum": 0.1,
+        "librarian": 0.08,
+        "editor": 0.08,
+        "civil_servant": 0.08,
+        "solicitor": 0.06,
+        "marketing": 0.06,
+        "journalist": 0.05,
+        "project_officer": 0.05
+      },
+      "changed": true,
+      "note": "Careers text is generic but stresses PhD preparation; teaching is manuscript, archive and language skills, with modules on curation and librarianship."
+    },
+    "public-history-ma": {
+      "mix": {
+        "museum": 0.22,
+        "historian": 0.1,
+        "teacher": 0.1,
+        "producer": 0.08,
+        "pr": 0.08,
+        "marketing": 0.08,
+        "civil_servant": 0.07,
+        "project_officer": 0.06,
+        "arts_mgr": 0.06,
+        "archivist": 0.05,
+        "journalist": 0.05,
+        "exhibit": 0.05
+      },
+      "changed": true,
+      "note": "Programme prepares for media and arts, heritage, education, civil service and business; students produce public history outputs with museum partners and practitioners."
+    },
+    "ancient-history-ba": {
+      "mix": {
+        "museum": 0.17,
+        "teacher": 0.12,
+        "marketing": 0.1,
+        "civil_servant": 0.1,
+        "solicitor": 0.08,
+        "consultant": 0.07,
+        "journalist": 0.07,
+        "librarian": 0.06,
+        "editor": 0.06,
+        "fin_an": 0.06,
+        "policy": 0.06,
+        "youth_worker": 0.05
+      },
+      "changed": true,
+      "note": "Graduates go on to postgraduate study and careers in the arts, museums, libraries, heritage, IT and technology, and health and social care."
+    },
+    "history-ba": {
+      "mix": {
+        "teacher": 0.16,
+        "accountant": 0.13,
+        "fin_an": 0.12,
+        "civil_servant": 0.1,
+        "marketing": 0.08,
+        "journalist": 0.07,
+        "editor": 0.06,
+        "policy": 0.06,
+        "ngo": 0.06,
+        "solicitor": 0.06,
+        "consultant": 0.06,
+        "pr": 0.04
+      },
+      "changed": true,
+      "note": "Page gives destination shares: accountancy and finance 17%, teaching 11%, publishing and journalism 7%, policy and government 6%, marketing 5%, law 3.5%."
+    }
+  },
+  "missing": [
+    "Armed forces officer — History MA"
+  ]
+}

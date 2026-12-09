@@ -1,0 +1,620 @@
+{
+  "programmes": {
+    "biodiversity-evolution-and-conservation-mres": {
+      "mix": {
+        "ecologist": 0.27,
+        "conservation": 0.2,
+        "lect_bio": 0.16,
+        "env_sci": 0.1,
+        "biologist": 0.08,
+        "ngo": 0.06,
+        "civil_servant": 0.05,
+        "policy": 0.04,
+        "data_an": 0.04
+      },
+      "changed": true,
+      "note": "Page points to PhDs, academia and conservation science; destinations include an ecology consultancy, a university and the Zoological Society of London."
+    },
+    "biosciences-mres": {
+      "mix": {
+        "biologist": 0.26,
+        "lect_bio": 0.18,
+        "med_sci": 0.14,
+        "biochemist": 0.08,
+        "lab_tech": 0.08,
+        "bioinf": 0.06,
+        "consultant": 0.05,
+        "clin_res": 0.05,
+        "data_an": 0.05,
+        "rnd_mgr": 0.05
+      },
+      "changed": true,
+      "note": "Designed as a route to a PhD; graduates work at the Institute of Cancer Research, Oxford and UCL, with some in research consultancy."
+    },
+    "cell-and-developmental-biology-mphil-phd": {
+      "mix": {
+        "biologist": 0.3041,
+        "lect_bio": 0.2207,
+        "rnd_mgr": 0.0736,
+        "med_sci": 0.0719,
+        "lab_tech": 0.0599,
+        "teacher": 0.048,
+        "consultant": 0.042,
+        "data_an": 0.042,
+        "ecologist": 0.036,
+        "biochemist": 0.036,
+        "clin_res": 0.036,
+        "fin_an": 0.03
+      },
+      "changed": false,
+      "note": "Many graduates stay in higher education as postdocs; others go into scientific research, consulting and teaching, as the draft has."
+    },
+    "genetics-evolution-and-environment-mphil-phd": {
+      "mix": {
+        "lect_bio": 0.25,
+        "biologist": 0.2,
+        "bioinf": 0.16,
+        "ecologist": 0.09,
+        "rnd_mgr": 0.07,
+        "med_sci": 0.06,
+        "policy": 0.06,
+        "data_sci": 0.06,
+        "conservation": 0.05
+      },
+      "changed": true,
+      "note": "Careers section names science jobs in academia, public policy and industry; research spans genetics, computational biology, ecology and biodiversity."
+    },
+    "neuroscience-physiology-and-pharmacology-mphil-phd": {
+      "mix": {
+        "med_sci": 0.33,
+        "lect_bio": 0.22,
+        "rnd_mgr": 0.08,
+        "clin_res": 0.05,
+        "consultant": 0.05,
+        "biologist": 0.05,
+        "patent": 0.04,
+        "editor": 0.04,
+        "teacher": 0.04,
+        "lab_tech": 0.04,
+        "data_sci": 0.03,
+        "data_an": 0.03
+      },
+      "changed": true,
+      "note": "Graduates find science jobs in academia and industry; page also names biomedical research, consultancy, patent law, scientific publishing and teaching."
+    },
+    "structural-and-molecular-biology-mphil-phd": {
+      "mix": {
+        "lect_bio": 0.3,
+        "biochemist": 0.28,
+        "rnd_mgr": 0.07,
+        "med_sci": 0.06,
+        "data_an": 0.06,
+        "consultant": 0.05,
+        "clin_res": 0.04,
+        "policy": 0.04,
+        "teacher": 0.04,
+        "bioinf": 0.03,
+        "lab_tech": 0.03
+      },
+      "changed": true,
+      "note": "Half of recent graduates work in higher education; the rest in research and development, data analysis, consultancy, policy and teaching."
+    },
+    "biodiversity-and-global-change-msc": {
+      "mix": {
+        "ecologist": 0.3,
+        "conservation": 0.22,
+        "env_sci": 0.15,
+        "biologist": 0.08,
+        "policy": 0.06,
+        "ngo": 0.06,
+        "data_an": 0.05,
+        "teacher": 0.04,
+        "sci_writer": 0.04
+      },
+      "changed": false,
+      "note": "Careers name conservation, environmental policy, NGOs, government, education and science journalism, plus PhDs, matching the draft."
+    },
+    "biomedical-sciences-msc": {
+      "mix": {
+        "med_sci": 0.28,
+        "clin_res": 0.14,
+        "lab_tech": 0.1,
+        "biochemist": 0.08,
+        "sci_writer": 0.08,
+        "consultant": 0.07,
+        "lect_bio": 0.07,
+        "regulatory": 0.06,
+        "data_an": 0.05,
+        "bizdev": 0.04,
+        "policy": 0.03
+      },
+      "changed": true,
+      "note": "Research-focused, not hospital-accredited; careers name PhDs, biotech and pharma R&D, advisory roles and medical writing, with graduates at GSK and ICON."
+    },
+    "ecology-and-data-science-msc": {
+      "mix": {
+        "ecologist": 0.1991,
+        "data_sci": 0.1549,
+        "conservation": 0.146,
+        "data_an": 0.0996,
+        "env_sci": 0.0996,
+        "ml_eng": 0.0531,
+        "biologist": 0.0531,
+        "swe": 0.0442,
+        "policy": 0.0398,
+        "ngo": 0.0398,
+        "statistician": 0.0354,
+        "quant": 0.0354
+      },
+      "changed": false,
+      "note": "Page names conservation groups, NGOs, tech companies, government agencies and museums wanting ecologists with data science skills, matching the draft."
+    },
+    "ecology-and-urban-engineering-msc": {
+      "mix": {
+        "ecologist": 0.22,
+        "env_sci": 0.11,
+        "planner": 0.15,
+        "conservation": 0.09,
+        "project_officer": 0.08,
+        "civil": 0.06,
+        "policy": 0.06,
+        "construction_pm": 0.05,
+        "data_an": 0.04,
+        "env_eng": 0.04,
+        "civil_servant": 0.03,
+        "sustainability": 0.07
+      },
+      "changed": true,
+      "note": "Trains ecologists and planners for biodiversity net gain work; page names project management in government and consultancy in construction and engineering."
+    },
+    "ecology-climate-change-and-health-msc": {
+      "mix": {
+        "env_sci": 0.17,
+        "ecologist": 0.14,
+        "public_health": 0.13,
+        "policy": 0.12,
+        "ngo": 0.09,
+        "civil_servant": 0.08,
+        "conservation": 0.07,
+        "epi": 0.07,
+        "data_an": 0.05,
+        "consultant": 0.04,
+        "climate": 0.04
+      },
+      "changed": true,
+      "note": "Careers name research institutions, health agencies, local government, Defra and the health department, environmental and health consultancies, and NGOs."
+    },
+    "genetics-human-disease-msc": {
+      "mix": {
+        "med_sci": 0.26,
+        "bioinf": 0.15,
+        "lect_bio": 0.12,
+        "med_physicist": 0.09,
+        "clin_res": 0.09,
+        "lab_tech": 0.06,
+        "sci_writer": 0.05,
+        "health_mgr": 0.05,
+        "data_sci": 0.05,
+        "specialist": 0.04,
+        "biologist": 0.04
+      },
+      "changed": true,
+      "note": "About half take a PhD and academic research; others enter pharma, clinical genetic diagnosis services, healthcare project management and medical communication."
+    },
+    "neuroscience-msc": {
+      "mix": {
+        "med_sci": 0.3,
+        "lect_bio": 0.14,
+        "clin_res": 0.12,
+        "lab_tech": 0.08,
+        "biologist": 0.07,
+        "psych_res": 0.06,
+        "data_sci": 0.06,
+        "consultant": 0.05,
+        "data_an": 0.04,
+        "museum": 0.04,
+        "teacher": 0.04
+      },
+      "changed": true,
+      "note": "Most students progress to a PhD; other graduates work in healthcare, commercial research and education, including IQVIA and the Science Museum Group."
+    },
+    "biochemistry-bsc": {
+      "mix": {
+        "biochemist": 0.22,
+        "med_sci": 0.15,
+        "lab_tech": 0.1,
+        "consultant": 0.09,
+        "data_an": 0.08,
+        "fin_an": 0.06,
+        "accountant": 0.06,
+        "teacher": 0.06,
+        "clin_res": 0.05,
+        "biologist": 0.05,
+        "policy": 0.04,
+        "gp": 0.04
+      },
+      "changed": true,
+      "note": "Careers list finance and accountancy, scientific consultancy, data analysis, policy, education and medicine; graduates at research institutes, Lonza and Deloitte."
+    },
+    "biological-sciences-bsc": {
+      "mix": {
+        "biologist": 0.18,
+        "med_sci": 0.13,
+        "lab_tech": 0.09,
+        "consultant": 0.08,
+        "data_an": 0.08,
+        "ecologist": 0.07,
+        "fin_an": 0.07,
+        "policy": 0.06,
+        "civil_servant": 0.06,
+        "teacher": 0.06,
+        "clin_res": 0.06,
+        "accountant": 0.06
+      },
+      "changed": true,
+      "note": "Careers list public health and policy, civil service, finance, consultancy, pharma and biotech; graduates at Public Health England, HSBC, PwC and the NHS."
+    },
+    "biomedical-sciences-bsc": {
+      "mix": {
+        "med_sci": 0.25,
+        "lab_tech": 0.12,
+        "clin_res": 0.12,
+        "biochemist": 0.08,
+        "consultant": 0.07,
+        "regulatory": 0.06,
+        "gp": 0.06,
+        "data_an": 0.06,
+        "health_mgr": 0.05,
+        "bizdev": 0.05,
+        "sci_writer": 0.04,
+        "teacher": 0.04
+      },
+      "changed": false,
+      "note": "Graduates work at the NHS, Deloitte, a healthcare research consultancy and GSK, or go into medical research, matching the draft."
+    },
+    "human-sciences-bsc": {
+      "mix": {
+        "policy": 0.12,
+        "public_health": 0.11,
+        "civil_servant": 0.1,
+        "social_res": 0.1,
+        "data_an": 0.09,
+        "consultant": 0.09,
+        "anthropologist": 0.07,
+        "biologist": 0.07,
+        "med_sci": 0.07,
+        "solicitor": 0.06,
+        "journalist": 0.06,
+        "gp": 0.06
+      },
+      "changed": true,
+      "note": "Careers section names public health, social policy, law, journalism, the civil service and medicine; no mention of archaeology or museums."
+    },
+    "human-sciences-and-evolution-msci": {
+      "mix": {
+        "anthropologist": 0.12,
+        "biologist": 0.12,
+        "policy": 0.12,
+        "social_res": 0.11,
+        "public_health": 0.1,
+        "med_sci": 0.09,
+        "data_an": 0.08,
+        "lect_anth": 0.07,
+        "civil_servant": 0.06,
+        "consultant": 0.05,
+        "solicitor": 0.04,
+        "gp": 0.04
+      },
+      "changed": true,
+      "note": "Pitched as preparation for a PhD or biological and social science research; also names science policy, public health, law and medicine."
+    },
+    "neuroscience-bsc": {
+      "mix": {
+        "med_sci": 0.24,
+        "lab_tech": 0.1,
+        "consultant": 0.1,
+        "clin_res": 0.09,
+        "data_an": 0.08,
+        "gp": 0.08,
+        "psych_res": 0.07,
+        "biologist": 0.07,
+        "data_sci": 0.06,
+        "fin_an": 0.06,
+        "teacher": 0.05
+      },
+      "changed": true,
+      "note": "Graduates go on to PhDs or postgraduate medicine, research posts in academia and industry, consultancy, finance and the NHS."
+    },
+    "pharmacology-bsc": {
+      "mix": {
+        "med_sci": 0.24,
+        "clin_res": 0.14,
+        "regulatory": 0.12,
+        "lab_tech": 0.08,
+        "biochemist": 0.08,
+        "policy": 0.07,
+        "consultant": 0.07,
+        "civil_servant": 0.05,
+        "bizdev": 0.05,
+        "teacher": 0.04,
+        "data_an": 0.03,
+        "sci_writer": 0.03
+      },
+      "changed": true,
+      "note": "Careers name health policy, government and regulatory roles, pharmaceutical R&D, education and journalism; graduates at Novartis and the UK Government."
+    },
+    "gatsby-computational-neuroscience-unit-mphil-phd": {
+      "mix": {
+        "ai_res": 0.26,
+        "lect_bio": 0.16,
+        "lect_cs": 0.14,
+        "med_sci": 0.14,
+        "ml_eng": 0.12,
+        "data_sci": 0.06,
+        "swe": 0.05,
+        "rnd_mgr": 0.04,
+        "quant": 0.03
+      },
+      "changed": true,
+      "note": "About 90% of alumni work in science or research: academic posts at Oxford and Columbia, or AI labs such as Google DeepMind."
+    },
+    "computational-cell-biophysics-mres": {
+      "mix": {
+        "bioinf": 0.2064,
+        "biochemist": 0.1468,
+        "med_sci": 0.1376,
+        "lect_bio": 0.1032,
+        "data_sci": 0.0826,
+        "clin_res": 0.0642,
+        "biologist": 0.0642,
+        "swe": 0.0459,
+        "lab_tech": 0.0459,
+        "consultant": 0.0367,
+        "rnd_mgr": 0.0344,
+        "statistician": 0.0321
+      },
+      "changed": false,
+      "note": "Prepares for a biological science PhD or research-related data analysis, plus commercial R&D in biotech and data science, matching the draft."
+    },
+    "molecular-cell-biology-4-years-mphil-phd": {
+      "mix": {
+        "lect_bio": 0.3,
+        "biologist": 0.18,
+        "biochemist": 0.16,
+        "med_sci": 0.12,
+        "rnd_mgr": 0.06,
+        "patent": 0.05,
+        "bioinf": 0.05,
+        "consultant": 0.04,
+        "lab_tech": 0.04
+      },
+      "changed": true,
+      "note": "Named destinations are mostly universities and research institutes (Oxford, Zurich, EMBL-EBI, Institute of Cancer Research), plus a patent attorney firm."
+    },
+    "sainsbury-wellcome-centre-systems-neuroscience-phd": {
+      "mix": {
+        "med_sci": 0.2603,
+        "lect_bio": 0.166,
+        "rnd_mgr": 0.0791,
+        "ai_res": 0.0787,
+        "lect_cs": 0.0712,
+        "data_sci": 0.0631,
+        "swe": 0.058,
+        "ml_eng": 0.058,
+        "lab_tech": 0.0451,
+        "clin_res": 0.0451,
+        "consultant": 0.0393,
+        "psych_res": 0.0361
+      },
+      "changed": false,
+      "note": "Alumni join research labs or companies, found start-ups or run their own labs; training covers experimental and computational neuroscience."
+    },
+    "pharmaceutical-research-mres": {
+      "mix": {
+        "med_sci": 0.3,
+        "lect_health": 0.14,
+        "chemist": 0.12,
+        "biochemist": 0.09,
+        "clin_res": 0.08,
+        "lab_tech": 0.07,
+        "chem_eng": 0.06,
+        "regulatory": 0.06,
+        "consultant": 0.04,
+        "biologist": 0.04
+      },
+      "changed": true,
+      "note": "About half go on to a pharmaceutical science PhD; the rest take commercial research posts in pharma, biotech and manufacturing."
+    },
+    "school-pharmacy-mphil-phd": {
+      "mix": {
+        "med_sci": 0.2818,
+        "lect_health": 0.2104,
+        "pharmacist": 0.1497,
+        "rnd_mgr": 0.0701,
+        "clin_res": 0.0686,
+        "regulatory": 0.0566,
+        "chemist": 0.04,
+        "biochemist": 0.032,
+        "lab_tech": 0.032,
+        "bizdev": 0.0309,
+        "consultant": 0.028
+      },
+      "changed": false,
+      "note": "Graduates take university postdocs or work in industry, regulatory affairs, the NHS, drug licensing and clinical trials, matching the draft."
+    },
+    "advanced-pharmacy-practice-msc": {
+      "mix": {
+        "pharmacist": 0.84,
+        "health_mgr": 0.05,
+        "clin_res": 0.05,
+        "lect_health": 0.03,
+        "regulatory": 0.03
+      },
+      "changed": true,
+      "note": "For qualified pharmacists; graduates typically work at NHS Trusts, leading pharmacy teams and services or doing practice research."
+    },
+    "advanced-pharmacy-practice-critical-care-pg-cert": {
+      "mix": {
+        "pharmacist": 0.78,
+        "regulatory": 0.05,
+        "clin_res": 0.05,
+        "med_sci": 0.04,
+        "health_mgr": 0.04,
+        "bizdev": 0.04
+      },
+      "changed": false,
+      "note": "No course page content available."
+    },
+    "clinical-pharmacy-international-practice-and-policy-extended-placement-msc": {
+      "mix": {
+        "pharmacist": 0.68,
+        "lect_health": 0.08,
+        "policy": 0.07,
+        "civil_servant": 0.06,
+        "health_mgr": 0.05,
+        "regulatory": 0.03,
+        "clin_res": 0.03
+      },
+      "changed": true,
+      "note": "For practising pharmacists; many return home to roles in hospitals, government ministries and universities."
+    },
+    "drug-discovery-and-development-msc": {
+      "mix": {
+        "med_sci": 0.22,
+        "clin_res": 0.15,
+        "regulatory": 0.12,
+        "chemist": 0.1,
+        "biochemist": 0.08,
+        "lab_tech": 0.08,
+        "consultant": 0.07,
+        "bizdev": 0.06,
+        "patent": 0.04,
+        "data_an": 0.04,
+        "pharmacist": 0.04
+      },
+      "changed": false,
+      "note": "Careers name pharmaceutical and clinical research organisation R&D teams and regulatory bodies; graduates at the NHS, consultancies and a biotech."
+    },
+    "drug-discovery-and-pharma-management-msc": {
+      "mix": {
+        "consultant": 0.1916,
+        "med_sci": 0.1317,
+        "bizdev": 0.1078,
+        "clin_res": 0.0898,
+        "regulatory": 0.0719,
+        "marketing": 0.0719,
+        "product_mgr": 0.0719,
+        "chemist": 0.0599,
+        "fin_an": 0.0599,
+        "biochemist": 0.0479,
+        "lab_tech": 0.0479,
+        "data_an": 0.0479
+      },
+      "changed": false,
+      "note": "Careers list R&D, quality assurance, regulatory affairs, management consultancy, business analysis and marketing; graduates at Pfizer, Roche and IQVIA."
+    },
+    "experimental-pharmacology-and-therapeutics-msc": {
+      "mix": {
+        "med_sci": 0.3,
+        "clin_res": 0.17,
+        "lab_tech": 0.1,
+        "biochemist": 0.08,
+        "lect_health": 0.08,
+        "regulatory": 0.07,
+        "bizdev": 0.05,
+        "chemist": 0.05,
+        "consultant": 0.04,
+        "data_an": 0.03,
+        "pharmacist": 0.03
+      },
+      "changed": true,
+      "note": "Lab-based course leading to PhDs, pharmaceutical and biotech research or clinical research; graduates at the NHS, Hikma, Thermo Fisher and a university."
+    },
+    "general-pharmacy-practice-pg-dip": {
+      "mix": {
+        "pharmacist": 0.78,
+        "regulatory": 0.05,
+        "clin_res": 0.05,
+        "med_sci": 0.04,
+        "health_mgr": 0.04,
+        "bizdev": 0.04
+      },
+      "changed": false,
+      "note": "Workplace-based foundation training for hospital pharmacists; employers are NHS Trusts plus AstraZeneca, Pfizer and Roche."
+    },
+    "general-pharmacy-practice-prescribing-pg-cert": {
+      "mix": {
+        "pharmacist": 0.88,
+        "health_mgr": 0.03,
+        "clin_res": 0.03,
+        "lect_health": 0.03,
+        "regulatory": 0.03
+      },
+      "changed": true,
+      "note": "Accredited independent prescribing certificate for practising pharmacists in GP practice, care homes, urgent care and hospitals."
+    },
+    "pharmaceutical-formulation-and-entrepreneurship-msc": {
+      "mix": {
+        "chemist": 0.16,
+        "med_sci": 0.14,
+        "founder": 0.12,
+        "consultant": 0.12,
+        "bizdev": 0.1,
+        "clin_res": 0.08,
+        "regulatory": 0.08,
+        "product_mgr": 0.07,
+        "marketing": 0.05,
+        "lab_tech": 0.04,
+        "fin_an": 0.04
+      },
+      "changed": true,
+      "note": "Combines formulation science with start-up training; graduates work at Pfizer, IQVIA, Estée Lauder and a consultancy, and some found companies."
+    },
+    "pharmaceutical-quality-and-regulation-pg-dip": {
+      "mix": {
+        "regulatory": 0.5,
+        "clin_res": 0.15,
+        "med_sci": 0.1,
+        "pharmacist": 0.1,
+        "chemist": 0.08,
+        "industrial": 0.07
+      },
+      "changed": false,
+      "note": "Graduates work in pharmaceutical quality regulation, auditing, clinical trials and regulatory affairs; modules cover manufacture and quality assurance."
+    },
+    "pharmaceutics-msc": {
+      "mix": {
+        "chemist": 0.2,
+        "med_sci": 0.18,
+        "regulatory": 0.12,
+        "clin_res": 0.1,
+        "lab_tech": 0.08,
+        "chem_eng": 0.07,
+        "biochemist": 0.06,
+        "consultant": 0.05,
+        "bizdev": 0.05,
+        "pharmacist": 0.05,
+        "founder": 0.04
+      },
+      "changed": true,
+      "note": "Trains formulation scientists; careers name product development, manufacturing, clinical trials and regulatory affairs, with graduates at GSK, Pfizer and NHS Trusts."
+    },
+    "pharmacy-integrated-foundation-training-mpharm": {
+      "mix": {
+        "pharmacist": 0.78,
+        "regulatory": 0.05,
+        "clin_res": 0.05,
+        "med_sci": 0.04,
+        "health_mgr": 0.04,
+        "bizdev": 0.04
+      },
+      "changed": false,
+      "note": "Accredited route to registration: most work in community or hospital pharmacy, some in industry R&D, quality control, clinical trials or academia."
+    }
+  },
+  "missing": [
+    "Formulation scientist — Pharmaceutics MSc; Pharmaceutical Formulation and Entrepreneurship MSc (used Chemist)",
+    "Clinical scientist in genomics / genetic diagnostics — Genetics of Human Disease MSc (used Medical physicist / clinical scientist)",
+    "Pharmaceutical manufacturing / production scientist — Pharmaceutics MSc; Pharmaceutical Research MRes (used Chemical / process engineer)"
+  ]
+}

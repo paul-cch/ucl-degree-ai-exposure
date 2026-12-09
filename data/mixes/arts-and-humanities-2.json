@@ -1,0 +1,1022 @@
+{
+  "programmes": {
+    "philosophy-public-policy-and-social-change-ma": {
+      "mix": {
+        "policy": 0.22,
+        "civil_servant": 0.18,
+        "ngo": 0.16,
+        "consultant": 0.1,
+        "social_res": 0.05,
+        "pol_sci": 0.05,
+        "pr": 0.05,
+        "teacher": 0.05,
+        "journalist": 0.04,
+        "economist": 0.03,
+        "marketing": 0.04,
+        "lect_phil": 0.03
+      },
+      "changed": true,
+      "note": "Careers section points to NGOs, charities, local and central government and business; modules cover public ethics and social change. Charity share raised, law dropped."
+    },
+    "philosophy-ba": {
+      "mix": {
+        "solicitor": 0.1099,
+        "consultant": 0.1099,
+        "civil_servant": 0.1099,
+        "teacher": 0.0989,
+        "policy": 0.0879,
+        "fin_an": 0.0879,
+        "journalist": 0.0769,
+        "marketing": 0.0769,
+        "editor": 0.0659,
+        "project_officer": 0.0659,
+        "swe": 0.0549,
+        "pr": 0.0549
+      },
+      "changed": false,
+      "note": "Careers section names publishing, journalism, finance, the civil service and programming as recent destinations, matching the draft."
+    },
+    "philosophy-and-computer-science-ba": {
+      "mix": {
+        "swe": 0.32,
+        "consultant": 0.1,
+        "sys_arch": 0.1,
+        "fin_an": 0.08,
+        "ml_eng": 0.07,
+        "data_sci": 0.06,
+        "civil_servant": 0.06,
+        "policy": 0.05,
+        "journalist": 0.04,
+        "editor": 0.04,
+        "teacher": 0.04,
+        "quant": 0.04
+      },
+      "changed": true,
+      "note": "Careers section names programmers, systems analysts, IT consultancies and IT analysts in City banks, plus finance and civil service; modules include programming and machine learning."
+    },
+    "philosophy-and-economics-ba": {
+      "mix": {
+        "fin_an": 0.1863,
+        "consultant": 0.1553,
+        "policy": 0.0994,
+        "economist": 0.0932,
+        "civil_servant": 0.0932,
+        "data_an": 0.0621,
+        "marketing": 0.0621,
+        "solicitor": 0.0621,
+        "teacher": 0.0559,
+        "accountant": 0.0497,
+        "journalist": 0.0435,
+        "editor": 0.0373
+      },
+      "changed": false,
+      "note": "Careers section names finance (Bank of England, Deloitte, Deutsche Bank), the civil service, publishing and journalism, which the draft already reflects."
+    },
+    "philosophy-and-history-art-ba": {
+      "mix": {
+        "museum": 0.1091,
+        "marketing": 0.103,
+        "consultant": 0.097,
+        "teacher": 0.097,
+        "solicitor": 0.0909,
+        "civil_servant": 0.0848,
+        "project_officer": 0.0848,
+        "journalist": 0.0788,
+        "editor": 0.0788,
+        "pr": 0.0788,
+        "policy": 0.0485,
+        "fin_an": 0.0485
+      },
+      "changed": false,
+      "note": "Careers section adds heritage and conservation to philosophy's publishing, journalism, finance and civil service destinations; the draft already covers these."
+    },
+    "dutch-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "french-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "german-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "italian-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "scandinavian-studies-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "spanish-portuguese-and-latin-american-studies-mphil-phd": {
+      "mix": {
+        "lect_lang": 0.38,
+        "translator": 0.1,
+        "teacher": 0.08,
+        "editor": 0.06,
+        "museum": 0.06,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "consultant": 0.05,
+        "civil_servant": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.03,
+        "accountant": 0.03
+      },
+      "changed": true,
+      "note": "Page puts academic careers first, then translation, curatorship, teaching, marketing and NGOs; graduate employers are mainly universities. Academic share raised, translation cut."
+    },
+    "language-culture-and-history-dutch-studies-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "translator": 0.1,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_lang": 0.08,
+        "tefl": 0.05,
+        "civil_servant": 0.07,
+        "consultant": 0.06,
+        "bizdev": 0.05
+      },
+      "changed": true,
+      "note": "Survey figures show teaching and education (24%), publishing, journalism and translation (14%) and media (10%) as main destinations; many continue to a PhD."
+    },
+    "language-culture-and-history-french-and-francophone-studies-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "translator": 0.1,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_lang": 0.08,
+        "tefl": 0.05,
+        "civil_servant": 0.07,
+        "consultant": 0.06,
+        "bizdev": 0.05
+      },
+      "changed": true,
+      "note": "Survey figures show teaching and education (24%), publishing, journalism and translation (14%) and media (10%) as main destinations; many continue to a PhD."
+    },
+    "language-culture-and-history-german-history-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_hist": 0.1,
+        "historian": 0.05,
+        "civil_servant": 0.1,
+        "consultant": 0.06,
+        "translator": 0.05,
+        "museum": 0.05
+      },
+      "changed": true,
+      "note": "Survey shows teaching (24%), publishing, journalism and translation (14%) and media (10%); page stresses doctoral research in German history. Law dropped, academia added."
+    },
+    "language-culture-and-history-german-studies-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "translator": 0.1,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_lang": 0.08,
+        "civil_servant": 0.07,
+        "consultant": 0.06,
+        "bizdev": 0.05,
+        "fin_an": 0.05
+      },
+      "changed": true,
+      "note": "Survey shows teaching (24%), publishing, journalism and translation (14%) and media (10%); page also names business, finance, international agencies and academia."
+    },
+    "language-culture-and-history-hispanic-studies-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "translator": 0.1,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_lang": 0.08,
+        "tefl": 0.05,
+        "civil_servant": 0.07,
+        "consultant": 0.06,
+        "bizdev": 0.05
+      },
+      "changed": true,
+      "note": "Survey figures show teaching and education (24%), publishing, journalism and translation (14%) and media (10%) as main destinations; many continue to a PhD."
+    },
+    "language-culture-and-history-italian-studies-ma": {
+      "mix": {
+        "teacher": 0.2,
+        "translator": 0.1,
+        "editor": 0.1,
+        "journalist": 0.08,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "lect_lang": 0.08,
+        "tefl": 0.05,
+        "civil_servant": 0.07,
+        "consultant": 0.06,
+        "museum": 0.05
+      },
+      "changed": true,
+      "note": "Page names heritage, international agencies, language consultants and teachers; survey shows teaching (24%), publishing, journalism and translation (14%) and media (10%)."
+    },
+    "language-culture-and-history-scandinavian-studies-ma": {
+      "mix": {
+        "teacher": 0.16,
+        "translator": 0.11,
+        "editor": 0.1,
+        "lect_lang": 0.09,
+        "museum": 0.07,
+        "journalist": 0.07,
+        "producer": 0.07,
+        "marketing": 0.08,
+        "pr": 0.06,
+        "product_mgr": 0.05,
+        "civil_servant": 0.07,
+        "consultant": 0.07
+      },
+      "changed": true,
+      "note": "Page names careers in IT, museums and university teaching, with workshops on publishing, translation, film and heritage; survey shows teaching and publishing sectors lead."
+    },
+    "languages-a-modern-language-and-english": {
+      "mix": {
+        "teacher": 0.14,
+        "editor": 0.11,
+        "accountant": 0.08,
+        "marketing": 0.1,
+        "pr": 0.08,
+        "journalist": 0.09,
+        "civil_servant": 0.08,
+        "consultant": 0.06,
+        "translator": 0.07,
+        "fin_an": 0.07,
+        "producer": 0.05,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-a-modern-language-and-history-of-art": {
+      "mix": {
+        "marketing": 0.11,
+        "teacher": 0.12,
+        "museum": 0.12,
+        "accountant": 0.07,
+        "pr": 0.08,
+        "consultant": 0.08,
+        "civil_servant": 0.07,
+        "editor": 0.08,
+        "journalist": 0.07,
+        "translator": 0.07,
+        "fin_an": 0.06,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-a-modern-language-and-latin": {
+      "mix": {
+        "teacher": 0.17,
+        "accountant": 0.08,
+        "marketing": 0.1,
+        "civil_servant": 0.09,
+        "consultant": 0.07,
+        "fin_an": 0.08,
+        "pr": 0.07,
+        "editor": 0.08,
+        "journalist": 0.07,
+        "translator": 0.07,
+        "museum": 0.05,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-a-modern-language-and-management-studies": {
+      "mix": {
+        "consultant": 0.13,
+        "marketing": 0.13,
+        "accountant": 0.1,
+        "fin_an": 0.1,
+        "bizdev": 0.09,
+        "translator": 0.08,
+        "teacher": 0.09,
+        "civil_servant": 0.07,
+        "pr": 0.06,
+        "journalist": 0.05,
+        "product_mgr": 0.04,
+        "hosp_mgr": 0.06
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-a-modern-language-and-philosophy": {
+      "mix": {
+        "teacher": 0.12,
+        "consultant": 0.1,
+        "civil_servant": 0.1,
+        "marketing": 0.09,
+        "accountant": 0.08,
+        "fin_an": 0.09,
+        "journalist": 0.08,
+        "pr": 0.07,
+        "editor": 0.08,
+        "translator": 0.07,
+        "ngo": 0.06,
+        "hosp_mgr": 0.06
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-a-modern-language-with-film-studies": {
+      "mix": {
+        "marketing": 0.12,
+        "teacher": 0.11,
+        "pr": 0.09,
+        "translator": 0.09,
+        "producer": 0.08,
+        "film": 0.05,
+        "accountant": 0.07,
+        "civil_servant": 0.08,
+        "journalist": 0.08,
+        "fin_an": 0.07,
+        "editor": 0.08,
+        "hosp_mgr": 0.08
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance, teaching, publishing, journalism or translation, creative arts and media; a quarter of the degree is film studies. Media added."
+    },
+    "languages-a-modern-language-with-management-studies": {
+      "mix": {
+        "consultant": 0.13,
+        "marketing": 0.13,
+        "accountant": 0.1,
+        "fin_an": 0.1,
+        "bizdev": 0.09,
+        "translator": 0.08,
+        "teacher": 0.09,
+        "civil_servant": 0.07,
+        "pr": 0.06,
+        "journalist": 0.05,
+        "product_mgr": 0.04,
+        "hosp_mgr": 0.06
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "comparative-literature-ba": {
+      "mix": {
+        "teacher": 0.14,
+        "editor": 0.13,
+        "journalist": 0.11,
+        "marketing": 0.11,
+        "pr": 0.1,
+        "accountant": 0.07,
+        "civil_servant": 0.07,
+        "author": 0.05,
+        "consultant": 0.05,
+        "producer": 0.05,
+        "translator": 0.06,
+        "hosp_mgr": 0.06
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-language-and-culture": {
+      "mix": {
+        "teacher": 0.13,
+        "translator": 0.11,
+        "marketing": 0.1,
+        "accountant": 0.08,
+        "consultant": 0.08,
+        "civil_servant": 0.09,
+        "pr": 0.08,
+        "fin_an": 0.08,
+        "journalist": 0.07,
+        "tefl": 0.05,
+        "editor": 0.06,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-one-modern-language": {
+      "mix": {
+        "teacher": 0.13,
+        "translator": 0.11,
+        "marketing": 0.1,
+        "accountant": 0.08,
+        "consultant": 0.08,
+        "civil_servant": 0.09,
+        "pr": 0.08,
+        "fin_an": 0.08,
+        "journalist": 0.07,
+        "tefl": 0.05,
+        "editor": 0.06,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-spanish-and-latin-american-studies": {
+      "mix": {
+        "teacher": 0.12,
+        "civil_servant": 0.1,
+        "consultant": 0.08,
+        "marketing": 0.1,
+        "translator": 0.1,
+        "accountant": 0.08,
+        "fin_an": 0.08,
+        "journalist": 0.08,
+        "pr": 0.07,
+        "ngo": 0.06,
+        "editor": 0.06,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "languages-viking-and-old-norse-studies": {
+      "mix": {
+        "teacher": 0.14,
+        "civil_servant": 0.11,
+        "marketing": 0.11,
+        "consultant": 0.06,
+        "accountant": 0.08,
+        "pr": 0.08,
+        "fin_an": 0.08,
+        "journalist": 0.08,
+        "editor": 0.08,
+        "translator": 0.06,
+        "museum": 0.05,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "SELCS survey lists accountancy and finance (12%), teaching (11%), publishing, journalism or translation (11%), tourism, marketing and media; accountancy added, law dropped."
+    },
+    "east-european-studies-mres": {
+      "mix": {
+        "pol_sci": 0.1739,
+        "policy": 0.137,
+        "civil_servant": 0.1043,
+        "lect_area": 0.0978,
+        "consultant": 0.087,
+        "journalist": 0.0696,
+        "ngo": 0.0696,
+        "fin_an": 0.0696,
+        "teacher": 0.0522,
+        "marketing": 0.0522,
+        "translator": 0.0435,
+        "pr": 0.0435
+      },
+      "changed": false,
+      "note": "Careers section lists business, finance, media, international agencies, charities, diplomacy, security organisations and academia, with PhD preparation; this fits the draft."
+    },
+    "politics-and-economics-eastern-europe-mres": {
+      "mix": {
+        "policy": 0.18,
+        "pol_sci": 0.16,
+        "lect_pol": 0.1,
+        "lect_area": 0.08,
+        "social_res": 0.08,
+        "economist": 0.1,
+        "civil_servant": 0.1,
+        "consultant": 0.07,
+        "fin_an": 0.06,
+        "ngo": 0.04,
+        "journalist": 0.03
+      },
+      "changed": true,
+      "note": "Page says the MRes is mainly for those heading to PhD or research careers in think-tanks, research institutes and policy-making; academic and research shares raised."
+    },
+    "school-slavonic-and-east-european-studies-mphil-phd": {
+      "mix": {
+        "lect_area": 0.28,
+        "lect_hist": 0.06,
+        "pol_sci": 0.14,
+        "policy": 0.1,
+        "fin_an": 0.08,
+        "consultant": 0.08,
+        "civil_servant": 0.06,
+        "journalist": 0.05,
+        "editor": 0.04,
+        "translator": 0.04,
+        "data_an": 0.04,
+        "ngo": 0.03
+      },
+      "changed": true,
+      "note": "Popular pathways listed are academia and higher education first, then banking and investment, IT, consultancy, and publishing, journalism and translation; academic share raised."
+    },
+    "central-and-south-east-european-studies-ma": {
+      "mix": {
+        "policy": 0.1277,
+        "civil_servant": 0.1277,
+        "pol_sci": 0.1064,
+        "consultant": 0.1064,
+        "journalist": 0.0851,
+        "ngo": 0.0851,
+        "fin_an": 0.0851,
+        "teacher": 0.0638,
+        "marketing": 0.0638,
+        "translator": 0.0532,
+        "pr": 0.0532,
+        "risk": 0.0426
+      },
+      "changed": false,
+      "note": "Careers section lists policy and government, publishing, journalism and translation, teaching, academic research, banking, and charities and international development, matching the draft."
+    },
+    "comparative-business-economics-ma": {
+      "mix": {
+        "fin_an": 0.2,
+        "consultant": 0.18,
+        "accountant": 0.14,
+        "economist": 0.08,
+        "policy": 0.06,
+        "civil_servant": 0.06,
+        "data_an": 0.07,
+        "bizdev": 0.05,
+        "risk": 0.05,
+        "marketing": 0.04,
+        "founder": 0.03,
+        "ngo": 0.04
+      },
+      "changed": true,
+      "note": "Careers section leads with accountancy and financial services, banking and consultancy; employers include Deloitte, EY, KPMG, PwC and HSBC. Accountancy share raised."
+    },
+    "comparative-economics-and-policy-ma": {
+      "mix": {
+        "fin_an": 0.18,
+        "consultant": 0.17,
+        "accountant": 0.12,
+        "policy": 0.12,
+        "economist": 0.1,
+        "civil_servant": 0.09,
+        "data_an": 0.07,
+        "risk": 0.04,
+        "social_res": 0.04,
+        "ngo": 0.04,
+        "pol_sci": 0.03
+      },
+      "changed": true,
+      "note": "Careers section leads with accountancy, banking and consultancy (Deloitte, EY, KPMG, PwC), plus social research, charities and government policy-making roles. Accountancy share raised."
+    },
+    "economy-state-and-society-economics-and-business-ma-international": {
+      "mix": {
+        "fin_an": 0.17,
+        "consultant": 0.15,
+        "policy": 0.13,
+        "civil_servant": 0.12,
+        "economist": 0.11,
+        "ngo": 0.06,
+        "pol_sci": 0.06,
+        "data_an": 0.06,
+        "accountant": 0.05,
+        "journalist": 0.03,
+        "lect_econ": 0.03,
+        "risk": 0.03
+      },
+      "changed": true,
+      "note": "Graduates go to governmental and international organisations, finance and consultancy; employers include the Foreign Office, European Commission, OECD and EY. Government share raised."
+    },
+    "economy-state-and-society-history-and-society-ma-international": {
+      "mix": {
+        "policy": 0.1407,
+        "civil_servant": 0.1365,
+        "consultant": 0.1151,
+        "pol_sci": 0.1066,
+        "ngo": 0.0853,
+        "fin_an": 0.081,
+        "journalist": 0.0768,
+        "pr": 0.0618,
+        "marketing": 0.0597,
+        "teacher": 0.0512,
+        "solicitor": 0.049,
+        "social_res": 0.0362
+      },
+      "changed": false,
+      "note": "Careers section names government and international organisations, finance, consultancy, diplomacy, journalism and NGOs, with employers such as the Foreign Office and OECD; fits the draft."
+    },
+    "economy-state-and-society-politics-and-security-ma-international": {
+      "mix": {
+        "policy": 0.1407,
+        "civil_servant": 0.1365,
+        "consultant": 0.1151,
+        "pol_sci": 0.1066,
+        "ngo": 0.0853,
+        "fin_an": 0.081,
+        "journalist": 0.0768,
+        "pr": 0.0618,
+        "marketing": 0.0597,
+        "teacher": 0.0512,
+        "solicitor": 0.049,
+        "social_res": 0.0362
+      },
+      "changed": false,
+      "note": "Careers section names government and international organisations, finance, consultancy, diplomacy, journalism and NGOs, with employers such as the Foreign Office and OECD; fits the draft."
+    },
+    "economy-state-and-society-politics-and-international-economy-ma-international": {
+      "mix": {
+        "policy": 0.1407,
+        "civil_servant": 0.1365,
+        "consultant": 0.1151,
+        "pol_sci": 0.1066,
+        "ngo": 0.0853,
+        "fin_an": 0.081,
+        "journalist": 0.0768,
+        "pr": 0.0618,
+        "marketing": 0.0597,
+        "teacher": 0.0512,
+        "solicitor": 0.049,
+        "social_res": 0.0362
+      },
+      "changed": false,
+      "note": "Careers section names government and international organisations, finance, consultancy, diplomacy, journalism and NGOs, with employers such as the Foreign Office and OECD; fits the draft."
+    },
+    "history-ssees-ma": {
+      "mix": {
+        "lect_hist": 0.12,
+        "historian": 0.06,
+        "journalist": 0.1,
+        "editor": 0.09,
+        "civil_servant": 0.11,
+        "accountant": 0.07,
+        "fin_an": 0.07,
+        "teacher": 0.09,
+        "policy": 0.08,
+        "marketing": 0.07,
+        "pol_sci": 0.07,
+        "hosp_mgr": 0.07
+      },
+      "changed": true,
+      "note": "Careers section lists academic research and higher education first, then accountancy and finance, and publishing and journalism; employers include LSE and the Financial Times."
+    },
+    "political-analysis-russia-and-eastern-europe-ma": {
+      "mix": {
+        "policy": 0.14,
+        "civil_servant": 0.14,
+        "pol_sci": 0.13,
+        "ngo": 0.1,
+        "social_res": 0.09,
+        "intel": 0.08,
+        "consultant": 0.08,
+        "journalist": 0.08,
+        "pr": 0.05,
+        "marketing": 0.05,
+        "fin_an": 0.03,
+        "risk": 0.03
+      },
+      "changed": true,
+      "note": "Careers section lists research and analysis, NGOs, policy and government, journalism, and security and intelligence; employers include the Home Office and business-intelligence firms."
+    },
+    "political-sociology-russia-and-eastern-europe-ma": {
+      "mix": {
+        "policy": 0.14,
+        "civil_servant": 0.14,
+        "pol_sci": 0.1,
+        "ngo": 0.1,
+        "social_res": 0.12,
+        "intel": 0.08,
+        "consultant": 0.08,
+        "journalist": 0.08,
+        "pr": 0.05,
+        "marketing": 0.05,
+        "fin_an": 0.03,
+        "risk": 0.03
+      },
+      "changed": true,
+      "note": "Careers section lists research and analysis, NGOs, policy and government, journalism, and security and intelligence; employers include the Home Office and business-intelligence firms."
+    },
+    "russian-studies-ma": {
+      "mix": {
+        "policy": 0.1277,
+        "civil_servant": 0.1277,
+        "pol_sci": 0.1064,
+        "consultant": 0.1064,
+        "journalist": 0.0851,
+        "ngo": 0.0851,
+        "fin_an": 0.0851,
+        "teacher": 0.0638,
+        "marketing": 0.0638,
+        "translator": 0.0532,
+        "pr": 0.0532,
+        "risk": 0.0426
+      },
+      "changed": false,
+      "note": "Careers section lists policy and government, publishing, journalism and translation, teaching, academic research, banking and international development, matching the draft."
+    },
+    "russian-and-east-european-literature-and-culture-ma": {
+      "mix": {
+        "civil_servant": 0.12,
+        "policy": 0.08,
+        "editor": 0.11,
+        "journalist": 0.09,
+        "translator": 0.09,
+        "teacher": 0.13,
+        "lect_area": 0.07,
+        "ngo": 0.08,
+        "fin_an": 0.07,
+        "marketing": 0.06,
+        "pr": 0.05,
+        "museum": 0.05
+      },
+      "changed": true,
+      "note": "Careers section lists policy and government, publishing, journalism and translation, teaching, academic research, creative arts, banking and charities; government and charity roles added, law dropped."
+    },
+    "russian-and-post-soviet-politics-ma": {
+      "mix": {
+        "policy": 0.14,
+        "civil_servant": 0.14,
+        "pol_sci": 0.13,
+        "ngo": 0.1,
+        "social_res": 0.09,
+        "intel": 0.08,
+        "consultant": 0.08,
+        "journalist": 0.08,
+        "pr": 0.05,
+        "marketing": 0.05,
+        "fin_an": 0.03,
+        "risk": 0.03
+      },
+      "changed": true,
+      "note": "Careers section lists research and analysis, NGOs, policy and government, journalism, and security and intelligence; employers include the Home Office and business-intelligence firms."
+    },
+    "languages-a-language-and-east-european-studies": {
+      "mix": {
+        "teacher": 0.14,
+        "civil_servant": 0.11,
+        "accountant": 0.08,
+        "marketing": 0.1,
+        "translator": 0.1,
+        "fin_an": 0.07,
+        "journalist": 0.08,
+        "editor": 0.06,
+        "pol_sci": 0.07,
+        "hr": 0.05,
+        "hosp_mgr": 0.07,
+        "retail_mgr": 0.07
+      },
+      "changed": true,
+      "note": "Survey lists teaching (14%), accountancy and finance (11%), publishing, journalism or translation (10%), tourism, retail, IT and HR; accountancy and HR added, law dropped."
+    },
+    "economics-and-business-east-european-studies-ba": {
+      "mix": {
+        "fin_an": 0.22,
+        "consultant": 0.17,
+        "accountant": 0.13,
+        "economist": 0.07,
+        "policy": 0.07,
+        "civil_servant": 0.06,
+        "data_an": 0.08,
+        "marketing": 0.06,
+        "risk": 0.05,
+        "journalist": 0.03,
+        "swe": 0.03,
+        "quant": 0.03
+      },
+      "changed": true,
+      "note": "Careers section leads with accountancy and financial services, consultancy and IT; employers include American Express, Citigroup, Deloitte, HSBC, JP Morgan and PwC. Accountancy share raised."
+    },
+    "history-politics-and-economics-ba": {
+      "mix": {
+        "fin_an": 0.15,
+        "consultant": 0.15,
+        "accountant": 0.1,
+        "policy": 0.11,
+        "civil_servant": 0.1,
+        "ngo": 0.07,
+        "economist": 0.06,
+        "journalist": 0.06,
+        "marketing": 0.06,
+        "data_an": 0.05,
+        "pol_sci": 0.05,
+        "social_res": 0.04
+      },
+      "changed": true,
+      "note": "Careers section lists accountancy and finance, consultancy, charities and NGOs, research and journalism; employers include banks, Deloitte, PwC, Parliament, OECD and the UN."
+    },
+    "politics-sociology-and-east-european-studies-ba": {
+      "mix": {
+        "civil_servant": 0.13,
+        "policy": 0.12,
+        "consultant": 0.12,
+        "ngo": 0.1,
+        "accountant": 0.08,
+        "fin_an": 0.09,
+        "pol_sci": 0.08,
+        "teacher": 0.07,
+        "journalist": 0.06,
+        "solicitor": 0.05,
+        "marketing": 0.05,
+        "social_res": 0.05
+      },
+      "changed": true,
+      "note": "Careers section lists accountancy and finance, charities and NGOs, teaching, consultancy, IT and law; employers include the Ministry of Defence, Deloitte, OECD and PwC."
+    },
+    "languages-russian-studies": {
+      "mix": {
+        "teacher": 0.14,
+        "civil_servant": 0.11,
+        "accountant": 0.08,
+        "marketing": 0.1,
+        "translator": 0.1,
+        "fin_an": 0.07,
+        "journalist": 0.08,
+        "editor": 0.06,
+        "pol_sci": 0.07,
+        "hr": 0.05,
+        "hosp_mgr": 0.07,
+        "retail_mgr": 0.07
+      },
+      "changed": true,
+      "note": "Survey lists teaching (14%), accountancy and finance (11%), publishing, journalism or translation (10%), tourism, retail, IT and HR; accountancy and HR added, law dropped."
+    },
+    "languages-russian-and-history": {
+      "mix": {
+        "teacher": 0.14,
+        "civil_servant": 0.14,
+        "accountant": 0.08,
+        "marketing": 0.1,
+        "fin_an": 0.07,
+        "journalist": 0.08,
+        "editor": 0.08,
+        "translator": 0.08,
+        "hr": 0.05,
+        "museum": 0.04,
+        "hosp_mgr": 0.07,
+        "retail_mgr": 0.07
+      },
+      "changed": true,
+      "note": "Survey lists teaching (14%), accountancy and finance (11%), publishing, journalism or translation (10%), tourism, retail, IT and HR; accountancy and HR added, law dropped."
+    },
+    "languages-russian-with-an-east-european-language": {
+      "mix": {
+        "teacher": 0.14,
+        "translator": 0.13,
+        "marketing": 0.11,
+        "accountant": 0.08,
+        "civil_servant": 0.1,
+        "fin_an": 0.07,
+        "journalist": 0.07,
+        "editor": 0.06,
+        "tefl": 0.05,
+        "hr": 0.05,
+        "hosp_mgr": 0.07,
+        "retail_mgr": 0.07
+      },
+      "changed": true,
+      "note": "Survey lists teaching (14%), accountancy and finance (11%), publishing, journalism or translation (10%), tourism, retail, IT and HR; accountancy and HR added, law dropped."
+    },
+    "slade-school-fine-art-mphil-phd": {
+      "mix": {
+        "artist": 0.42,
+        "lect_art": 0.26,
+        "museum": 0.12,
+        "author": 0.06,
+        "teacher": 0.05,
+        "exhibit": 0.05,
+        "film": 0.04
+      },
+      "changed": true,
+      "note": "Page says doctoral graduates work as professional artists, curators, published writers and academics; curating raised and the unsupported policy role dropped."
+    },
+    "fine-art-ma": {
+      "mix": {
+        "artist": 0.45,
+        "teacher": 0.1,
+        "graphic": 0.08,
+        "exhibit": 0.07,
+        "museum": 0.07,
+        "lect_art": 0.05,
+        "film": 0.05,
+        "animator": 0.04,
+        "marketing": 0.04,
+        "arts_mgr": 0.05
+      },
+      "changed": true,
+      "note": "Page names alumni working as practising artists, with others in curation, publishing, museum and gallery management and education, which supports the draft."
+    },
+    "art-and-technology-ba": {
+      "mix": {
+        "artist": 0.27,
+        "game_designer": 0.14,
+        "teacher": 0.09,
+        "graphic": 0.08,
+        "film": 0.08,
+        "producer": 0.07,
+        "animator": 0.06,
+        "marketing": 0.06,
+        "swe": 0.05,
+        "exhibit": 0.04,
+        "ux": 0.03,
+        "museum": 0.03
+      },
+      "changed": true,
+      "note": "Page names creative technologist, digital artist, art and technology educator and curation roles; modules cover creative coding, gaming and immersive media. Creative-technologist role added."
+    },
+    "fine-art-ba": {
+      "mix": {
+        "artist": 0.4,
+        "graphic": 0.1,
+        "teacher": 0.1,
+        "producer": 0.08,
+        "museum": 0.06,
+        "exhibit": 0.05,
+        "film": 0.05,
+        "marketing": 0.04,
+        "animator": 0.04,
+        "arts_mgr": 0.08
+      },
+      "changed": true,
+      "note": "Survey shows 55% in creative arts as artists, arts officers, producers and directors, and graphic designers, with 10% in teaching; producer added, lecturer dropped."
+    }
+  },
+  "missing": [
+    "Business-intelligence / due-diligence analyst — SSEES politics MAs (Political Analysis, Political Sociology, Russian and Post-Soviet Politics); used intel"
+  ]
+}

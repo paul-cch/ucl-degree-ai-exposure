@@ -1,0 +1,584 @@
+{
+  "programmes": {
+    "culture-communication-and-media-edd": {
+      "mix": {
+        "lect_edu": 0.28,
+        "lect_comm": 0.14,
+        "edu_adviser": 0.14,
+        "teacher": 0.1,
+        "edu_mgr": 0.08,
+        "policy": 0.08,
+        "head": 0.06,
+        "social_res": 0.06,
+        "primary_teacher": 0.03,
+        "tefl": 0.03
+      },
+      "changed": true,
+      "note": "Page says EdD graduates work as teachers, university and college lecturers and researchers, college principals, policy analysts and education consultants; no media jobs named."
+    },
+    "applied-linguistics-ma": {
+      "mix": {
+        "tefl": 0.26,
+        "teacher": 0.15,
+        "lect_lang": 0.1,
+        "edu_adviser": 0.08,
+        "translator": 0.07,
+        "editor": 0.07,
+        "pr": 0.06,
+        "marketing": 0.05,
+        "edu_mgr": 0.05,
+        "journalist": 0.04,
+        "project_officer": 0.04,
+        "author": 0.03
+      },
+      "changed": true,
+      "note": "Graduates named as lecturers, researchers, school teachers, writers, translators and journalists; most work in teaching and education, others in publishing and policy."
+    },
+    "art-education-culture-and-practice-ma": {
+      "mix": {
+        "museum": 0.24,
+        "teacher": 0.22,
+        "artist": 0.14,
+        "lect_art": 0.1,
+        "edu_adviser": 0.08,
+        "arts_mgr": 0.08,
+        "edu_mgr": 0.06,
+        "project_officer": 0.04,
+        "primary_teacher": 0.04
+      },
+      "changed": true,
+      "note": "Named destinations are mostly gallery and museum learning roles, artist educators, lecturers, heads of art in schools and leaders of arts organisations."
+    },
+    "digital-media-critical-studies-ma": {
+      "mix": {
+        "marketing": 0.16,
+        "pr": 0.16,
+        "project_officer": 0.11,
+        "producer": 0.09,
+        "journalist": 0.08,
+        "lect_comm": 0.08,
+        "editor": 0.07,
+        "social_res": 0.07,
+        "ux": 0.05,
+        "museum": 0.05,
+        "data_an": 0.04,
+        "edu_adviser": 0.04
+      },
+      "changed": true,
+      "note": "Graduates work in digital media companies, educational and cultural institutions and research; page says the course teaches no production or design skills."
+    },
+    "digital-media-education-ma": {
+      "mix": {
+        "teacher": 0.24,
+        "edu_adviser": 0.22,
+        "primary_teacher": 0.1,
+        "museum": 0.08,
+        "producer": 0.07,
+        "pr": 0.06,
+        "ngo": 0.05,
+        "lect_edu": 0.05,
+        "edu_mgr": 0.05,
+        "ux": 0.04,
+        "librarian": 0.04
+      },
+      "changed": true,
+      "note": "Careers section names media and literacy education in schools, colleges, museums, libraries and galleries, plus technology, PR, NGOs and research."
+    },
+    "digital-media-production-ma": {
+      "mix": {
+        "producer": 0.2,
+        "animator": 0.13,
+        "game_designer": 0.13,
+        "ux": 0.08,
+        "artist": 0.08,
+        "film": 0.08,
+        "graphic": 0.07,
+        "marketing": 0.07,
+        "swe": 0.06,
+        "lect_comm": 0.06,
+        "pr": 0.04
+      },
+      "changed": true,
+      "note": "Former students became artists, game designers and producers in game and digital media companies, independent visual artists, or went on to PhDs and lecturing."
+    },
+    "education-and-technology-ma": {
+      "mix": {
+        "edu_adviser": 0.3,
+        "teacher": 0.16,
+        "ux": 0.1,
+        "product_mgr": 0.08,
+        "founder": 0.08,
+        "lect_edu": 0.08,
+        "edu_mgr": 0.07,
+        "data_an": 0.05,
+        "swe": 0.04,
+        "consultant": 0.04
+      },
+      "changed": true,
+      "note": "Graduates named as senior teachers, lecturers, learning technologists, digital education specialists, consultants and researchers; many have set up their own businesses."
+    },
+    "english-education-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Most students are practising English teachers moving towards head of department or literacy lead; over 76% of alumni work in teaching and education."
+    },
+    "intercultural-communication-ma": {
+      "mix": {
+        "tefl": 0.22,
+        "pr": 0.14,
+        "marketing": 0.12,
+        "teacher": 0.1,
+        "edu_adviser": 0.09,
+        "translator": 0.06,
+        "edu_mgr": 0.06,
+        "project_officer": 0.06,
+        "lect_lang": 0.05,
+        "editor": 0.04,
+        "ngo": 0.03,
+        "hr": 0.03
+      },
+      "changed": true,
+      "note": "Page points to education, communications and public relations; recent destinations include English teachers, course developer, e-commerce executive and public opinion analyst."
+    },
+    "museums-and-galleries-education-ma": {
+      "mix": {
+        "museum": 0.48,
+        "teacher": 0.1,
+        "edu_adviser": 0.08,
+        "arts_mgr": 0.06,
+        "edu_mgr": 0.05,
+        "project_officer": 0.04,
+        "artist": 0.04,
+        "pr": 0.04,
+        "historian": 0.04,
+        "exhibit": 0.04,
+        "primary_teacher": 0.03
+      },
+      "changed": true,
+      "note": "Almost every named destination is a museum or gallery learning, programming or curatorial post, from the V&A and British Museum to heritage sites."
+    },
+    "music-education-ma": {
+      "mix": {
+        "teacher": 0.36,
+        "primary_teacher": 0.16,
+        "musician": 0.14,
+        "lect_art": 0.1,
+        "edu_adviser": 0.08,
+        "lect_edu": 0.05,
+        "project_officer": 0.04,
+        "arts_therapist": 0.04,
+        "edu_mgr": 0.03
+      },
+      "changed": true,
+      "note": "Graduates named as primary and secondary music teachers, freelance music teachers, performers, university lecturers, researchers and arts wellbeing therapists."
+    },
+    "teaching-english-speakers-other-languages-tesol-service-ma": {
+      "mix": {
+        "tefl": 0.5,
+        "teacher": 0.18,
+        "edu_adviser": 0.08,
+        "edu_mgr": 0.07,
+        "lect_lang": 0.06,
+        "translator": 0.04,
+        "editor": 0.04,
+        "primary_teacher": 0.03
+      },
+      "changed": false,
+      "note": "For practising English-language teachers; graduates teach, manage language schools, develop materials or train teachers."
+    },
+    "teaching-english-speakers-other-languages-tesol-pre-service-ma": {
+      "mix": {
+        "tefl": 0.5,
+        "teacher": 0.18,
+        "edu_adviser": 0.08,
+        "edu_mgr": 0.07,
+        "lect_lang": 0.06,
+        "translator": 0.04,
+        "editor": 0.04,
+        "primary_teacher": 0.03
+      },
+      "changed": false,
+      "note": "For graduates who want to start teaching English as a foreign language; many go on to international schools."
+    },
+    "communications-ba": {
+      "mix": {
+        "pr": 0.26,
+        "marketing": 0.22,
+        "producer": 0.08,
+        "project_officer": 0.08,
+        "graphic": 0.06,
+        "editor": 0.06,
+        "marketing_mgr": 0.05,
+        "journalist": 0.05,
+        "ux": 0.04,
+        "data_an": 0.04,
+        "ngo": 0.03,
+        "author": 0.03
+      },
+      "changed": true,
+      "note": "Careers list centres on public relations, strategic and internal communications, social media, marketing, copywriting, campaigns and public engagement."
+    },
+    "media-ba": {
+      "mix": {
+        "producer": 0.2,
+        "film": 0.16,
+        "marketing": 0.14,
+        "game_designer": 0.1,
+        "pr": 0.07,
+        "graphic": 0.06,
+        "project_officer": 0.06,
+        "animator": 0.05,
+        "ux": 0.05,
+        "editor": 0.05,
+        "founder": 0.03,
+        "social_res": 0.03
+      },
+      "changed": true,
+      "note": "First graduates became production assistants, advertising account executives, content creators and film-makers; page stresses film, game design and interactive media."
+    },
+    "curriculum-pedagogy-and-assessment-edd": {
+      "mix": {
+        "teacher": 0.3025,
+        "edu_adviser": 0.246,
+        "lect_edu": 0.241,
+        "policy": 0.0675,
+        "head": 0.055,
+        "edu_mgr": 0.044,
+        "primary_teacher": 0.044
+      },
+      "changed": false,
+      "note": "Page says EdD graduates work as teachers, lecturers and researchers, college principals, policy analysts and education consultants."
+    },
+    "advanced-educational-practice-grad-dip": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "For teachers and support staff; most participants are already in their education jobs when they join."
+    },
+    "education-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Over 70% of working graduates are in teaching, academic research, higher education or other education activities."
+    },
+    "education-advanced-practice-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Participants are mostly working education practitioners; graduates have become leads in their settings."
+    },
+    "education-assessment-ma": {
+      "mix": {
+        "teacher": 0.38,
+        "edu_adviser": 0.2,
+        "edu_mgr": 0.1,
+        "head": 0.08,
+        "policy": 0.08,
+        "lect_edu": 0.07,
+        "primary_teacher": 0.05,
+        "social_res": 0.04
+      },
+      "changed": true,
+      "note": "Graduates work as teachers, heads of department, staff in awarding organisations, education policy makers and educational researchers."
+    },
+    "education-citizenship-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Graduates work as teachers and senior school leaders, and for governments on curriculum design."
+    },
+    "education-geography-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Graduates work as teachers, heads of geography and humanities, senior school managers, education consultants and teacher educators."
+    },
+    "education-history-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Graduates work as teachers and senior school leaders, and for governments on curriculum design."
+    },
+    "education-science-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Graduates are science teachers and heads of department, or work in informal learning, science education policy and research."
+    },
+    "global-learning-ma": {
+      "mix": {
+        "teacher": 0.3281,
+        "ngo": 0.1667,
+        "edu_adviser": 0.125,
+        "policy": 0.0937,
+        "edu_mgr": 0.0833,
+        "head": 0.0521,
+        "civil_servant": 0.0417,
+        "primary_teacher": 0.0417,
+        "lect_edu": 0.0365,
+        "social_res": 0.0312
+      },
+      "changed": false,
+      "note": "Graduates work in teaching and school leadership, international organisations and NGOs, education consultancy and lecturing."
+    },
+    "mathematics-education-ma": {
+      "mix": {
+        "teacher": 0.55,
+        "edu_adviser": 0.12,
+        "head": 0.1,
+        "edu_mgr": 0.08,
+        "primary_teacher": 0.08,
+        "lect_edu": 0.07
+      },
+      "changed": false,
+      "note": "Graduates become heads of mathematics, primary maths leads, head teachers, teacher trainers and mathematics education lecturers."
+    },
+    "teaching-and-reflective-practice-pg-dip": {
+      "mix": {
+        "teacher": 0.8,
+        "edu_adviser": 0.06,
+        "head": 0.05,
+        "edu_mgr": 0.05,
+        "lect_edu": 0.04
+      },
+      "changed": true,
+      "note": "Students are contracted before starting to serve at least five years as secondary religious-education teachers after the course."
+    },
+    "mathematics-and-secondary-mathematics-education-teacher-degree-apprenticeship-bsc": {
+      "mix": {
+        "teacher": 0.84,
+        "edu_adviser": 0.05,
+        "head": 0.05,
+        "edu_mgr": 0.03,
+        "sen_teacher": 0.03
+      },
+      "changed": false,
+      "note": "No course page content available."
+    },
+    "youth-society-and-sustainable-futures-ba": {
+      "mix": {
+        "youth_worker": 0.22,
+        "ngo": 0.18,
+        "policy": 0.1,
+        "project_officer": 0.08,
+        "civil_servant": 0.08,
+        "social_res": 0.08,
+        "social_worker": 0.06,
+        "counsellor": 0.06,
+        "edu_adviser": 0.06,
+        "teacher": 0.05,
+        "museum": 0.03
+      },
+      "changed": true,
+      "note": "Careers section names youth organisations, NGOs, state youth services and youth settings; social work and mental health roles need further qualifications."
+    },
+    "education-practice-and-society-edd": {
+      "mix": {
+        "edu_adviser": 0.2458,
+        "lect_edu": 0.2118,
+        "policy": 0.1109,
+        "primary_teacher": 0.1036,
+        "teacher": 0.0805,
+        "edu_mgr": 0.0575,
+        "head": 0.0345,
+        "ngo": 0.0345,
+        "project_officer": 0.0345,
+        "early_years": 0.0288,
+        "sen_teacher": 0.0288,
+        "social_res": 0.0288
+      },
+      "changed": false,
+      "note": "Page says EdD graduates work as teachers, lecturers and researchers, college principals, policy analysts and education consultants."
+    },
+    "comparative-education-ma": {
+      "mix": {
+        "policy": 0.28,
+        "social_res": 0.14,
+        "ngo": 0.12,
+        "civil_servant": 0.12,
+        "edu_adviser": 0.1,
+        "pol_sci": 0.07,
+        "consultant": 0.05,
+        "edu_mgr": 0.05,
+        "teacher": 0.04,
+        "lect_edu": 0.03
+      },
+      "changed": true,
+      "note": "Recent destinations are policy analysts at the OECD and European Commission, think-tank and consultancy researchers, and government bodies."
+    },
+    "education-and-international-development-ma": {
+      "mix": {
+        "ngo": 0.28,
+        "teacher": 0.16,
+        "policy": 0.14,
+        "edu_adviser": 0.12,
+        "civil_servant": 0.09,
+        "edu_mgr": 0.08,
+        "social_res": 0.05,
+        "primary_teacher": 0.04,
+        "lect_edu": 0.04
+      },
+      "changed": true,
+      "note": "About a third of graduates are in teaching or other education work; others are in NGOs, donor agencies, education departments and universities."
+    },
+    "education-and-international-development-conflict-emergencies-and-peace-cep-ma": {
+      "mix": {
+        "ngo": 0.36,
+        "policy": 0.14,
+        "edu_adviser": 0.1,
+        "teacher": 0.1,
+        "civil_servant": 0.08,
+        "emergency": 0.06,
+        "edu_mgr": 0.06,
+        "social_res": 0.06,
+        "pol_sci": 0.04
+      },
+      "changed": true,
+      "note": "Page points to NGOs, humanitarian agencies, international bodies, government agencies, the education sector and research in conflict-affected settings."
+    },
+    "education-gender-and-international-development-ma": {
+      "mix": {
+        "ngo": 0.32,
+        "policy": 0.18,
+        "edu_adviser": 0.12,
+        "teacher": 0.08,
+        "edu_mgr": 0.08,
+        "civil_servant": 0.08,
+        "social_res": 0.06,
+        "pol_sci": 0.04,
+        "public_health": 0.04
+      },
+      "changed": false,
+      "note": "Graduates work in UN agencies, the FCDO, education ministries, international NGOs, development consultancy, schools and universities."
+    },
+    "education-health-promotion-and-international-development-ma": {
+      "mix": {
+        "ngo": 0.26,
+        "policy": 0.18,
+        "public_health": 0.14,
+        "civil_servant": 0.1,
+        "social_res": 0.1,
+        "teacher": 0.08,
+        "edu_adviser": 0.06,
+        "lect_edu": 0.04,
+        "edu_mgr": 0.04
+      },
+      "changed": true,
+      "note": "Graduates named as ministry policymakers, NGO policy advocates and programme managers, social research consultants, teachers and lecturers; course is about health promotion."
+    },
+    "educational-planning-economics-and-international-development-ma": {
+      "mix": {
+        "policy": 0.22,
+        "ngo": 0.2,
+        "civil_servant": 0.14,
+        "edu_adviser": 0.12,
+        "economist": 0.08,
+        "social_res": 0.07,
+        "edu_mgr": 0.06,
+        "teacher": 0.06,
+        "consultant": 0.05
+      },
+      "changed": true,
+      "note": "Graduates work in education consultancies, ministries, the civil service, UN bodies, think tanks and NGOs; the course teaches economic analysis for planning."
+    },
+    "engineering-and-education-msc": {
+      "mix": {
+        "lect_eng": 0.22,
+        "edu_mgr": 0.18,
+        "edu_adviser": 0.14,
+        "mech": 0.12,
+        "civil": 0.08,
+        "consultant": 0.08,
+        "eng_mgr": 0.06,
+        "lect_edu": 0.05,
+        "teacher": 0.04,
+        "policy": 0.03
+      },
+      "changed": true,
+      "note": "Named jobs are consulting engineering, management consultancy, university engineering departments, educational administration and doctoral research; aimed at engineers and engineering educators."
+    },
+    "higher-education-studies-ma": {
+      "mix": {
+        "edu_mgr": 0.5,
+        "edu_adviser": 0.15,
+        "policy": 0.1,
+        "lect_edu": 0.1,
+        "social_res": 0.08,
+        "hr": 0.07
+      },
+      "changed": false,
+      "note": "Named jobs are university governance, quality and standards officers, policy advisers, lecturers and learning and teaching managers."
+    },
+    "philosophy-education-ma": {
+      "mix": {
+        "teacher": 0.24,
+        "head": 0.1,
+        "edu_adviser": 0.1,
+        "edu_mgr": 0.09,
+        "lect_edu": 0.09,
+        "policy": 0.08,
+        "primary_teacher": 0.07,
+        "social_res": 0.06,
+        "civil_servant": 0.05,
+        "sen_teacher": 0.05,
+        "tefl": 0.04,
+        "bizdev": 0.03
+      },
+      "changed": true,
+      "note": "Alumni include head teachers, secondary, special-needs and language teachers, education managers, advisers and inspectors, lecturers, and government and think-tank researchers."
+    }
+  },
+  "missing": [
+    "Assessment specialist at an exam board — Education (Assessment) MA",
+    "Humanitarian aid worker — Education and International Development: Conflict, Emergencies and Peace MA"
+  ]
+}

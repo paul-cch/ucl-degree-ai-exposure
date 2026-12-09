@@ -1,0 +1,656 @@
+{
+  "programmes": {
+    "history-art-mphil-phd": {
+      "mix": {
+        "lect_art": 0.32,
+        "museum": 0.2,
+        "historian": 0.12,
+        "editor": 0.08,
+        "journalist": 0.05,
+        "teacher": 0.05,
+        "artist": 0.04,
+        "civil_servant": 0.04,
+        "arts_mgr": 0.04,
+        "translator": 0.03,
+        "conservator": 0.03
+      },
+      "changed": true,
+      "note": "Careers names academia, museums and heritage (V&A, British Museum, Sotheby's), galleries, publishing, journalism and translation; no support for policy or consulting."
+    },
+    "conservation-contemporary-art-and-media-msc": {
+      "mix": {
+        "conservator": 0.65,
+        "museum": 0.15,
+        "arts_mgr": 0.07,
+        "archivist": 0.05,
+        "lab_tech": 0.05,
+        "artist": 0.03
+      },
+      "changed": true,
+      "note": "Page says the programme produces contemporary art conservators for museums, heritage institutions, studios and private practice, with gallery and collection management."
+    },
+    "history-art-ma": {
+      "mix": {
+        "museum": 0.28,
+        "bizdev": 0.1,
+        "editor": 0.1,
+        "lect_art": 0.08,
+        "historian": 0.08,
+        "marketing": 0.07,
+        "arts_mgr": 0.07,
+        "conservator": 0.06,
+        "pr": 0.06,
+        "teacher": 0.05,
+        "journalist": 0.05
+      },
+      "changed": true,
+      "note": "Careers names museums and galleries, the art trade, heritage, art publishing, conservation, and PhDs leading to academic posts."
+    },
+    "history-art-ba": {
+      "mix": {
+        "museum": 0.2045,
+        "marketing": 0.1136,
+        "pr": 0.0909,
+        "project_officer": 0.0909,
+        "editor": 0.0795,
+        "teacher": 0.0795,
+        "journalist": 0.0682,
+        "consultant": 0.0682,
+        "conservator": 0.0568,
+        "solicitor": 0.0568,
+        "artist": 0.0455,
+        "exhibit": 0.0455
+      },
+      "changed": false,
+      "note": "Graduate survey: arts, museums and heritage 18%, creative arts 10%, education, PR and marketing 6% each, publishing; employers include Tate, Sotheby's, National Trust."
+    },
+    "institute-archaeology-mphil-phd": {
+      "mix": {
+        "archaeologist": 0.3576,
+        "lect_anth": 0.2168,
+        "policy": 0.1017,
+        "museum": 0.0589,
+        "project_officer": 0.0471,
+        "conservator": 0.0412,
+        "teacher": 0.0412,
+        "civil_servant": 0.0412,
+        "marketing": 0.0353,
+        "planner": 0.0294,
+        "consultant": 0.0294
+      },
+      "changed": false,
+      "note": "Careers list archaeology in higher education, museums and private companies, plus environment, journalism, civil service and heritage management."
+    },
+    "archaeological-science-technology-and-materials-msc": {
+      "mix": {
+        "archaeologist": 0.3,
+        "lab_tech": 0.12,
+        "conservator": 0.12,
+        "museum": 0.08,
+        "data_an": 0.07,
+        "env_sci": 0.07,
+        "materials_sci": 0.06,
+        "forensic": 0.05,
+        "geosci": 0.05,
+        "teacher": 0.04,
+        "project_officer": 0.04
+      },
+      "changed": false,
+      "note": "Lab-based materials analysis training; page says graduates work in laboratories, museums and archaeological sites, and commercial units."
+    },
+    "archaeology-grad-dip": {
+      "mix": {
+        "archaeologist": 0.2917,
+        "museum": 0.1042,
+        "project_officer": 0.0833,
+        "conservator": 0.0729,
+        "teacher": 0.0729,
+        "civil_servant": 0.0729,
+        "marketing": 0.0625,
+        "planner": 0.0521,
+        "consultant": 0.0521,
+        "policy": 0.0521,
+        "archivist": 0.0417,
+        "gis": 0.0417
+      },
+      "changed": false,
+      "note": "Conversion course; many continue to archaeology Master's. Careers list archaeology in universities, museums and companies, civil service and heritage management."
+    },
+    "archaeology-and-heritage-asia-ma": {
+      "mix": {
+        "archaeologist": 0.25,
+        "museum": 0.2,
+        "historian": 0.08,
+        "civil_servant": 0.07,
+        "policy": 0.06,
+        "arts_mgr": 0.06,
+        "conservator": 0.05,
+        "planner": 0.05,
+        "teacher": 0.05,
+        "lect_anth": 0.05,
+        "project_officer": 0.04,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Teaches Asian archaeology and heritage debates, not hands-on conservation; careers list archaeology in universities, museums and companies, heritage management, civil service."
+    },
+    "archaeology-mediterranean-egypt-and-middle-east-ma": {
+      "mix": {
+        "archaeologist": 0.3,
+        "museum": 0.1,
+        "arts_mgr": 0.1,
+        "conservator": 0.07,
+        "teacher": 0.07,
+        "civil_servant": 0.07,
+        "marketing": 0.06,
+        "planner": 0.05,
+        "consultant": 0.05,
+        "policy": 0.05,
+        "archivist": 0.04,
+        "gis": 0.04
+      },
+      "changed": true,
+      "note": "Careers list heritage and tourism management, policy development, archaeology in museums and private companies, and PhD preparation."
+    },
+    "bioarchaeological-and-forensic-anthropology-msc": {
+      "mix": {
+        "archaeologist": 0.28,
+        "forensic": 0.22,
+        "lab_tech": 0.08,
+        "museum": 0.08,
+        "lect_anth": 0.07,
+        "anthropologist": 0.07,
+        "police": 0.06,
+        "civil_servant": 0.06,
+        "intel": 0.04,
+        "conservator": 0.04
+      },
+      "changed": true,
+      "note": "Page says training suits forensic anthropology and bioarchaeology; careers list archaeology in universities, museums and companies, police and civil service."
+    },
+    "conservation-archaeology-and-museums-msc": {
+      "mix": {
+        "conservator": 0.65,
+        "museum": 0.15,
+        "project_officer": 0.07,
+        "archivist": 0.05,
+        "lab_tech": 0.05,
+        "artist": 0.03
+      },
+      "changed": false,
+      "note": "Trains professional conservators with a placement year; many graduates pursue conservation careers in museums and heritage organisations."
+    },
+    "cultural-heritage-studies-ma": {
+      "mix": {
+        "museum": 0.22,
+        "arts_mgr": 0.12,
+        "historian": 0.1,
+        "policy": 0.09,
+        "ngo": 0.08,
+        "civil_servant": 0.08,
+        "planner": 0.06,
+        "archivist": 0.06,
+        "project_officer": 0.05,
+        "journalist": 0.05,
+        "conservator": 0.05,
+        "consultant": 0.04
+      },
+      "changed": true,
+      "note": "Careers list museums, heritage consultancies, heritage and tourism management, media, civil service and NGOs; course is not practical conservation training."
+    },
+    "environmental-archaeology-msc": {
+      "mix": {
+        "archaeologist": 0.4,
+        "env_sci": 0.13,
+        "lab_tech": 0.12,
+        "museum": 0.07,
+        "geosci": 0.07,
+        "lect_anth": 0.06,
+        "data_an": 0.05,
+        "project_officer": 0.05,
+        "ecologist": 0.05
+      },
+      "changed": true,
+      "note": "Lab training in animal bones, plant remains and geoarchaeology; careers list archaeology in universities, museums and companies, and the environmental sector."
+    },
+    "managing-archaeological-sites-ma": {
+      "mix": {
+        "arts_mgr": 0.15,
+        "archaeologist": 0.12,
+        "policy": 0.12,
+        "museum": 0.1,
+        "planner": 0.1,
+        "ngo": 0.1,
+        "project_officer": 0.06,
+        "conservator": 0.06,
+        "civil_servant": 0.06,
+        "historian": 0.05,
+        "lect_anth": 0.05,
+        "hosp_mgr": 0.03
+      },
+      "changed": true,
+      "note": "Careers list tourism and heritage management, policy development, environmental sector, charities and academia; teaches site management rather than hands-on conservation."
+    },
+    "museum-studies-ma": {
+      "mix": {
+        "museum": 0.45,
+        "conservator": 0.08,
+        "archivist": 0.08,
+        "marketing": 0.08,
+        "exhibit": 0.07,
+        "arts_mgr": 0.07,
+        "edu_adviser": 0.06,
+        "pr": 0.06,
+        "teacher": 0.05
+      },
+      "changed": true,
+      "note": "Page says it equips students to become museum professionals; skills in collections care, exhibition development and visitor engagement, with museum placement."
+    },
+    "palaeoanthropology-and-palaeolithic-archaeology-msc": {
+      "mix": {
+        "archaeologist": 0.3,
+        "anthropologist": 0.12,
+        "museum": 0.12,
+        "lect_anth": 0.1,
+        "lab_tech": 0.08,
+        "data_an": 0.06,
+        "env_sci": 0.05,
+        "teacher": 0.05,
+        "civil_servant": 0.04,
+        "journalist": 0.04,
+        "biologist": 0.04
+      },
+      "changed": true,
+      "note": "Careers list human-origins research and teaching, contract archaeology consultancy, museum curation, environment, journalism, civil service and IT; no health roles named."
+    },
+    "principles-conservation-ma": {
+      "mix": {
+        "conservator": 0.45,
+        "museum": 0.25,
+        "historian": 0.06,
+        "arts_mgr": 0.06,
+        "archivist": 0.05,
+        "lab_tech": 0.05,
+        "project_officer": 0.04,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Page says no interventive treatment training; teaches collections care and preventive conservation. Careers: museums, galleries, conservation companies, heritage management."
+    },
+    "research-methods-archaeology-ma": {
+      "mix": {
+        "archaeologist": 0.35,
+        "lect_anth": 0.15,
+        "museum": 0.1,
+        "project_officer": 0.06,
+        "civil_servant": 0.06,
+        "conservator": 0.05,
+        "teacher": 0.05,
+        "policy": 0.05,
+        "gis": 0.05,
+        "planner": 0.04,
+        "journalist": 0.04
+      },
+      "changed": true,
+      "note": "Aimed at students preparing for a research degree; careers list archaeology in universities, museums and companies, civil service and heritage management."
+    },
+    "archaeology-ba": {
+      "mix": {
+        "archaeologist": 0.2917,
+        "museum": 0.1042,
+        "project_officer": 0.0833,
+        "conservator": 0.0729,
+        "teacher": 0.0729,
+        "civil_servant": 0.0729,
+        "marketing": 0.0625,
+        "planner": 0.0521,
+        "consultant": 0.0521,
+        "policy": 0.0521,
+        "archivist": 0.0417,
+        "gis": 0.0417
+      },
+      "changed": false,
+      "note": "Graduate survey names archaeology fieldwork and research, heritage, museums, teaching, technical work, tourism, IT, advertising and marketing."
+    },
+    "archaeology-and-anthropology-ba": {
+      "mix": {
+        "archaeologist": 0.1728,
+        "museum": 0.0988,
+        "marketing": 0.0988,
+        "civil_servant": 0.0864,
+        "policy": 0.0802,
+        "teacher": 0.0741,
+        "social_res": 0.0741,
+        "ngo": 0.0741,
+        "consultant": 0.0679,
+        "anthropologist": 0.0617,
+        "ux": 0.0617,
+        "project_officer": 0.0494
+      },
+      "changed": false,
+      "note": "Graduate survey names archaeology and anthropology, heritage, museums, teaching, technical work, tourism, IT, advertising and marketing."
+    },
+    "classical-archaeology-and-classical-civilisation-ba": {
+      "mix": {
+        "archaeologist": 0.1728,
+        "teacher": 0.1296,
+        "museum": 0.0988,
+        "civil_servant": 0.0988,
+        "project_officer": 0.0864,
+        "marketing": 0.0864,
+        "consultant": 0.0802,
+        "solicitor": 0.0617,
+        "archivist": 0.0494,
+        "historian": 0.0494,
+        "conservator": 0.0432,
+        "editor": 0.0432
+      },
+      "changed": false,
+      "note": "Graduate survey names archaeology, heritage, museums, teaching, technical work, tourism, IT, advertising and marketing."
+    },
+    "institute-americas-mphil-phd": {
+      "mix": {
+        "pol_sci": 0.2125,
+        "policy": 0.1576,
+        "lect_area": 0.1221,
+        "civil_servant": 0.0796,
+        "consultant": 0.0663,
+        "lect_hist": 0.061,
+        "lect_pol": 0.061,
+        "historian": 0.0609,
+        "journalist": 0.0481,
+        "fin_an": 0.0481,
+        "teacher": 0.0414,
+        "marketing": 0.0414
+      },
+      "changed": false,
+      "note": "Careers list only broad sectors: policy and government, NGOs, business and finance, media, academia and education."
+    },
+    "international-development-americas-msc": {
+      "mix": {
+        "ngo": 0.28,
+        "policy": 0.2,
+        "civil_servant": 0.12,
+        "pol_sci": 0.1,
+        "project_officer": 0.08,
+        "consultant": 0.07,
+        "social_res": 0.07,
+        "journalist": 0.04,
+        "economist": 0.04
+      },
+      "changed": true,
+      "note": "Careers name the development sector, government institutions, UN agencies, think tanks, NGOs and charities, and media; nothing supports town planning."
+    },
+    "international-relations-americas-msc": {
+      "mix": {
+        "policy": 0.1718,
+        "pol_sci": 0.163,
+        "civil_servant": 0.152,
+        "ngo": 0.1145,
+        "consultant": 0.1101,
+        "journalist": 0.0749,
+        "intel": 0.0661,
+        "pr": 0.0617,
+        "risk": 0.0507,
+        "fin_an": 0.0352
+      },
+      "changed": false,
+      "note": "Careers list policy and government, NGOs, business and financial services, media and journalism, academia and education."
+    },
+    "latin-american-studies-history-politics-and-society-ma": {
+      "mix": {
+        "civil_servant": 0.1404,
+        "policy": 0.1345,
+        "consultant": 0.117,
+        "pol_sci": 0.0877,
+        "journalist": 0.0848,
+        "fin_an": 0.0848,
+        "teacher": 0.0731,
+        "marketing": 0.0731,
+        "ngo": 0.0702,
+        "pr": 0.0673,
+        "solicitor": 0.0673
+      },
+      "changed": false,
+      "note": "Careers list only broad sectors: policy and government, NGOs, business and financial services, media, academia and education."
+    },
+    "united-states-studies-history-and-politics-ma": {
+      "mix": {
+        "civil_servant": 0.1404,
+        "policy": 0.1345,
+        "consultant": 0.117,
+        "pol_sci": 0.0877,
+        "journalist": 0.0848,
+        "fin_an": 0.0848,
+        "teacher": 0.0731,
+        "marketing": 0.0731,
+        "ngo": 0.0702,
+        "pr": 0.0673,
+        "solicitor": 0.0673
+      },
+      "changed": false,
+      "note": "Careers list only broad sectors: policy and government, NGOs, business and financial services, media, academia and education."
+    },
+    "history-and-politics-americas-ba": {
+      "mix": {
+        "civil_servant": 0.13,
+        "policy": 0.11,
+        "consultant": 0.11,
+        "marketing": 0.09,
+        "accountant": 0.08,
+        "fin_an": 0.08,
+        "pr": 0.08,
+        "pol_sci": 0.07,
+        "journalist": 0.07,
+        "teacher": 0.06,
+        "ngo": 0.06,
+        "solicitor": 0.06
+      },
+      "changed": true,
+      "note": "Graduate survey names accountancy and financial services, health and social care, and IT and comms; skills pitched at law, journalism, politics and education."
+    },
+    "political-science-mphil-phd": {
+      "mix": {
+        "lect_pol": 0.4,
+        "pol_sci": 0.18,
+        "policy": 0.14,
+        "civil_servant": 0.08,
+        "consultant": 0.06,
+        "ngo": 0.05,
+        "social_res": 0.05,
+        "economist": 0.04
+      },
+      "changed": true,
+      "note": "Careers leads with lecturer and postdoctoral posts at named universities; others enter international organisations, government, third and private sectors."
+    },
+    "climate-change-policy-and-politics-msc": {
+      "mix": {
+        "policy": 0.32,
+        "civil_servant": 0.16,
+        "ngo": 0.15,
+        "sustainability": 0.11,
+        "consultant": 0.1,
+        "pol_sci": 0.07,
+        "pr": 0.05,
+        "social_res": 0.04
+      },
+      "changed": true,
+      "note": "New course; expects graduates in government, think tanks, NGOs and private-sector consultancies driving the green transition. Teaching is policy and politics, not climate science."
+    },
+    "democracy-and-comparative-politics-msc": {
+      "mix": {
+        "policy": 0.2,
+        "civil_servant": 0.2,
+        "pol_sci": 0.14,
+        "ngo": 0.12,
+        "consultant": 0.1,
+        "social_res": 0.08,
+        "pr": 0.06,
+        "journalist": 0.05,
+        "lect_pol": 0.05
+      },
+      "changed": true,
+      "note": "Careers names parliamentary and governmental roles, NGOs, consultancies and research organisations, and PhDs; no support for law or finance."
+    },
+    "global-governance-and-ethics-msc": {
+      "mix": {
+        "policy": 0.2,
+        "pol_sci": 0.18,
+        "civil_servant": 0.17,
+        "ngo": 0.16,
+        "pr": 0.1,
+        "consultant": 0.09,
+        "journalist": 0.05,
+        "lect_pol": 0.05
+      },
+      "changed": true,
+      "note": "Careers names intergovernmental institutions, government, NGOs and charities, business, lobby groups and public affairs, and PhD study."
+    },
+    "human-rights-ma": {
+      "mix": {
+        "ngo": 0.36,
+        "policy": 0.17,
+        "pol_sci": 0.1,
+        "civil_servant": 0.1,
+        "social_res": 0.08,
+        "solicitor": 0.08,
+        "journalist": 0.04,
+        "lect_pol": 0.04,
+        "paralegal": 0.03
+      },
+      "changed": true,
+      "note": "Graduates work as researchers, policy-makers and campaigners at the UN, Foreign Office, Red Cross and NGOs; only some become human rights lawyers or academics."
+    },
+    "international-public-policy-msc": {
+      "mix": {
+        "policy": 0.3,
+        "civil_servant": 0.2,
+        "consultant": 0.15,
+        "pol_sci": 0.08,
+        "ngo": 0.08,
+        "economist": 0.07,
+        "social_res": 0.05,
+        "pr": 0.04,
+        "data_an": 0.03
+      },
+      "changed": false,
+      "note": "Careers names civil servants in central and local government, policy officers for MPs and MEPs, the European Commission, and public and private organisations."
+    },
+    "legal-and-political-theory-ma": {
+      "mix": {
+        "solicitor": 0.22,
+        "policy": 0.15,
+        "pol_sci": 0.1,
+        "ngo": 0.1,
+        "civil_servant": 0.1,
+        "barrister": 0.08,
+        "paralegal": 0.08,
+        "consultant": 0.07,
+        "journalist": 0.05,
+        "lect_law": 0.05
+      },
+      "changed": false,
+      "note": "Careers names law first, then consultancy, politics, journalism and academia."
+    },
+    "political-economy-msc": {
+      "mix": {
+        "policy": 0.17,
+        "consultant": 0.14,
+        "fin_an": 0.12,
+        "economist": 0.11,
+        "civil_servant": 0.1,
+        "data_sci": 0.08,
+        "pol_sci": 0.07,
+        "ngo": 0.06,
+        "marketing": 0.05,
+        "journalist": 0.05,
+        "social_res": 0.05
+      },
+      "changed": true,
+      "note": "Careers expects research posts, policy and political roles in public and NGO sectors, data science, marketing, finance, consulting and journalism."
+    },
+    "public-management-and-leadership-mpa": {
+      "mix": {
+        "civil_servant": 0.3,
+        "policy": 0.2,
+        "consultant": 0.14,
+        "ngo": 0.1,
+        "exec": 0.08,
+        "project_officer": 0.07,
+        "pol_sci": 0.06,
+        "economist": 0.05
+      },
+      "changed": true,
+      "note": "Management training for public service; alumni work in international organisations (OECD, World Bank, UN), local government, consulting firms, NGOs and think tanks."
+    },
+    "public-policy-msc": {
+      "mix": {
+        "policy": 0.3,
+        "civil_servant": 0.2,
+        "consultant": 0.15,
+        "pol_sci": 0.08,
+        "ngo": 0.08,
+        "economist": 0.07,
+        "social_res": 0.05,
+        "pr": 0.04,
+        "data_an": 0.03
+      },
+      "changed": false,
+      "note": "Alumni become civil servants, policy officers for MPs, analysts in consultancies and NGOs, think-tank researchers; employers include Deloitte, KPMG, UNDP."
+    },
+    "security-studies-msc": {
+      "mix": {
+        "pol_sci": 0.18,
+        "policy": 0.18,
+        "civil_servant": 0.15,
+        "ngo": 0.12,
+        "intel": 0.1,
+        "consultant": 0.1,
+        "journalist": 0.06,
+        "pr": 0.06,
+        "risk": 0.05
+      },
+      "changed": false,
+      "note": "Careers names international relations, public policy and political analysis, civil service, political risk analysis, NGOs and international organisations."
+    },
+    "philosophy-politics-and-economics-bsc": {
+      "mix": {
+        "fin_an": 0.1561,
+        "consultant": 0.1549,
+        "policy": 0.13,
+        "civil_servant": 0.12,
+        "solicitor": 0.0678,
+        "economist": 0.0653,
+        "marketing": 0.0609,
+        "ngo": 0.0535,
+        "journalist": 0.0522,
+        "pr": 0.0491,
+        "teacher": 0.0466,
+        "data_an": 0.0435
+      },
+      "changed": false,
+      "note": "Graduate survey names accountancy and financial services, IT, consultancy, policy and government, charities and NGOs, publishing and journalism."
+    },
+    "politics-and-international-relations-bsc": {
+      "mix": {
+        "policy": 0.1531,
+        "civil_servant": 0.1429,
+        "consultant": 0.1224,
+        "pol_sci": 0.102,
+        "ngo": 0.0816,
+        "pr": 0.0714,
+        "solicitor": 0.0714,
+        "fin_an": 0.0714,
+        "journalist": 0.0612,
+        "marketing": 0.051,
+        "social_res": 0.0408,
+        "teacher": 0.0306
+      },
+      "changed": false,
+      "note": "Alumni work for the civil service, MPs, NGOs, management consultancies, news organisations and think tanks."
+    }
+  },
+  "missing": [
+    "Art dealer / auction-house specialist — History of Art MA (and BA, PhD)"
+  ]
+}

@@ -1,0 +1,596 @@
+{
+ "programmes": {
+  "mathematics-management-studies-bsc": {
+   "mix": {
+    "consultant": 0.16,
+    "fin_an": 0.14,
+    "quant": 0.13,
+    "data_sci": 0.1,
+    "actuary": 0.09,
+    "swe": 0.08,
+    "accountant": 0.07,
+    "teacher": 0.06,
+    "statistician": 0.05,
+    "marketing": 0.04,
+    "bizdev": 0.04,
+    "product_mgr": 0.04
+   },
+   "changed": false,
+   "note": "Careers names Deloitte, Goldman Sachs, JP Morgan, Amazon and HMRC, with accountancy, banking, insurance, risk, trading and IT; supports the draft."
+  },
+  "mathematics-mathematical-physics-bsc": {
+   "mix": {
+    "quant": 0.16,
+    "data_sci": 0.13,
+    "swe": 0.12,
+    "fin_an": 0.12,
+    "consultant": 0.09,
+    "actuary": 0.08,
+    "teacher": 0.08,
+    "accountant": 0.06,
+    "statistician": 0.05,
+    "mathematician": 0.04,
+    "risk": 0.04,
+    "economist": 0.03
+   },
+   "changed": false,
+   "note": "Careers names banks, Deloitte, Amazon and HMRC, with forecasting, risk, trading, financial services, IT and PGCE routes; supports the draft."
+  },
+  "mathematics-modern-languages-bsc": {
+   "mix": {
+    "quant": 0.14,
+    "fin_an": 0.12,
+    "data_sci": 0.11,
+    "actuary": 0.1,
+    "swe": 0.1,
+    "consultant": 0.09,
+    "teacher": 0.08,
+    "accountant": 0.06,
+    "statistician": 0.06,
+    "mathematician": 0.05,
+    "risk": 0.05,
+    "economist": 0.04
+   },
+   "changed": false,
+   "note": "Careers names banks, Deloitte, Amazon and HMRC, with forecasting, risk, trading, financial services, IT and PGCE routes; supports the draft."
+  },
+  "natural-sciences-bsc": {
+   "mix": {
+    "consultant": 0.11,
+    "fin_an": 0.11,
+    "teacher": 0.11,
+    "chemist": 0.1,
+    "swe": 0.09,
+    "quant": 0.08,
+    "data_sci": 0.07,
+    "biologist": 0.07,
+    "lab_tech": 0.07,
+    "med_sci": 0.07,
+    "data_an": 0.06,
+    "physicist": 0.06
+   },
+   "changed": false,
+   "note": "Careers lists research, teaching, finance, management, consulting, technology and science journalism; broad list supports the draft."
+  },
+  "physics-and-astronomy-mphil-phd": {
+   "mix": {
+    "lect_phys": 0.22,
+    "physicist": 0.19,
+    "swe": 0.14,
+    "data_sci": 0.1,
+    "astro": 0.08,
+    "rnd_mgr": 0.07,
+    "consultant": 0.05,
+    "quant": 0.04,
+    "electronics": 0.04,
+    "fin_an": 0.04,
+    "aero": 0.03
+   },
+   "changed": true,
+   "note": "Careers cites 30% staying in academia, 24% in IT and technology, 14% in scientific R&D and 4% in finance; draft under-counted technology roles."
+  },
+  "astrophysics-msc": {
+   "mix": {
+    "swe": 0.15,
+    "data_sci": 0.14,
+    "astro": 0.13,
+    "physicist": 0.12,
+    "aero": 0.09,
+    "quant": 0.08,
+    "consultant": 0.06,
+    "fin_an": 0.06,
+    "electronics": 0.05,
+    "ml_eng": 0.05,
+    "teacher": 0.04,
+    "lect_phys": 0.03
+   },
+   "changed": true,
+   "note": "Page aims at astrophysics careers and PhD entry; careers lists space science, IT, large data science, engineering and finance. No support for energy roles."
+  },
+  "physics-msc": {
+   "mix": {
+    "swe": 0.16,
+    "physicist": 0.13,
+    "data_sci": 0.13,
+    "quant": 0.12,
+    "fin_an": 0.08,
+    "consultant": 0.07,
+    "teacher": 0.06,
+    "ml_eng": 0.06,
+    "electronics": 0.05,
+    "energy_eng": 0.05,
+    "accountant": 0.05,
+    "med_physicist": 0.04
+   },
+   "changed": false,
+   "note": "Careers names IT, technology and telecoms, scientific research, banking and academic research, with BT and Goldman Sachs among employers; supports the draft."
+  },
+  "quantum-technologies-msc": {
+   "mix": {
+    "physicist": 0.2,
+    "swe": 0.2,
+    "electronics": 0.1,
+    "data_sci": 0.1,
+    "consultant": 0.08,
+    "quant": 0.07,
+    "ml_eng": 0.06,
+    "hw_eng": 0.05,
+    "materials_sci": 0.05,
+    "fin_an": 0.05,
+    "rnd_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Careers names quantum technology industries, research groups and government laboratories, plus IT, manufacturing, consultancy and finance; Thales among employers. No teaching mentioned."
+  },
+  "scientific-and-data-intensive-computing-msc": {
+   "mix": {
+    "swe": 0.26,
+    "data_sci": 0.25,
+    "ml_eng": 0.12,
+    "quant": 0.1,
+    "data_an": 0.09,
+    "consultant": 0.07,
+    "fin_an": 0.06,
+    "statistician": 0.05
+   },
+   "changed": false,
+   "note": "Careers names data scientists, software engineers and developers, data analysts and technologists; supports the draft."
+  },
+  "astrophysics-bsc": {
+   "mix": {
+    "swe": 0.16,
+    "physicist": 0.13,
+    "data_sci": 0.12,
+    "quant": 0.1,
+    "aero": 0.08,
+    "electronics": 0.08,
+    "consultant": 0.07,
+    "astro": 0.06,
+    "fin_an": 0.06,
+    "teacher": 0.05,
+    "ml_eng": 0.05,
+    "energy_eng": 0.04
+   },
+   "changed": false,
+   "note": "Careers names financial services, IT, engineering and teaching, with about 30% going on to further study; supports the draft."
+  },
+  "physics-bsc": {
+   "mix": {
+    "swe": 0.16,
+    "physicist": 0.13,
+    "data_sci": 0.13,
+    "quant": 0.12,
+    "fin_an": 0.08,
+    "consultant": 0.07,
+    "teacher": 0.06,
+    "ml_eng": 0.06,
+    "electronics": 0.05,
+    "energy_eng": 0.05,
+    "accountant": 0.05,
+    "med_physicist": 0.04
+   },
+   "changed": false,
+   "note": "Careers names financial services, IT, engineering and teaching, with about 30% going on to further study; supports the draft."
+  },
+  "theoretical-physics-bsc": {
+   "mix": {
+    "swe": 0.16,
+    "physicist": 0.13,
+    "data_sci": 0.13,
+    "quant": 0.12,
+    "fin_an": 0.08,
+    "consultant": 0.07,
+    "teacher": 0.06,
+    "ml_eng": 0.06,
+    "electronics": 0.05,
+    "energy_eng": 0.05,
+    "accountant": 0.05,
+    "med_physicist": 0.04
+   },
+   "changed": false,
+   "note": "Careers names financial services, IT, engineering and teaching, with about 30% going on to further study; supports the draft."
+  },
+  "science-and-technology-studies-mphil-phd": {
+   "mix": {
+    "lect_soc": 0.16,
+    "social_res": 0.16,
+    "lect_hist": 0.12,
+    "policy": 0.1,
+    "museum": 0.09,
+    "lect_phil": 0.08,
+    "sci_writer": 0.08,
+    "journalist": 0.05,
+    "pr": 0.05,
+    "consultant": 0.04,
+    "civil_servant": 0.04,
+    "historian": 0.03
+   },
+   "changed": true,
+   "note": "Graduates hold university research roles and museum posts; research spans history, philosophy and sociology of science. Journalism and science communication also named."
+  },
+  "history-and-philosophy-science-msc": {
+   "mix": {
+    "museum": 0.18,
+    "policy": 0.12,
+    "teacher": 0.1,
+    "lect_hist": 0.08,
+    "civil_servant": 0.08,
+    "sci_writer": 0.08,
+    "historian": 0.07,
+    "lect_phil": 0.06,
+    "archivist": 0.06,
+    "social_res": 0.06,
+    "pr": 0.06,
+    "edu_mgr": 0.05
+   },
+   "changed": true,
+   "note": "Careers says most graduates work in the museum sector or academia; also names education, archival curatorship and policy-making."
+  },
+  "science-communication-msc": {
+   "mix": {
+    "sci_writer": 0.26,
+    "pr": 0.15,
+    "journalist": 0.14,
+    "museum": 0.14,
+    "producer": 0.12,
+    "film": 0.07,
+    "editor": 0.05,
+    "marketing": 0.04,
+    "policy": 0.03
+   },
+   "changed": true,
+   "note": "Careers names science journalism, documentary and filmmaking, broadcasting, science museums and digital communication; assessed work includes films, podcasts and press releases."
+  },
+  "science-technology-and-society-msc": {
+   "mix": {
+    "policy": 0.18,
+    "civil_servant": 0.12,
+    "sci_writer": 0.1,
+    "social_res": 0.09,
+    "museum": 0.09,
+    "ngo": 0.08,
+    "consultant": 0.08,
+    "pr": 0.07,
+    "journalist": 0.06,
+    "teacher": 0.05,
+    "lect_soc": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Careers names science policy and administration, civil service, science advice, consulting, media, museums, charities and NGOs, health care and academic research."
+  },
+  "history-and-philosophy-science-bsc": {
+   "mix": {
+    "policy": 0.14,
+    "sci_writer": 0.11,
+    "civil_servant": 0.11,
+    "teacher": 0.09,
+    "pr": 0.08,
+    "journalist": 0.08,
+    "consultant": 0.08,
+    "marketing": 0.08,
+    "museum": 0.06,
+    "health_mgr": 0.06,
+    "fin_an": 0.06,
+    "solicitor": 0.05
+   },
+   "changed": true,
+   "note": "Careers names science policy think tanks, pharmaceutical and biotech industries, science journalism, civil service, healthcare management, teaching, and finance or law after further training."
+  },
+  "sociology-and-politics-science-bsc": {
+   "mix": {
+    "policy": 0.15,
+    "sci_writer": 0.11,
+    "pr": 0.1,
+    "civil_servant": 0.1,
+    "journalist": 0.08,
+    "ngo": 0.07,
+    "museum": 0.07,
+    "teacher": 0.07,
+    "consultant": 0.07,
+    "social_res": 0.07,
+    "fin_an": 0.06,
+    "solicitor": 0.05
+   },
+   "changed": true,
+   "note": "Careers names science policy, think tanks, charities, science communication, journalism, education, museums, finance and law."
+  },
+  "space-and-climate-physics-mphil-phd": {
+   "mix": {
+    "lect_phys": 0.23,
+    "astro": 0.18,
+    "physicist": 0.15,
+    "aero": 0.09,
+    "swe": 0.08,
+    "rnd_mgr": 0.08,
+    "data_sci": 0.06,
+    "electronics": 0.06,
+    "consultant": 0.04,
+    "quant": 0.03
+   },
+   "changed": false,
+   "note": "Careers names academic posts, data science, the space sector and industry; supports the draft."
+  },
+  "management-complex-projects-msc": {
+   "mix": {
+    "product_mgr": 0.3,
+    "eng_mgr": 0.2,
+    "consultant": 0.15,
+    "exec": 0.07,
+    "construction_pm": 0.06,
+    "supply": 0.06,
+    "industrial": 0.05,
+    "systems_eng": 0.05,
+    "sys_arch": 0.03,
+    "founder": 0.03
+   },
+   "changed": true,
+   "note": "For experienced project managers and engineers; careers names consultancy, technology, systems and project management at firms like Siemens and Network Rail."
+  },
+  "space-science-and-engineering-space-science-msc": {
+   "mix": {
+    "astro": 0.22,
+    "aero": 0.2,
+    "physicist": 0.12,
+    "swe": 0.1,
+    "electronics": 0.09,
+    "data_sci": 0.09,
+    "eng_mgr": 0.05,
+    "consultant": 0.04,
+    "robotics": 0.03,
+    "product_mgr": 0.03,
+    "lect_phys": 0.03
+   },
+   "changed": true,
+   "note": "Pathway focuses on scientific research uses of space technology; graduates go to academic research or space industry such as DSTL, SSTL and Leonardo."
+  },
+  "space-science-and-engineering-space-technology-msc": {
+   "mix": {
+    "aero": 0.28,
+    "electronics": 0.14,
+    "network": 0.1,
+    "swe": 0.1,
+    "astro": 0.07,
+    "physicist": 0.06,
+    "data_sci": 0.06,
+    "eng_mgr": 0.06,
+    "robotics": 0.05,
+    "consultant": 0.04,
+    "product_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Pathway trains for space technology and satellite communications careers; graduates join space industry such as DSTL, SSTL and Leonardo, or academic research."
+  },
+  "systems-engineering-management-msc": {
+   "mix": {
+    "eng_mgr": 0.24,
+    "systems_eng": 0.18,
+    "product_mgr": 0.16,
+    "consultant": 0.12,
+    "aero": 0.06,
+    "exec": 0.06,
+    "industrial": 0.05,
+    "mech": 0.04,
+    "sys_arch": 0.03,
+    "bizdev": 0.03,
+    "electronics": 0.03
+   },
+   "changed": true,
+   "note": "Aimed at experienced engineers and engineering team leaders in rail, aerospace and manufacturing; careers names systems, project and consultancy roles."
+  },
+  "technology-management-msc": {
+   "mix": {
+    "product_mgr": 0.27,
+    "consultant": 0.26,
+    "systems_eng": 0.12,
+    "eng_mgr": 0.1,
+    "industrial": 0.05,
+    "bizdev": 0.05,
+    "sys_arch": 0.03,
+    "founder": 0.03,
+    "exec": 0.03,
+    "construction_pm": 0.03,
+    "data_an": 0.03
+   },
+   "changed": true,
+   "note": "For STEM graduates starting careers; typical destinations are graduate systems engineer or project manager, and technology or business consultant at firms like Accenture."
+  },
+  "statistical-science-mphil-phd": {
+   "mix": {
+    "statistician": 0.29,
+    "lect_math": 0.2,
+    "data_sci": 0.12,
+    "rnd_mgr": 0.07,
+    "actuary": 0.07,
+    "quant": 0.06,
+    "fin_an": 0.05,
+    "data_an": 0.05,
+    "consultant": 0.03,
+    "risk": 0.03,
+    "swe": 0.03
+   },
+   "changed": false,
+   "note": "Destinations listed are academic research, scientific R&D, healthcare, banking, technology and manufacturing; supports the draft."
+  },
+  "data-science-msc": {
+   "mix": {
+    "data_sci": 0.31,
+    "data_an": 0.14,
+    "statistician": 0.12,
+    "quant": 0.09,
+    "swe": 0.09,
+    "ml_eng": 0.08,
+    "consultant": 0.07,
+    "fin_an": 0.06,
+    "actuary": 0.04
+   },
+   "changed": false,
+   "note": "Careers names data scientist, machine learning engineer, data analyst and data engineer in finance and technology; supports the draft."
+  },
+  "medical-statistics-and-data-science-msc": {
+   "mix": {
+    "statistician": 0.38,
+    "data_sci": 0.18,
+    "epi": 0.14,
+    "clin_res": 0.1,
+    "data_an": 0.08,
+    "public_health": 0.05,
+    "swe": 0.04,
+    "bioinf": 0.03
+   },
+   "changed": true,
+   "note": "Careers names biostatistician, clinical trials statistician, health data scientist, epidemiologist and statistical programmer in trials units, NHS, universities and pharma."
+  },
+  "statistics-msc": {
+   "mix": {
+    "data_sci": 0.22,
+    "statistician": 0.2,
+    "actuary": 0.12,
+    "quant": 0.1,
+    "fin_an": 0.1,
+    "data_an": 0.1,
+    "consultant": 0.06,
+    "risk": 0.05,
+    "swe": 0.05
+   },
+   "changed": false,
+   "note": "Careers names statistician, quantitative or risk analyst, data analyst and statistical programmer in finance, technology and consultancy; supports the draft."
+  },
+  "data-science-bsc": {
+   "mix": {
+    "data_sci": 0.31,
+    "data_an": 0.14,
+    "statistician": 0.12,
+    "quant": 0.09,
+    "swe": 0.09,
+    "ml_eng": 0.08,
+    "consultant": 0.07,
+    "fin_an": 0.06,
+    "actuary": 0.04
+   },
+   "changed": false,
+   "note": "Page says graduates can go directly into data scientist posts; careers names finance, technology, actuarial and analysis roles."
+  },
+  "economics-and-statistics-bsc-econ": {
+   "mix": {
+    "fin_an": 0.21,
+    "data_sci": 0.13,
+    "statistician": 0.11,
+    "consultant": 0.11,
+    "data_an": 0.1,
+    "quant": 0.08,
+    "actuary": 0.07,
+    "risk": 0.06,
+    "accountant": 0.05,
+    "economist": 0.05,
+    "swe": 0.03
+   },
+   "changed": false,
+   "note": "Careers names the financial sector, technology companies, actuarial and accountancy professions, and data or business analysis; supports the draft."
+  },
+  "statistical-science-international-programme-msci": {
+   "mix": {
+    "data_sci": 0.22,
+    "statistician": 0.2,
+    "actuary": 0.12,
+    "quant": 0.1,
+    "fin_an": 0.1,
+    "data_an": 0.1,
+    "consultant": 0.06,
+    "risk": 0.05,
+    "swe": 0.05
+   },
+   "changed": false,
+   "note": "Careers names the financial sector, technology companies, actuarial and accountancy professions, and data or business analysis; supports the draft."
+  },
+  "statistics-bsc": {
+   "mix": {
+    "data_sci": 0.22,
+    "statistician": 0.2,
+    "actuary": 0.12,
+    "quant": 0.1,
+    "fin_an": 0.1,
+    "data_an": 0.1,
+    "consultant": 0.06,
+    "risk": 0.05,
+    "swe": 0.05
+   },
+   "changed": false,
+   "note": "Careers names the financial sector, technology companies, actuarial and accountancy professions, and data or business analysis; supports the draft."
+  },
+  "statistics-and-management-business-bsc": {
+   "mix": {
+    "consultant": 0.15,
+    "data_sci": 0.15,
+    "statistician": 0.13,
+    "fin_an": 0.11,
+    "data_an": 0.09,
+    "actuary": 0.08,
+    "quant": 0.07,
+    "marketing": 0.05,
+    "bizdev": 0.05,
+    "product_mgr": 0.05,
+    "risk": 0.04,
+    "swe": 0.03
+   },
+   "changed": false,
+   "note": "Careers names finance, technology, actuarial and accountancy professions and business analysis; page targets business and management careers."
+  },
+  "statistics-economics-and-finance-bsc": {
+   "mix": {
+    "fin_an": 0.21,
+    "data_sci": 0.13,
+    "statistician": 0.11,
+    "consultant": 0.11,
+    "data_an": 0.1,
+    "quant": 0.08,
+    "actuary": 0.07,
+    "risk": 0.06,
+    "accountant": 0.05,
+    "economist": 0.05,
+    "swe": 0.03
+   },
+   "changed": false,
+   "note": "Careers names the financial sector, technology companies, actuarial and accountancy professions, and data or business analysis; supports the draft."
+  },
+  "statistics-economics-and-language-bsc": {
+   "mix": {
+    "fin_an": 0.22,
+    "data_sci": 0.14,
+    "consultant": 0.12,
+    "statistician": 0.11,
+    "data_an": 0.1,
+    "quant": 0.08,
+    "actuary": 0.07,
+    "risk": 0.06,
+    "accountant": 0.05,
+    "economist": 0.05
+   },
+   "changed": false,
+   "note": "Careers names the financial sector, technology companies, actuarial and accountancy professions, and data or business analysis; supports the draft."
+  }
+ },
+ "missing": [
+  "Quantum engineer / quantum computing scientist — Quantum Technologies MSc"
+ ]
+}

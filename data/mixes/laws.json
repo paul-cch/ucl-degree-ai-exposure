@@ -1,0 +1,119 @@
+{
+    "programmes": {
+        "law-mphil-phd": {
+            "mix": {
+                "lect_law": 0.5,
+                "solicitor": 0.17,
+                "policy": 0.08,
+                "civil_servant": 0.06,
+                "barrister": 0.05,
+                "ngo": 0.05,
+                "social_res": 0.05,
+                "regulatory": 0.04
+            },
+            "changed": true,
+            "note": "Careers section puts academic posts first, with 2025 graduates taking university positions worldwide; others enter legal practice, government, NGOs and international organisations."
+        },
+        "law-llm": {
+            "mix": {
+                "solicitor": 0.5,
+                "paralegal": 0.08,
+                "consultant": 0.08,
+                "barrister": 0.07,
+                "tax_adviser": 0.05,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "fin_an": 0.04,
+                "policy": 0.04,
+                "ngo": 0.04
+            },
+            "changed": true,
+            "note": "Recent employers are major law firms, the Big Four firms (tax and advisory roles) and the Ministry of Justice; page also names investment banks, charities and government."
+        },
+        "law-and-finance-msc": {
+            "mix": {
+                "solicitor": 0.35,
+                "fin_an": 0.25,
+                "regulatory": 0.12,
+                "risk": 0.08,
+                "consultant": 0.08,
+                "barrister": 0.04,
+                "fin_mgr": 0.04,
+                "accountant": 0.04
+            },
+            "changed": false,
+            "note": "Page prepares graduates for roles in law, finance, consultancy and regulation, with deal simulations and placements; this matches the draft."
+        },
+        "law-llb": {
+            "mix": {
+                "solicitor": 0.58,
+                "barrister": 0.1,
+                "paralegal": 0.08,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "consultant": 0.05,
+                "fin_an": 0.05,
+                "policy": 0.04
+            },
+            "changed": false,
+            "note": "Page says many graduates train as solicitors or barristers, with others entering financial services, policy, government and charities; this matches the draft."
+        },
+        "law-french-law-llb": {
+            "mix": {
+                "solicitor": 0.58,
+                "barrister": 0.1,
+                "paralegal": 0.08,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "consultant": 0.05,
+                "fin_an": 0.05,
+                "policy": 0.04
+            },
+            "changed": false,
+            "note": "Page says many graduates train as solicitors or barristers, with others entering financial services, policy, government and charities; this matches the draft."
+        },
+        "law-german-law-llb": {
+            "mix": {
+                "solicitor": 0.58,
+                "barrister": 0.1,
+                "paralegal": 0.08,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "consultant": 0.05,
+                "fin_an": 0.05,
+                "policy": 0.04
+            },
+            "changed": false,
+            "note": "Page says many graduates train as solicitors or barristers, with others entering financial services, policy, government and charities; this matches the draft."
+        },
+        "law-hispanic-law-llb": {
+            "mix": {
+                "solicitor": 0.58,
+                "barrister": 0.1,
+                "paralegal": 0.08,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "consultant": 0.05,
+                "fin_an": 0.05,
+                "policy": 0.04
+            },
+            "changed": false,
+            "note": "Page says many graduates train as solicitors or barristers, with others entering financial services, policy, government and charities; this matches the draft."
+        },
+        "bachelor-laws-ucl-and-bachelor-laws-hku-llb": {
+            "mix": {
+                "solicitor": 0.58,
+                "barrister": 0.1,
+                "paralegal": 0.08,
+                "regulatory": 0.05,
+                "civil_servant": 0.05,
+                "consultant": 0.05,
+                "fin_an": 0.05,
+                "policy": 0.04
+            },
+            "changed": false,
+            "note": "Page says many graduates train as solicitors or barristers in London or Hong Kong, with others entering government and industry; this matches the draft."
+        }
+    },
+    "missing": []
+}

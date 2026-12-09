@@ -1,0 +1,694 @@
+{
+ "programmes": {
+  "architectural-design-mphil-phd": {
+   "mix": {
+    "architect": 0.57,
+    "lect_arch": 0.22,
+    "policy": 0.07,
+    "arch_tech": 0.05,
+    "design": 0.03,
+    "planner": 0.03,
+    "construction_pm": 0.03
+   },
+   "changed": false,
+   "note": "Design-led doctorate; page lists academia, government and architectural, engineering and media companies as destinations, which fits the draft."
+  },
+  "architectural-practice-mphil-phd": {
+   "mix": {
+    "architect": 0.7,
+    "lect_arch": 0.12,
+    "arch_tech": 0.05,
+    "construction_pm": 0.04,
+    "planner": 0.03,
+    "design": 0.03,
+    "policy": 0.03
+   },
+   "changed": true,
+   "note": "Page says candidates are already employed in architectural practice and research their own built projects; some later take academic roles."
+  },
+  "architectural-space-and-computation-mphil-phd": {
+   "mix": {
+    "lect_arch": 0.28,
+    "architect": 0.22,
+    "planner": 0.12,
+    "data_sci": 0.08,
+    "swe": 0.07,
+    "arch_tech": 0.07,
+    "consultant": 0.05,
+    "policy": 0.05,
+    "ux": 0.03,
+    "gis": 0.03
+   },
+   "changed": true,
+   "note": "Two streams: space syntax analysis of buildings and cities, and computational design with AI; destinations include academia, government and practice."
+  },
+  "architectural-and-urban-history-and-theory-mphil-phd": {
+   "mix": {
+    "lect_arch": 0.25,
+    "historian": 0.25,
+    "policy": 0.1,
+    "architect": 0.08,
+    "conservator": 0.07,
+    "museum": 0.05,
+    "project_officer": 0.06,
+    "editor": 0.04,
+    "planner": 0.04,
+    "journalist": 0.03,
+    "teacher": 0.03
+   },
+   "changed": false,
+   "note": "Archival and fieldwork research in architectural history; page lists academia, government, policy and media, which fits the draft."
+  },
+  "architecture-and-digital-theory-mphil-phd": {
+   "mix": {
+    "lect_arch": 0.34,
+    "architect": 0.22,
+    "historian": 0.08,
+    "policy": 0.07,
+    "design": 0.06,
+    "arch_tech": 0.06,
+    "ux": 0.05,
+    "editor": 0.04,
+    "swe": 0.04,
+    "artist": 0.04
+   },
+   "changed": true,
+   "note": "A written thesis on the history and theory of computational design, aimed at research careers; destinations listed are academia, government, policy and media."
+  },
+  "architectural-computation-msc": {
+   "mix": {
+    "architect": 0.34,
+    "arch_tech": 0.22,
+    "swe": 0.1,
+    "design": 0.06,
+    "ux": 0.06,
+    "lect_arch": 0.06,
+    "founder": 0.04,
+    "data_sci": 0.04,
+    "animator": 0.04,
+    "civil": 0.04
+   },
+   "changed": true,
+   "note": "Careers section says most graduates join architectural and engineering practices in design teams or specialist modelling groups; others enter digital design, research or start-ups."
+  },
+  "architectural-design-march": {
+   "mix": {
+    "architect": 0.55,
+    "arch_tech": 0.13,
+    "lect_arch": 0.07,
+    "design": 0.06,
+    "ux": 0.04,
+    "animator": 0.04,
+    "swe": 0.04,
+    "exhibit": 0.04,
+    "robotics": 0.03
+   },
+   "changed": true,
+   "note": "Graduates join architectural practices such as Foster and Zaha Hadid, technology companies and research institutions; a growing number continue to doctorates and academia."
+  },
+  "architectural-history-ma": {
+   "mix": {
+    "architect": 0.15,
+    "historian": 0.12,
+    "conservator": 0.12,
+    "museum": 0.1,
+    "editor": 0.08,
+    "planner": 0.08,
+    "lect_arch": 0.08,
+    "journalist": 0.06,
+    "policy": 0.06,
+    "arts_mgr": 0.06,
+    "teacher": 0.05,
+    "project_officer": 0.04
+   },
+   "changed": true,
+   "note": "Careers section names academic research and teaching, visual arts, publishing, curatorship, heritage, design and architecture."
+  },
+  "architecture-march": {
+   "mix": {
+    "architect": 0.74,
+    "arch_tech": 0.07,
+    "design": 0.04,
+    "exhibit": 0.04,
+    "construction_pm": 0.04,
+    "urban_designer": 0.04,
+    "film": 0.03
+   },
+   "changed": true,
+   "note": "ARB/RIBA Part 2 professional course; graduates go to leading practices or start their own, with some in exhibitions, urban design and film."
+  },
+  "architecture-and-historic-urban-environments-ma": {
+   "mix": {
+    "architect": 0.34,
+    "planner": 0.14,
+    "conservator": 0.1,
+    "historian": 0.08,
+    "policy": 0.08,
+    "arts_mgr": 0.06,
+    "arch_tech": 0.05,
+    "lect_arch": 0.05,
+    "ngo": 0.04,
+    "project_officer": 0.03,
+    "museum": 0.03
+   },
+   "changed": true,
+   "note": "Graduates typically join built environment practices such as Foster and Haworth Tompkins, or policymaking and heritage management at bodies like Public Practice and UNESCO."
+  },
+  "bio-integrated-design-march": {
+   "mix": {
+    "architect": 0.34,
+    "design": 0.15,
+    "landscape": 0.09,
+    "materials_sci": 0.08,
+    "arch_tech": 0.07,
+    "lect_arch": 0.07,
+    "rnd_mgr": 0.06,
+    "env_sci": 0.05,
+    "biologist": 0.05,
+    "artist": 0.04
+   },
+   "changed": true,
+   "note": "Taught with Biochemical Engineering using lab work and living materials; graduates join architecture and landscape offices, biodesign and product firms, or research and development."
+  },
+  "cinematic-and-videogame-architecture-march": {
+   "mix": {
+    "architect": 0.24,
+    "animator": 0.17,
+    "film": 0.13,
+    "game_designer": 0.12,
+    "arch_tech": 0.08,
+    "exhibit": 0.08,
+    "design": 0.06,
+    "artist": 0.05,
+    "lect_arch": 0.04,
+    "swe": 0.03
+   },
+   "changed": true,
+   "note": "Graduates named at Foster + Partners' visualisation and film team, Aardman animation and Legoland; others found design studios or win film festival awards."
+  },
+  "design-manufacture-march": {
+   "mix": {
+    "architect": 0.26,
+    "arch_tech": 0.14,
+    "design": 0.14,
+    "industrial": 0.1,
+    "robotics": 0.08,
+    "mech": 0.06,
+    "construction_pm": 0.06,
+    "materials_eng": 0.05,
+    "lect_arch": 0.05,
+    "founder": 0.03,
+    "consultant": 0.03
+   },
+   "changed": true,
+   "note": "Graduates enter architectural and design practices specialising in digital construction, or manufacturing, robotics and fabrication companies; some join construction-tech start-ups or research."
+  },
+  "design-performance-and-interaction-march": {
+   "mix": {
+    "exhibit": 0.18,
+    "game_designer": 0.16,
+    "architect": 0.14,
+    "artist": 0.13,
+    "ux": 0.1,
+    "design": 0.08,
+    "animator": 0.06,
+    "sound": 0.04,
+    "producer": 0.04,
+    "lect_arch": 0.04,
+    "swe": 0.03
+   },
+   "changed": true,
+   "note": "Page points to careers in physical and virtual interaction design, interactive architecture, performance spaces and performative events, with festivals and exhibitions as showcases."
+  },
+  "landscape-architecture-ma": {
+   "mix": {
+    "landscape": 0.65,
+    "planner": 0.12,
+    "env_sci": 0.08,
+    "architect": 0.05,
+    "conservation": 0.05,
+    "design": 0.05
+   },
+   "changed": false,
+   "note": "Accredited route to Chartered Landscape Architect; many graduates join landscape architecture firms, others environmental design, landscape management and policy."
+  },
+  "situated-practice-ma": {
+   "mix": {
+    "artist": 0.32,
+    "architect": 0.18,
+    "museum": 0.12,
+    "exhibit": 0.1,
+    "design": 0.06,
+    "author": 0.05,
+    "lect_art": 0.05,
+    "graphic": 0.04,
+    "teacher": 0.04,
+    "project_officer": 0.04
+   },
+   "changed": true,
+   "note": "Hybrid practice between art, design, architecture and curatorial work, producing installations and site writing; careers text is generic, with doctoral research mentioned."
+  },
+  "space-syntax-architecture-and-cities-msc": {
+   "mix": {
+    "planner": 0.18,
+    "architect": 0.16,
+    "urban_designer": 0.16,
+    "lect_arch": 0.1,
+    "gis": 0.1,
+    "policy": 0.08,
+    "consultant": 0.06,
+    "data_an": 0.06,
+    "transport_eng": 0.04,
+    "civil_servant": 0.03,
+    "ngo": 0.03
+   },
+   "changed": true,
+   "note": "Many graduates enter architecture and urban design firms; others work in planning and policy; a significant number take PhDs and teaching roles."
+  },
+  "urban-design-march": {
+   "mix": {
+    "urban_designer": 0.34,
+    "architect": 0.24,
+    "planner": 0.1,
+    "surveyor": 0.06,
+    "policy": 0.06,
+    "construction_pm": 0.05,
+    "arch_tech": 0.05,
+    "consultant": 0.04,
+    "transport_eng": 0.03,
+    "civil_servant": 0.03
+   },
+   "changed": true,
+   "note": "Design-led urbanism course; recent graduates went to design agencies, architectural practices and further research."
+  },
+  "architectural-and-interdisciplinary-studies-bsc": {
+   "mix": {
+    "architect": 0.18,
+    "planner": 0.16,
+    "project_officer": 0.12,
+    "museum": 0.09,
+    "surveyor": 0.08,
+    "arch_tech": 0.07,
+    "exhibit": 0.06,
+    "civil_servant": 0.06,
+    "marketing": 0.06,
+    "construction_pm": 0.05,
+    "artist": 0.04,
+    "archivist": 0.03
+   },
+   "changed": true,
+   "note": "Not a professional architecture route; graduates work in built environment, property and creative arts, including curating, archives, planning and project management."
+  },
+  "architecture-bsc": {
+   "mix": {
+    "architect": 0.62,
+    "arch_tech": 0.08,
+    "design": 0.05,
+    "planner": 0.05,
+    "construction_pm": 0.05,
+    "landscape": 0.03,
+    "graphic": 0.03,
+    "exhibit": 0.03,
+    "animator": 0.03,
+    "ux": 0.03
+   },
+   "changed": false,
+   "note": "ARB/RIBA Part 1 degree; graduates typically take a year in an architect's office, then a Part 2 course to qualify."
+  },
+  "engineering-and-architectural-design-meng": {
+   "mix": {
+    "architect": 0.28,
+    "civil": 0.27,
+    "bldg_services": 0.12,
+    "construction_pm": 0.08,
+    "energy_eng": 0.07,
+    "env_eng": 0.06,
+    "arch_tech": 0.06,
+    "consultant": 0.06
+   },
+   "changed": true,
+   "note": "Accredited for architecture, civil and building services engineering; early graduate data shows 38% in engineering and 28% in architecture."
+  },
+  "environmental-design-and-engineering-mphil-phd": {
+   "mix": {
+    "energy_eng": 0.32,
+    "lect_eng": 0.21,
+    "env_eng": 0.08,
+    "rnd_mgr": 0.07,
+    "mech": 0.06,
+    "consultant": 0.06,
+    "architect": 0.05,
+    "data_sci": 0.04,
+    "arch_tech": 0.04,
+    "construction_pm": 0.04,
+    "env_sci": 0.03
+   },
+   "changed": false,
+   "note": "Building energy and environment research; alumni go into academic research, government and policy bodies, consultancies and industry, as in the draft."
+  },
+  "sustainable-heritage-mphil-phd": {
+   "mix": {
+    "lect_anth": 0.24,
+    "conservator": 0.2,
+    "museum": 0.14,
+    "historian": 0.1,
+    "policy": 0.09,
+    "project_officer": 0.06,
+    "archivist": 0.05,
+    "chemist": 0.04,
+    "data_sci": 0.04,
+    "planner": 0.04
+   },
+   "changed": true,
+   "note": "Graduate employers named include conservation institutes, museums, archives, English Heritage and universities; research spans heritage science, management and policy."
+  },
+  "sustainable-resources-mphil-phd": {
+   "mix": {
+    "lect_env": 0.22,
+    "policy": 0.2,
+    "economist": 0.18,
+    "env_sci": 0.1,
+    "lect_econ": 0.08,
+    "consultant": 0.07,
+    "energy_eng": 0.05,
+    "civil_servant": 0.04,
+    "data_sci": 0.03,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Graduates named at the European Commission, OECD, IEA and World Bank, in government, universities and research institutes; research is economics and policy led."
+  },
+  "ucl-energy-institute-mphil-phd": {
+   "mix": {
+    "lect_env": 0.24,
+    "energy_eng": 0.22,
+    "policy": 0.14,
+    "consultant": 0.09,
+    "data_sci": 0.07,
+    "economist": 0.06,
+    "civil_servant": 0.05,
+    "rnd_mgr": 0.05,
+    "env_sci": 0.04,
+    "elec_eng": 0.04
+   },
+   "changed": true,
+   "note": "Multidisciplinary energy research across policy, economics and engineering; alumni go into academia, industry, public sector and consultancies, with the regulator Ofgem named."
+  },
+  "built-environment-environmental-design-and-engineering-msc": {
+   "mix": {
+    "energy_eng": 0.24,
+    "architect": 0.18,
+    "bldg_services": 0.18,
+    "env_eng": 0.12,
+    "env_sci": 0.08,
+    "arch_tech": 0.06,
+    "consultant": 0.05,
+    "construction_pm": 0.05,
+    "lect_eng": 0.04
+   },
+   "changed": true,
+   "note": "Graduates typically move into architecture, low-carbon design consultancy or building services engineering, at firms such as Arup, Hoare Lea and Foster."
+  },
+  "built-environment-sustainable-heritage-data-science-msc": {
+   "mix": {
+    "data_sci": 0.3,
+    "data_an": 0.16,
+    "swe": 0.12,
+    "museum": 0.08,
+    "ml_eng": 0.06,
+    "conservator": 0.05,
+    "archivist": 0.05,
+    "fin_an": 0.05,
+    "project_officer": 0.05,
+    "consultant": 0.04,
+    "statistician": 0.04
+   },
+   "changed": true,
+   "note": "Page says graduates are placed to work as data scientists; named roles include data science lead, software engineer and financial modeller, plus the V&A."
+  },
+  "built-environment-sustainable-heritage-heritage-management-msc": {
+   "mix": {
+    "arts_mgr": 0.2,
+    "museum": 0.16,
+    "conservator": 0.14,
+    "planner": 0.1,
+    "policy": 0.08,
+    "project_officer": 0.06,
+    "historian": 0.06,
+    "archivist": 0.05,
+    "ngo": 0.05,
+    "construction_pm": 0.05,
+    "consultant": 0.05
+   },
+   "changed": true,
+   "note": "Graduates direct projects in museums, archives and historic building organisations such as the National Trust and Historic England, or join firms like Arup."
+  },
+  "built-environment-sustainable-heritage-heritage-science-msc": {
+   "mix": {
+    "conservator": 0.34,
+    "museum": 0.14,
+    "chemist": 0.1,
+    "materials_sci": 0.08,
+    "lect_anth": 0.07,
+    "project_officer": 0.07,
+    "archaeologist": 0.06,
+    "lab_tech": 0.05,
+    "env_sci": 0.05,
+    "archivist": 0.04
+   },
+   "changed": true,
+   "note": "Lab-based scientific study of heritage materials; graduates apply heritage science at the British Museum and Historic England, and others go on to PhDs."
+  },
+  "business-and-sustainability-msc": {
+   "mix": {
+    "policy": 0.17,
+    "sustainability": 0.16,
+    "consultant": 0.14,
+    "marketing": 0.08,
+    "bizdev": 0.08,
+    "product_mgr": 0.07,
+    "ngo": 0.07,
+    "fin_an": 0.06,
+    "civil_servant": 0.06,
+    "founder": 0.04,
+    "economist": 0.04,
+    "env_sci": 0.03
+   },
+   "changed": true,
+   "note": "Alumni work in sustainability and industry consultancies, financial services, energy firms, intergovernmental agencies, non-profits and government."
+  },
+  "economics-and-policy-energy-and-environment-msc": {
+   "mix": {
+    "policy": 0.2,
+    "consultant": 0.2,
+    "economist": 0.15,
+    "fin_an": 0.11,
+    "civil_servant": 0.08,
+    "data_an": 0.08,
+    "env_sci": 0.07,
+    "ngo": 0.04,
+    "energy_eng": 0.04,
+    "lect_econ": 0.03
+   },
+   "changed": true,
+   "note": "Economics and policy course; alumni named at the IEA, OECD, Ofgem, McKinsey, Deloitte, BlackRock and Aurora Energy Research, and in national governments."
+  },
+  "energy-systems-and-data-analytics-esda-msc": {
+   "mix": {
+    "data_sci": 0.26,
+    "data_an": 0.16,
+    "energy_eng": 0.14,
+    "consultant": 0.09,
+    "policy": 0.09,
+    "ml_eng": 0.06,
+    "sustainability": 0.06,
+    "swe": 0.04,
+    "civil_servant": 0.04,
+    "env_sci": 0.03,
+    "lect_env": 0.03
+   },
+   "changed": true,
+   "note": "Typical roles named are energy analyst, data scientist, sustainability consultant and climate policy adviser, at employers such as Octopus Energy, Deloitte and Shell."
+  },
+  "health-wellbeing-and-sustainable-buildings-msc": {
+   "mix": {
+    "env_eng": 0.2,
+    "architect": 0.18,
+    "sustainability": 0.14,
+    "energy_eng": 0.1,
+    "bldg_services": 0.1,
+    "env_sci": 0.06,
+    "public_health": 0.05,
+    "arch_tech": 0.05,
+    "consultant": 0.04,
+    "lect_eng": 0.04,
+    "construction_pm": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work in architectural and engineering companies and specialist sustainable-building consultancies such as Arup and Buro Happold; some start consultancies or take PhDs."
+  },
+  "light-and-lighting-msc": {
+   "mix": {
+    "architect": 0.3,
+    "design": 0.18,
+    "elec_eng": 0.16,
+    "mech": 0.08,
+    "energy_eng": 0.08,
+    "arch_tech": 0.07,
+    "consultant": 0.05,
+    "lect_eng": 0.04,
+    "exhibit": 0.04
+   },
+   "changed": true,
+   "note": "Trains lighting designers; graduates work in lighting design practices, engineering consultancies, architectural offices and luminaire manufacturers. No exact lighting designer category exists."
+  },
+  "smart-buildings-and-digital-engineering-msc": {
+   "mix": {
+    "energy_eng": 0.24,
+    "bldg_services": 0.2,
+    "env_eng": 0.1,
+    "data_sci": 0.08,
+    "consultant": 0.07,
+    "arch_tech": 0.07,
+    "construction_pm": 0.05,
+    "sys_arch": 0.04,
+    "founder": 0.04,
+    "facilities_mgr": 0.04,
+    "sustainability": 0.04,
+    "env_sci": 0.03
+   },
+   "changed": true,
+   "note": "Job titles listed include building services engineer, building energy analyst and digital buildings engineer, at WSP, Arup, Hoare Lea and similar firms."
+  },
+  "smart-energy-and-built-environment-msc": {
+   "mix": {
+    "energy_eng": 0.3,
+    "consultant": 0.12,
+    "policy": 0.12,
+    "data_an": 0.1,
+    "env_sci": 0.09,
+    "civil_servant": 0.08,
+    "data_sci": 0.06,
+    "elec_eng": 0.05,
+    "ngo": 0.04,
+    "env_eng": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work in energy consultancies, the public sector, NGOs and energy start-ups; employers include E.ON, AECOM, the energy department and London boroughs."
+  },
+  "sustainable-resources-economics-policy-and-transitions-msc": {
+   "mix": {
+    "policy": 0.18,
+    "consultant": 0.14,
+    "env_sci": 0.14,
+    "economist": 0.1,
+    "sustainability": 0.1,
+    "civil_servant": 0.07,
+    "bizdev": 0.06,
+    "ngo": 0.06,
+    "fin_an": 0.05,
+    "data_an": 0.05,
+    "lect_env": 0.05
+   },
+   "changed": true,
+   "note": "Named roles include ESG consultant, strategy consultant, environmental economist, environmental scientist and policy officer, at PwC, Natural England, Carbon Trust and government."
+  },
+  "sustainable-built-environments-energy-and-resources-bsc": {
+   "mix": {
+    "energy_eng": 0.18,
+    "sustainability": 0.18,
+    "policy": 0.12,
+    "data_an": 0.09,
+    "env_sci": 0.08,
+    "consultant": 0.08,
+    "env_eng": 0.07,
+    "fin_an": 0.06,
+    "civil_servant": 0.05,
+    "construction_pm": 0.05,
+    "ngo": 0.04
+   },
+   "changed": true,
+   "note": "Job titles listed are sustainability analyst or manager, policy adviser, building and energy modelling consultant, and sustainable finance analyst."
+  },
+  "planning-mphil-phd": {
+   "mix": {
+    "planner": 0.29,
+    "lect_geog": 0.22,
+    "geographer": 0.19,
+    "policy": 0.13,
+    "surveyor": 0.06,
+    "consultant": 0.04,
+    "transport_eng": 0.03,
+    "civil_servant": 0.04
+   },
+   "changed": false,
+   "note": "Graduates go to universities, research institutes, consultancies and government; recent ones became post-doctoral researchers or lecturers, which fits the draft."
+  },
+  "city-planning-mplan": {
+   "mix": {
+    "planner": 0.5,
+    "surveyor": 0.1,
+    "policy": 0.1,
+    "consultant": 0.07,
+    "transport_eng": 0.06,
+    "civil_servant": 0.06,
+    "env_sci": 0.04,
+    "construction_pm": 0.04,
+    "gis": 0.03
+   },
+   "changed": false,
+   "note": "Accredited planning degree; alumni work at the Greater London Authority, London boroughs and consultancies such as Buro Happold, Atkins and Stantec."
+  },
+  "housing-and-city-planning-msc": {
+   "mix": {
+    "planner": 0.36,
+    "surveyor": 0.16,
+    "housing_officer": 0.12,
+    "policy": 0.09,
+    "civil_servant": 0.08,
+    "consultant": 0.06,
+    "construction_pm": 0.06,
+    "architect": 0.04,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Careers named are real estate and development, housing associations and government; employers include Savills, Clarion, Peabody, Pocket Living, Lendlease and Harrow Council."
+  },
+  "infrastructure-planning-appraisal-and-development-msc": {
+   "mix": {
+    "planner": 0.28,
+    "construction_pm": 0.15,
+    "fin_an": 0.13,
+    "consultant": 0.11,
+    "surveyor": 0.1,
+    "policy": 0.08,
+    "qs": 0.05,
+    "economist": 0.04,
+    "transport_eng": 0.03,
+    "civil_servant": 0.03
+   },
+   "changed": false,
+   "note": "Careers span government, infrastructure funds, investment banking, consulting and construction, with employers such as Arcadis, Deloitte and Morgan Sindall, matching the draft."
+  },
+  "international-city-planning-msc": {
+   "mix": {
+    "planner": 0.5,
+    "surveyor": 0.1,
+    "policy": 0.1,
+    "consultant": 0.07,
+    "transport_eng": 0.06,
+    "civil_servant": 0.06,
+    "env_sci": 0.04,
+    "construction_pm": 0.04,
+    "gis": 0.03
+   },
+   "changed": false,
+   "note": "Graduates work in government planning overseas and in the UK, planning consultancies such as Arup and Savills, UN Habitat and NGOs."
+  }
+ },
+ "missing": [
+  "Lighting designer — Light and Lighting MSc",
+  "Heritage scientist — Sustainable Heritage (Heritage Science) MSc; Sustainable Heritage MPhil/PhD",
+  "Computational designer — Architectural Computation MSc"
+ ]
+}

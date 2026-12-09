@@ -1,0 +1,680 @@
+{
+ "programmes": {
+  "synthetic-biology-mres": {
+   "mix": {
+    "biochemist": 0.28,
+    "lect_bio": 0.12,
+    "chem_eng": 0.12,
+    "med_sci": 0.1,
+    "bioinf": 0.07,
+    "lect_eng": 0.06,
+    "consultant": 0.06,
+    "rnd_mgr": 0.05,
+    "lab_tech": 0.05,
+    "regulatory": 0.05,
+    "marketing": 0.04
+   },
+   "changed": true,
+   "note": "Careers says most graduates continue to PhD study; others become R&D scientists, marketing or IT specialists at biotech firms such as Autolus."
+  },
+  "biochemical-engineering-mphil-phd": {
+   "mix": {
+    "biochemist": 0.27,
+    "chem_eng": 0.2,
+    "lect_eng": 0.13,
+    "rnd_mgr": 0.1,
+    "regulatory": 0.06,
+    "med_sci": 0.06,
+    "consultant": 0.06,
+    "industrial": 0.04,
+    "bizdev": 0.04,
+    "fin_an": 0.04
+   },
+   "changed": true,
+   "note": "Careers says most doctoral graduates enter industry as scientists, process engineers, R&D specialists and commercial analysts; others take postdoctoral posts."
+  },
+  "biochemical-engineering-msc": {
+   "mix": {
+    "chem_eng": 0.26,
+    "biochemist": 0.17,
+    "consultant": 0.1,
+    "regulatory": 0.08,
+    "med_sci": 0.08,
+    "data_an": 0.07,
+    "industrial": 0.06,
+    "fin_an": 0.05,
+    "bizdev": 0.05,
+    "rnd_mgr": 0.04,
+    "product_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Careers names process engineers, scientists, management consultants, business analysts and data analysts in biopharma manufacturing, R&D, finance and consultancy."
+  },
+  "manufacture-and-commercialisation-stem-cell-and-gene-therapies-msc": {
+   "mix": {
+    "med_sci": 0.22,
+    "biochemist": 0.13,
+    "regulatory": 0.12,
+    "chem_eng": 0.1,
+    "consultant": 0.1,
+    "clin_res": 0.08,
+    "bizdev": 0.07,
+    "marketing": 0.05,
+    "fin_an": 0.05,
+    "lab_tech": 0.04,
+    "rnd_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Careers names scientists, management consultants, business analysts and marketing professionals in cell and gene therapy manufacturing and R&D; teaching is lab and regulatory focused."
+  },
+  "biochemical-engineering-beng": {
+   "mix": {
+    "chem_eng": 0.24,
+    "biochemist": 0.13,
+    "med_sci": 0.1,
+    "consultant": 0.1,
+    "swe": 0.08,
+    "fin_an": 0.08,
+    "regulatory": 0.07,
+    "industrial": 0.06,
+    "bizdev": 0.05,
+    "rnd_mgr": 0.03,
+    "product_mgr": 0.03,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "Careers names biochemists, biomedical scientists, management consultants, software developers, engineers and financial analysts; the degree is IChemE accredited."
+  },
+  "bioprocessing-new-medicines-business-and-management-bsc": {
+   "mix": {
+    "consultant": 0.17,
+    "chem_eng": 0.15,
+    "fin_an": 0.1,
+    "bizdev": 0.09,
+    "biochemist": 0.08,
+    "product_mgr": 0.08,
+    "regulatory": 0.07,
+    "med_sci": 0.07,
+    "swe": 0.06,
+    "marketing": 0.05,
+    "industrial": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": true,
+   "note": "Careers names biochemists, biomedical scientists, management consultants, software developers and financial analysts; modules mix bioprocessing with management and accounting."
+  },
+  "chemical-engineering-mphil-phd": {
+   "mix": {
+    "chem_eng": 0.42,
+    "lect_eng": 0.21,
+    "rnd_mgr": 0.07,
+    "energy_eng": 0.06,
+    "consultant": 0.06,
+    "fin_an": 0.05,
+    "industrial": 0.04,
+    "env_eng": 0.03,
+    "data_an": 0.03,
+    "eng_mgr": 0.03
+   },
+   "changed": false,
+   "note": "Careers names Shell, Petrofac, Procter and Gamble and banks, with many graduates in academic posts, which matches the draft."
+  },
+  "digital-manufacturing-advanced-materials-msc": {
+   "mix": {
+    "materials_sci": 0.17,
+    "materials_eng": 0.16,
+    "chem_eng": 0.16,
+    "data_sci": 0.11,
+    "industrial": 0.09,
+    "chemist": 0.08,
+    "consultant": 0.07,
+    "rnd_mgr": 0.05,
+    "energy_eng": 0.04,
+    "fin_an": 0.04,
+    "robotics": 0.03
+   },
+   "changed": true,
+   "note": "New programme with no destination data; teaching covers Python, automation, robotic platforms and machine learning for materials R&D and manufacturing."
+  },
+  "global-management-natural-resources-msc": {
+   "mix": {
+    "consultant": 0.22,
+    "fin_an": 0.11,
+    "geosci": 0.09,
+    "energy_eng": 0.09,
+    "policy": 0.08,
+    "mining": 0.07,
+    "chem_eng": 0.06,
+    "product_mgr": 0.06,
+    "civil_servant": 0.06,
+    "sustainability": 0.06,
+    "env_sci": 0.05,
+    "bizdev": 0.05
+   },
+   "changed": true,
+   "note": "Careers names EY, Xodus Group, Goldman Sachs and UK Government; course covers resource extraction, governance and sustainability for managerial roles in the sector."
+  },
+  "nature-inspired-engineering-msc": {
+   "mix": {
+    "chem_eng": 0.4,
+    "energy_eng": 0.1,
+    "consultant": 0.1,
+    "fin_an": 0.08,
+    "industrial": 0.07,
+    "env_eng": 0.05,
+    "data_an": 0.05,
+    "eng_mgr": 0.05,
+    "regulatory": 0.04,
+    "supply": 0.03,
+    "materials_eng": 0.03
+   },
+   "changed": false,
+   "note": "New programme with no destination data; the page gives only general chemical engineering destinations in manufacturing, energy and pharmaceuticals."
+  },
+  "sustainable-chemical-process-engineering-msc": {
+   "mix": {
+    "chem_eng": 0.4,
+    "energy_eng": 0.1,
+    "consultant": 0.1,
+    "fin_an": 0.08,
+    "industrial": 0.07,
+    "env_eng": 0.05,
+    "data_an": 0.05,
+    "eng_mgr": 0.05,
+    "regulatory": 0.04,
+    "supply": 0.03,
+    "materials_eng": 0.03
+   },
+   "changed": false,
+   "note": "Careers names Amec, BP, Shell, National Grid and the Health and Safety Executive, and says graduates become process engineers."
+  },
+  "chemical-engineering-beng": {
+   "mix": {
+    "chem_eng": 0.24,
+    "fin_an": 0.14,
+    "consultant": 0.1,
+    "accountant": 0.08,
+    "data_an": 0.08,
+    "swe": 0.08,
+    "industrial": 0.07,
+    "energy_eng": 0.06,
+    "eng_mgr": 0.04,
+    "risk": 0.04,
+    "env_eng": 0.04,
+    "materials_eng": 0.03
+   },
+   "changed": true,
+   "note": "Careers gives sectors: accountancy and finance 28%, manufacturing 16%, IT 12%, engineering 12%, consultancy 8%; roles include process engineers, consultants, data analysts, software developers."
+  },
+  "urban-sustainability-and-resilience-mres": {
+   "mix": {
+    "civil": 0.24,
+    "planner": 0.16,
+    "sustainability": 0.1,
+    "env_sci": 0.08,
+    "consultant": 0.08,
+    "policy": 0.08,
+    "construction_pm": 0.05,
+    "lect_eng": 0.05,
+    "water": 0.04,
+    "transport_eng": 0.04,
+    "lect_geog": 0.04,
+    "lect_env": 0.04
+   },
+   "changed": true,
+   "note": "Careers names engineering consultancies, construction firms, utilities, government and NGOs such as Arup, AECOM, Network Rail and WaterAid, plus PhD study."
+  },
+  "civil-environmental-and-geomatic-engineering-mphil-phd": {
+   "mix": {
+    "lect_eng": 0.33,
+    "civil": 0.32,
+    "founder": 0.09,
+    "policy": 0.07,
+    "consultant": 0.05,
+    "env_eng": 0.04,
+    "rnd_mgr": 0.04,
+    "water": 0.03,
+    "transport_eng": 0.03
+   },
+   "changed": true,
+   "note": "Careers says 35% take postdoctoral or lecturing posts and 12.5% become entrepreneurs; engineering consultancies and government policy bodies are popular."
+  },
+  "engineering-sciences-phd": {
+   "mix": {
+    "lect_eng": 0.5,
+    "civil": 0.1,
+    "mech": 0.09,
+    "rnd_mgr": 0.08,
+    "electronics": 0.07,
+    "consultant": 0.06,
+    "swe": 0.06,
+    "fin_an": 0.04
+   },
+   "changed": true,
+   "note": "Careers says 69% of UC Chile graduates of this PhD work in academia and 26% in industry as consultants, researchers and developers."
+  },
+  "finance-and-technology-mphil-phd": {
+   "mix": {
+    "lect_bus": 0.21,
+    "economist": 0.19,
+    "fin_an": 0.12,
+    "swe": 0.1,
+    "rnd_mgr": 0.07,
+    "data_sci": 0.07,
+    "product_mgr": 0.06,
+    "consultant": 0.06,
+    "risk": 0.05,
+    "quant": 0.04,
+    "founder": 0.03
+   },
+   "changed": false,
+   "note": "Careers names banks, mutual and pension funds, governments, central banks and advisory organisations in general terms, which fits the draft."
+  },
+  "banking-and-digital-finance-msc": {
+   "mix": {
+    "fin_an": 0.28,
+    "consultant": 0.11,
+    "swe": 0.1,
+    "data_sci": 0.1,
+    "risk": 0.09,
+    "quant": 0.08,
+    "product_mgr": 0.08,
+    "accountant": 0.05,
+    "founder": 0.04,
+    "data_an": 0.04,
+    "regulatory": 0.03
+   },
+   "changed": true,
+   "note": "Careers names PwC, Credit Agricole, China Construction Bank and British Land; modules cover banking, corporate finance, asset pricing, machine learning and blockchain."
+  },
+  "civil-engineering-msc": {
+   "mix": {
+    "civil": 0.45,
+    "construction_pm": 0.1,
+    "env_eng": 0.07,
+    "consultant": 0.07,
+    "water": 0.06,
+    "fin_an": 0.06,
+    "transport_eng": 0.05,
+    "eng_mgr": 0.05,
+    "qs": 0.03,
+    "product_mgr": 0.03,
+    "energy_eng": 0.03
+   },
+   "changed": false,
+   "note": "Careers names Arup, Mace, Network Rail, Transport for London and WaterAid, and graduates preparing to become Chartered Engineers."
+  },
+  "civil-engineering-fluids-msc": {
+   "mix": {
+    "civil": 0.4,
+    "water": 0.19,
+    "env_eng": 0.09,
+    "construction_pm": 0.08,
+    "consultant": 0.07,
+    "eng_mgr": 0.05,
+    "fin_an": 0.04,
+    "energy_eng": 0.04,
+    "transport_eng": 0.04
+   },
+   "changed": true,
+   "note": "Fluids route of the accredited civil engineering MSc, so water engineering is weighted up; careers names Arup, Mace, Network Rail and WaterAid."
+  },
+  "civil-engineering-infrastructure-planning-msc": {
+   "mix": {
+    "civil": 0.36,
+    "construction_pm": 0.13,
+    "transport_eng": 0.1,
+    "planner": 0.08,
+    "consultant": 0.08,
+    "env_eng": 0.05,
+    "eng_mgr": 0.05,
+    "fin_an": 0.04,
+    "water": 0.04,
+    "policy": 0.04,
+    "qs": 0.03
+   },
+   "changed": true,
+   "note": "Infrastructure Planning route of the accredited civil engineering MSc, so planning and project roles are weighted up; careers names Arup, Mace, Network Rail, TfL."
+  },
+  "civil-engineering-integrated-design-msc": {
+   "mix": {
+    "civil": 0.45,
+    "construction_pm": 0.1,
+    "env_eng": 0.07,
+    "consultant": 0.07,
+    "water": 0.06,
+    "fin_an": 0.06,
+    "transport_eng": 0.05,
+    "eng_mgr": 0.05,
+    "qs": 0.03,
+    "product_mgr": 0.03,
+    "energy_eng": 0.03
+   },
+   "changed": false,
+   "note": "Careers names Arup, Mace, Network Rail, TfL and WaterAid, and graduates preparing to become Chartered Engineers."
+  },
+  "civil-engineering-transport-msc": {
+   "mix": {
+    "transport_eng": 0.32,
+    "civil": 0.27,
+    "planner": 0.1,
+    "consultant": 0.1,
+    "data_sci": 0.07,
+    "construction_pm": 0.05,
+    "policy": 0.03,
+    "supply": 0.03,
+    "env_eng": 0.03
+   },
+   "changed": false,
+   "note": "Transport route of the accredited civil engineering MSc; careers names Arup, Mace, Network Rail and Transport for London."
+  },
+  "earthquake-engineering-disaster-management-msc": {
+   "mix": {
+    "civil": 0.36,
+    "emergency": 0.12,
+    "consultant": 0.08,
+    "construction_pm": 0.08,
+    "cat_model": 0.08,
+    "ngo": 0.05,
+    "policy": 0.05,
+    "env_eng": 0.05,
+    "eng_mgr": 0.04,
+    "fin_an": 0.03,
+    "water": 0.03,
+    "transport_eng": 0.03
+   },
+   "changed": true,
+   "note": "Careers names engineering roles at AECOM and Skanska, government and NGOs; course adds risk modelling, catastrophe management and disaster response to structural engineering."
+  },
+  "engineering-international-development-msc": {
+   "mix": {
+    "civil": 0.26,
+    "ngo": 0.16,
+    "policy": 0.1,
+    "planner": 0.09,
+    "consultant": 0.09,
+    "construction_pm": 0.06,
+    "pol_sci": 0.05,
+    "civil_servant": 0.05,
+    "social_res": 0.04,
+    "env_eng": 0.04,
+    "water": 0.03,
+    "fin_an": 0.03
+   },
+   "changed": false,
+   "note": "Page says graduates work in international development agencies, engineering consultancies, NGOs and government, naming Arup, Mace and WaterAid."
+  },
+  "environmental-systems-engineering-msc": {
+   "mix": {
+    "env_eng": 0.24,
+    "water": 0.13,
+    "energy_eng": 0.12,
+    "civil": 0.12,
+    "consultant": 0.11,
+    "env_sci": 0.1,
+    "policy": 0.06,
+    "construction_pm": 0.05,
+    "climate": 0.04,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Page prepares graduates for environmental engineering careers; topics are urban water, waste, energy systems and decarbonisation. Employers include EDF Energy, Jacobs and Thames Tideway."
+  },
+  "geospatial-sciences-msc": {
+   "mix": {
+    "gis": 0.35,
+    "land_surveyor": 0.25,
+    "data_sci": 0.1,
+    "swe": 0.1,
+    "civil": 0.08,
+    "arch_tech": 0.06,
+    "consultant": 0.06
+   },
+   "changed": false,
+   "note": "Careers names GIS/BIM professional, data scientist, geospatial software developer and consultant; course covers spatial data acquisition and surveying techniques."
+  },
+  "geospatial-sciences-building-information-modelling-and-surveying-msc": {
+   "mix": {
+    "arch_tech": 0.24,
+    "land_surveyor": 0.24,
+    "gis": 0.2,
+    "data_sci": 0.08,
+    "swe": 0.08,
+    "civil": 0.08,
+    "consultant": 0.08
+   },
+   "changed": true,
+   "note": "Careers names BIM or surveying manager, geospatial data scientist and software developer at infrastructure projects, engineering consultancies and national mapping agencies."
+  },
+  "geospatial-sciences-geographic-information-science-and-computing-msc": {
+   "mix": {
+    "gis": 0.4,
+    "data_sci": 0.17,
+    "swe": 0.17,
+    "consultant": 0.08,
+    "land_surveyor": 0.07,
+    "data_an": 0.07,
+    "civil": 0.04
+   },
+   "changed": true,
+   "note": "Careers names GIS professional, data scientist, geospatial software developer and consultant; course centres on programming, machine learning and web development, not field surveying."
+  },
+  "geospatial-sciences-hydrographic-surveying-msc": {
+   "mix": {
+    "land_surveyor": 0.55,
+    "gis": 0.15,
+    "marine": 0.08,
+    "geosci": 0.06,
+    "consultant": 0.06,
+    "data_sci": 0.05,
+    "swe": 0.05
+   },
+   "changed": true,
+   "note": "Careers names offshore and inshore survey companies, national hydrographic departments, equipment manufacturers and port authorities; teaching covers vessel-based acoustic surveying."
+  },
+  "responsible-finance-and-alternative-assets-msc": {
+   "mix": {
+    "fin_an": 0.38,
+    "consultant": 0.1,
+    "risk": 0.09,
+    "data_sci": 0.08,
+    "quant": 0.08,
+    "economist": 0.06,
+    "policy": 0.05,
+    "founder": 0.05,
+    "regulatory": 0.04,
+    "swe": 0.04,
+    "civil_servant": 0.03
+   },
+   "changed": true,
+   "note": "Careers names banks, mutual and pension funds, governments and central banks; modules cover portfolio management, asset allocation, impact investment and public finance."
+  },
+  "spatio-temporal-analytics-and-big-data-mining-msc": {
+   "mix": {
+    "data_sci": 0.3,
+    "gis": 0.14,
+    "data_an": 0.12,
+    "swe": 0.11,
+    "ml_eng": 0.1,
+    "consultant": 0.06,
+    "statistician": 0.05,
+    "quant": 0.05,
+    "lect_cs": 0.04,
+    "fin_an": 0.03
+   },
+   "changed": true,
+   "note": "Careers names UBS, Panasonic and data firms plus university research posts; teaching is machine learning, statistics and programming on spatial data, not surveying."
+  },
+  "sustainable-structural-engineering-msc": {
+   "mix": {
+    "civil": 0.58,
+    "construction_pm": 0.1,
+    "consultant": 0.07,
+    "env_eng": 0.06,
+    "eng_mgr": 0.05,
+    "arch_tech": 0.04,
+    "fin_an": 0.04,
+    "qs": 0.03,
+    "energy_eng": 0.03
+   },
+   "changed": true,
+   "note": "New programme training structural engineers in low-carbon design; department graduates named at Atkins, Skanska, Arup and Aecom."
+  },
+  "transport-and-mobility-systems-msc": {
+   "mix": {
+    "transport_eng": 0.32,
+    "civil": 0.27,
+    "planner": 0.1,
+    "consultant": 0.1,
+    "data_sci": 0.07,
+    "construction_pm": 0.05,
+    "policy": 0.03,
+    "supply": 0.03,
+    "env_eng": 0.03
+   },
+   "changed": false,
+   "note": "Careers names AECOM, Department for Transport, WSP, Arup, Network Rail and TfL; course is built for transport careers in consultancies, operators and government."
+  },
+  "venture-capital-and-private-equity-financial-technology-msc": {
+   "mix": {
+    "fin_an": 0.38,
+    "consultant": 0.1,
+    "founder": 0.09,
+    "data_sci": 0.08,
+    "risk": 0.07,
+    "quant": 0.07,
+    "product_mgr": 0.06,
+    "accountant": 0.05,
+    "bizdev": 0.04,
+    "swe": 0.03,
+    "regulatory": 0.03
+   },
+   "changed": true,
+   "note": "Page prepares graduates for investing careers; modules cover venture capital, private equity, valuation, financial reporting and portfolio management, with banks and funds named."
+  },
+  "civil-engineering-beng": {
+   "mix": {
+    "civil": 0.45,
+    "construction_pm": 0.1,
+    "env_eng": 0.07,
+    "consultant": 0.07,
+    "water": 0.06,
+    "fin_an": 0.06,
+    "transport_eng": 0.05,
+    "eng_mgr": 0.05,
+    "qs": 0.03,
+    "product_mgr": 0.03,
+    "energy_eng": 0.03
+   },
+   "changed": false,
+   "note": "Careers names consulting, construction, government and NGOs, with employers such as Arup and Mace, plus some graduates in finance, management and the Civil Service."
+  },
+  "computer-science-4-year-programme-mphil-phd": {
+   "mix": {
+    "swe": 0.29,
+    "lect_cs": 0.21,
+    "ai_res": 0.19,
+    "rnd_mgr": 0.07,
+    "ml_eng": 0.06,
+    "quant": 0.05,
+    "data_sci": 0.04,
+    "fin_an": 0.03,
+    "consultant": 0.03,
+    "product_mgr": 0.03
+   },
+   "changed": false,
+   "note": "Careers names Amazon, Google, JP Morgan, Nokia and Synthesia alongside academic posts at Imperial, Stanford, Edinburgh and Oxford, and some start-ups."
+  },
+  "artificial-intelligence-and-data-engineering-msc": {
+   "mix": {
+    "swe": 0.3,
+    "ml_eng": 0.3,
+    "data_sci": 0.14,
+    "sys_arch": 0.08,
+    "ai_res": 0.06,
+    "consultant": 0.05,
+    "data_an": 0.04,
+    "quant": 0.03
+   },
+   "changed": true,
+   "note": "Page names AI engineer, machine learning engineer, data engineer, software engineer and systems architect; it steers data-science-focused applicants to other programmes."
+  },
+  "artificial-intelligence-biomedicine-and-healthcare-msc": {
+   "mix": {
+    "ml_eng": 0.25,
+    "data_sci": 0.25,
+    "swe": 0.12,
+    "biomed_eng": 0.1,
+    "bioinf": 0.08,
+    "med_physicist": 0.06,
+    "clin_res": 0.05,
+    "product_mgr": 0.05,
+    "health_mgr": 0.04
+   },
+   "changed": false,
+   "note": "Page prepares graduates for technical roles in clinical data science, biotechnology and health-technology start-ups, or doctoral research, which fits the draft."
+  },
+  "artificial-intelligence-sustainable-development-msc": {
+   "mix": {
+    "ml_eng": 0.24,
+    "data_sci": 0.18,
+    "swe": 0.18,
+    "ai_res": 0.08,
+    "consultant": 0.08,
+    "policy": 0.07,
+    "civil_servant": 0.05,
+    "climate": 0.04,
+    "ngo": 0.04,
+    "env_sci": 0.04
+   },
+   "changed": true,
+   "note": "Careers names CarbonRe, HolisticAI, Cambridge climate computing institute, CapGemini, Google and a UK government department, plus PhD study; training is core AI."
+  },
+  "computational-finance-msc": {
+   "mix": {
+    "quant": 0.36,
+    "swe": 0.17,
+    "fin_an": 0.13,
+    "risk": 0.12,
+    "data_sci": 0.08,
+    "trader": 0.06,
+    "ml_eng": 0.04,
+    "consultant": 0.04
+   },
+   "changed": true,
+   "note": "Page aims the course at quant careers in trading, asset allocation and risk management; popular employers are UBS, HSBC and JP Morgan Chase."
+  },
+  "computational-statistics-and-machine-learning-msc": {
+   "mix": {
+    "ml_eng": 0.26,
+    "data_sci": 0.24,
+    "swe": 0.14,
+    "ai_res": 0.13,
+    "statistician": 0.07,
+    "quant": 0.07,
+    "consultant": 0.05,
+    "lect_cs": 0.04
+   },
+   "changed": true,
+   "note": "Careers names Amazon, Apple, McKinsey, Microsoft and UBS, with others going on to PhDs or academia; course targets research labs and practitioners."
+  },
+  "computer-graphics-vision-and-imaging-msc": {
+   "mix": {
+    "swe": 0.42,
+    "ml_eng": 0.22,
+    "animator": 0.08,
+    "ai_res": 0.08,
+    "data_sci": 0.06,
+    "robotics": 0.05,
+    "product_mgr": 0.05,
+    "biomed_eng": 0.04
+   },
+   "changed": true,
+   "note": "Careers names games and film industries, large technology firms such as Google, Huawei and Snap, healthcare and virtual reality, plus research posts."
+  }
+ },
+ "missing": [
+  "Venture capital / private equity investor — Venture Capital and Private Equity with Financial Technology MSc",
+  "Bioprocess / process development scientist — Biochemical Engineering MSc and MPhil/PhD"
+ ]
+}

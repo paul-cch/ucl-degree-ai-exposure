@@ -1,0 +1,413 @@
+{
+ "programmes": {
+  "burns-plastic-and-reconstructive-surgery-msc": {
+   "mix": {
+    "surgeon": 0.4,
+    "gp": 0.2,
+    "specialist": 0.15,
+    "clin_res": 0.08,
+    "med_sci": 0.07,
+    "nurse_spec": 0.05,
+    "lect_health": 0.05
+   },
+   "changed": true,
+   "note": "Aimed at trainee plastic surgeons at foundation and core level, clinicians and scientists; graduates work in hospitals as GPs and specialist doctors."
+  },
+  "musculoskeletal-science-and-medical-engineering-msc": {
+   "mix": {
+    "physio": 0.22,
+    "specialist": 0.15,
+    "biomed_eng": 0.15,
+    "gp": 0.1,
+    "lab_tech": 0.1,
+    "surgeon": 0.08,
+    "med_sci": 0.08,
+    "clin_res": 0.06,
+    "regulatory": 0.03,
+    "rnd_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Graduate roles named are specialist doctors, GPs, physiotherapists and lab technicians, at NHS trusts, medical device firms and tissue banks."
+  },
+  "nanotechnology-and-regenerative-medicine-msc": {
+   "mix": {
+    "med_sci": 0.22,
+    "biomed_eng": 0.18,
+    "lab_tech": 0.1,
+    "clin_res": 0.09,
+    "biochemist": 0.08,
+    "materials_sci": 0.07,
+    "lect_health": 0.07,
+    "regulatory": 0.07,
+    "rnd_mgr": 0.04,
+    "consultant": 0.04,
+    "gp": 0.04
+   },
+   "changed": true,
+   "note": "Over a third of graduates go on to PhDs; others join medical manufacturing companies. Lab-based course preparing for scientific or clinical research."
+  },
+  "pain-management-msc": {
+   "mix": {
+    "nurse_spec": 0.28,
+    "physio": 0.2,
+    "specialist": 0.17,
+    "gp": 0.12,
+    "health_mgr": 0.07,
+    "lect_health": 0.07,
+    "clin_res": 0.05,
+    "psych": 0.04
+   },
+   "changed": true,
+   "note": "Recent graduates work in NHS trusts as physiotherapists and specialist nurses or teach at universities; also aimed at GPs running community pain services."
+  },
+  "performing-arts-medicine-dl-pg-cert": {
+   "mix": {
+    "physio": 0.22,
+    "gp": 0.14,
+    "exercise": 0.14,
+    "osteopath": 0.1,
+    "specialist": 0.1,
+    "lect_health": 0.08,
+    "slt": 0.06,
+    "nurse_spec": 0.06,
+    "behav": 0.05,
+    "clin_res": 0.05
+   },
+   "changed": true,
+   "note": "Entrants are doctors, physiotherapists, osteopaths, nurses, sports and speech therapists who add performing arts clinics to their practice; some become educators."
+  },
+  "perioperative-medicine-msc": {
+   "mix": {
+    "specialist": 0.58,
+    "nurse_spec": 0.12,
+    "health_mgr": 0.08,
+    "surgeon": 0.07,
+    "lect_health": 0.07,
+    "gp": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": true,
+   "note": "Careers section says the vast majority work as specialist medical practitioners in NHS hospitals, with a few in teaching or senior healthcare management."
+  },
+  "physical-therapy-musculoskeletal-healthcare-and-rehabilitation-msc": {
+   "mix": {
+    "physio": 0.66,
+    "exercise": 0.09,
+    "health_mgr": 0.08,
+    "gp": 0.06,
+    "clin_res": 0.06,
+    "lect_health": 0.05
+   },
+   "changed": true,
+   "note": "Graduate roles named are physiotherapists and therapy professions, GPs, fitness and wellbeing instructors and health services managers, mostly in hospitals."
+  },
+  "rehabilitation-engineering-and-assistive-technologies-msc": {
+   "mix": {
+    "biomed_eng": 0.3,
+    "med_sci": 0.12,
+    "med_physicist": 0.1,
+    "lect_eng": 0.09,
+    "product_mgr": 0.08,
+    "robotics": 0.07,
+    "rnd_mgr": 0.05,
+    "biochemist": 0.05,
+    "electronics": 0.05,
+    "swe": 0.05,
+    "founder": 0.04
+   },
+   "changed": true,
+   "note": "Graduates work as engineers, researchers, biomedical scientists, project managers and lecturers at universities, hospitals and device makers; some take PhDs."
+  },
+  "sports-medicine-exercise-and-health-msc": {
+   "mix": {
+    "physio": 0.36,
+    "specialist": 0.2,
+    "gp": 0.17,
+    "exercise": 0.13,
+    "lect_health": 0.06,
+    "clin_res": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "A course for clinicians; graduate roles named are sport and exercise medicine registrars, physiotherapists, GPs, sports rehab therapists and lecturers."
+  },
+  "medical-innovation-and-enterprise-bsc": {
+   "mix": {
+    "consultant": 0.1526,
+    "med_sci": 0.1467,
+    "founder": 0.1197,
+    "bizdev": 0.1103,
+    "product_mgr": 0.0915,
+    "lab_tech": 0.0704,
+    "clin_res": 0.0704,
+    "marketing": 0.0634,
+    "fin_an": 0.0481,
+    "biochemist": 0.0469,
+    "data_an": 0.0446,
+    "regulatory": 0.0352
+   },
+   "changed": false,
+   "note": "Page supports the draft: graduates join pharmaceutical companies and science consultancies, start their own companies or go into research and development."
+  },
+  "sport-and-exercise-medical-sciences-bsc": {
+   "mix": {
+    "exercise": 0.32,
+    "physio": 0.22,
+    "gp": 0.1,
+    "med_sci": 0.07,
+    "sonographer": 0.06,
+    "clin_res": 0.06,
+    "public_health": 0.05,
+    "health_mgr": 0.04,
+    "teacher": 0.04,
+    "bizdev": 0.04
+   },
+   "changed": true,
+   "note": "Half go on to further study, typically physiotherapy, graduate medicine or clinical exercise physiology; others join sports clubs, the NHS and the sports industry."
+  },
+  "eastman-dental-institute-clinical-experience-mphil-phd": {
+   "mix": {
+    "lect_health": 0.2542,
+    "dental_spec": 0.2075,
+    "clin_res": 0.1537,
+    "med_sci": 0.1452,
+    "dentist": 0.1321,
+    "rnd_mgr": 0.0772,
+    "lab_tech": 0.0302
+   },
+   "changed": false,
+   "note": "Page supports the draft: graduates return to clinical service or university clinical academia; others work in biomedical science, consultancy or R&D management."
+  },
+  "paediatric-dentistry-ddent": {
+   "mix": {
+    "dental_spec": 0.68,
+    "dentist": 0.15,
+    "lect_health": 0.1,
+    "clin_res": 0.04,
+    "health_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Professional doctorate training dentists to specialist level; graduates hold posts from private practice to senior hospital and academic dentistry."
+  },
+  "advanced-aesthetic-dentistry-pg-cert": {
+   "mix": {
+    "dentist": 0.78,
+    "dental_spec": 0.09,
+    "lect_health": 0.05,
+    "health_mgr": 0.05,
+    "founder": 0.03
+   },
+   "changed": true,
+   "note": "For general dental practitioners; 94% stay in dental practice, some moving to better practices, setting up their own, or into specialty training or teaching."
+  },
+  "conservative-dentistry-msc": {
+   "mix": {
+    "dentist": 0.5,
+    "dental_spec": 0.36,
+    "lect_health": 0.06,
+    "clin_res": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Recent graduates go into private practice, prosthodontic specialty training, hospital specialty doctor and registrar posts; a few move into research or teaching."
+  },
+  "endodontics-msc": {
+   "mix": {
+    "dentist": 0.62,
+    "dental_spec": 0.2,
+    "lect_health": 0.1,
+    "health_mgr": 0.05,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "Many graduates are general dental practitioners with enhanced endodontic skills: practice principals and associates, with some specialty doctors and teaching fellows."
+  },
+  "endodontology-advanced-training-mclindent": {
+   "mix": {
+    "dental_spec": 0.72,
+    "dentist": 0.12,
+    "lect_health": 0.1,
+    "clin_res": 0.03,
+    "health_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Three-year specialist training; graduates are sought after in specialist endodontic practice, with some becoming specialty doctors or university lecturers."
+  },
+  "implant-dentistry-msc": {
+   "mix": {
+    "dentist": 0.75,
+    "dental_spec": 0.13,
+    "health_mgr": 0.05,
+    "lect_health": 0.04,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "For dentists adding implants to their everyday practice; alumni are private practice associates, with some progressing to specialist prosthodontics training."
+  },
+  "oral-medicine-msc": {
+   "mix": {
+    "dental_spec": 0.46,
+    "dentist": 0.25,
+    "lect_health": 0.15,
+    "clin_res": 0.1,
+    "med_sci": 0.04
+   },
+   "changed": true,
+   "note": "Graduates take academic or hospital oral medicine posts, NHS specialty training, dental practice jobs or PhDs; a third go on to further study."
+  },
+  "oral-surgery-advanced-training-mclindent": {
+   "mix": {
+    "dental_spec": 0.62,
+    "dentist": 0.17,
+    "lect_health": 0.08,
+    "surgeon": 0.05,
+    "clin_res": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Three-year specialist training; graduates work in dental settings, universities and health ministries, in practice and hospital posts; some pursue maxillofacial surgery."
+  },
+  "oral-and-maxillofacial-surgery-msc": {
+   "mix": {
+    "dentist": 0.45,
+    "dental_spec": 0.33,
+    "lect_health": 0.08,
+    "surgeon": 0.07,
+    "clin_res": 0.07
+   },
+   "changed": true,
+   "note": "One-year foundation for dentists; graduates return to NHS or private practice, take hospital training and registrar posts, or move into research."
+  },
+  "orthodontics-advanced-training-mclindent": {
+   "mix": {
+    "dental_spec": 0.75,
+    "dentist": 0.1,
+    "lect_health": 0.07,
+    "clin_res": 0.04,
+    "health_mgr": 0.04
+   },
+   "changed": true,
+   "note": "Three-year specialist orthodontic training; graduates work in NHS trusts, private practices and health ministries, and some go on to PhDs."
+  },
+  "paediatric-dentistry-msc": {
+   "mix": {
+    "dentist": 0.52,
+    "dental_spec": 0.33,
+    "lect_health": 0.07,
+    "health_mgr": 0.05,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "Part-time course for working dentists; most stay in dental practice, with roles including specialist registrars, specialty doctors and senior dental officers."
+  },
+  "periodontology-distance-learning-msc": {
+   "mix": {
+    "dentist": 0.52,
+    "dental_spec": 0.34,
+    "lect_health": 0.06,
+    "clin_res": 0.05,
+    "health_mgr": 0.03
+   },
+   "changed": true,
+   "note": "Most graduates develop their own dental practice with enhanced periodontal skills and accept referrals; the related clinical route trains specialists."
+  },
+  "prosthodontics-advanced-training-mclindent": {
+   "mix": {
+    "dental_spec": 0.72,
+    "dentist": 0.13,
+    "lect_health": 0.07,
+    "health_mgr": 0.05,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "Most graduates join the specialist list in prosthodontics; roles include private practice and health ministry posts, with some in academia."
+  },
+  "restorative-dental-practice-msc": {
+   "mix": {
+    "dentist": 0.76,
+    "dental_spec": 0.1,
+    "lect_health": 0.07,
+    "health_mgr": 0.04,
+    "clin_res": 0.03
+   },
+   "changed": true,
+   "note": "Most graduates return to primary care dentistry, some setting up their own practices; others teach or progress to specialist training and PhDs."
+  },
+  "special-care-dentistry-msc": {
+   "mix": {
+    "dental_spec": 0.5,
+    "dentist": 0.28,
+    "lect_health": 0.08,
+    "health_mgr": 0.08,
+    "clin_res": 0.03,
+    "public_health": 0.03
+   },
+   "changed": true,
+   "note": "80% stay in dental practice in NHS trusts and overseas health services; former students become special care specialists, consultants and service leaders."
+  },
+  "institute-infection-immunity-and-transplantation-mphil-phd": {
+   "mix": {
+    "med_sci": 0.28,
+    "lect_health": 0.25,
+    "rnd_mgr": 0.08,
+    "clin_res": 0.08,
+    "microbio": 0.06,
+    "specialist": 0.05,
+    "sci_writer": 0.04,
+    "consultant": 0.04,
+    "patent": 0.03,
+    "epi": 0.03,
+    "lab_tech": 0.03,
+    "public_health": 0.03
+   },
+   "changed": true,
+   "note": "Most graduates stay in academia; others become clinician scientists or work in pharma and biotech R&D, clinical trials, science writing and patent law."
+  },
+  "medical-education-mphil-phd": {
+   "mix": {
+    "lect_health": 0.25,
+    "specialist": 0.22,
+    "lect_edu": 0.15,
+    "edu_mgr": 0.12,
+    "edu_adviser": 0.1,
+    "gp": 0.06,
+    "social_res": 0.05,
+    "surgeon": 0.05
+   },
+   "changed": true,
+   "note": "Prepares educational researchers; graduates become NHS consultants or university academics and take senior medical education posts in medical schools."
+  },
+  "education-health-professionals-msc": {
+   "mix": {
+    "specialist": 0.33,
+    "edu_mgr": 0.2,
+    "gp": 0.09,
+    "surgeon": 0.06,
+    "edu_adviser": 0.06,
+    "clin_res": 0.048,
+    "lect_health": 0.042,
+    "policy": 0.04,
+    "lect_edu": 0.04,
+    "social_res": 0.032,
+    "health_mgr": 0.03,
+    "hr": 0.028
+   },
+   "changed": false,
+   "note": "Page supports the draft: graduates are teaching clinicians who take education leadership roles in NHS trusts, become university tutors or join Health Education England."
+  },
+  "medicine-mbbs-bsc": {
+   "mix": {
+    "gp": 0.55,
+    "specialist": 0.28,
+    "surgeon": 0.09,
+    "lect_health": 0.04,
+    "clin_res": 0.04
+   },
+   "changed": true,
+   "note": "The vast majority work as doctors in NHS trusts and GP practices, entering foundation training; the course also prepares for academic medicine."
+  }
+ },
+ "missing": [
+  "Dental practice owner / principal — Advanced Aesthetic Dentistry PG Cert, Restorative Dental Practice MSc"
+ ]
+}
