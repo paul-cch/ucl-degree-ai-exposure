@@ -1,4 +1,4 @@
-# How exposed to AI is your UCL degree?
+# How cooked is your UCL degree?
 
 A UCL replication of the Imperial study that Felix (Imperial's student paper) covered in December 2026: [How cooked is your Imperial degree with the rise of AI?](https://felixonline.co.uk/articles/how-cooked-is-your-imperial-degree-with-the-rise-of-ai-find-out-here/).
 

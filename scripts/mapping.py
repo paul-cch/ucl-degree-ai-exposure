@@ -1,5 +1,5 @@
 """
-Editable assumptions for the "How exposed to AI is your UCL degree?" map.
+Editable assumptions for the "How cooked is your UCL degree?" map.
 
 Three tables live here:
 

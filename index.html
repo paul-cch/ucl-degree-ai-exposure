@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Exposure of UCL Degrees</title>
+<title>How cooked is your UCL degree?</title>
 <meta name="description" content="Every UCL undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A UCL replication of the Imperial edition of @Ananth7e's 'How cooked is your job?' chart.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,7 +150,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <nav class="top" id="nav"><a href="index.html" aria-current="page">UCL map: AI exposure × pay</a><a href="explore.html">UCL programme explorer</a></nav>
   <header>
     <div>
-      <h1>How exposed to AI is <br>your UCL degree?</h1>
+      <h1>How cooked is <br>your UCL degree?</h1>
       <p class="lede">Every UCL undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work generative AI can already do (→) and what those jobs pay in the UK (↑).</p>
     </div>
     <p class="credit">Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. Method and page design: the <a href="https://sthsci.github.io/cooked-whatif/imperial/">Imperial edition</a> by sthsci (MIT), covered by <a href="https://felixonline.co.uk/articles/how-cooked-is-your-imperial-degree-with-the-rise-of-ai-find-out-here/">Felix</a>. This page replicates it for UCL, built with Claude. It is not affiliated with or endorsed by UCL, @Ananth7e, sthsci or Felix.</p>
@@ -710,7 +710,7 @@ ${p.basis === "course page" ? `<div class="variants"><b>Job mix set from the cou
     if (state.refs) groups.push({ title: "Reference", items: [{ shape: "cross", color: FK.css("--ref"), label: "Jobs from the original chart" }] });
     return groups;
   }
-  const autoTitle = () => "How exposed to AI is your UCL degree?";
+  const autoTitle = () => "How cooked is your UCL degree?";
   const autoSubtitle = () => {
     const lv = Object.keys(LEVELS).filter(k => state.levels.has(k)).map(k => LEVELS[k].name.toLowerCase());
     const fac = state.faculty === "all" ? "" : ` in ${state.faculty}`;
